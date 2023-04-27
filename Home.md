@@ -1,8 +1,23 @@
-# ĐỒ ÁN MÔN SE104.N28.CLC wiki!    
+<p align="center">
+  <a href="https://www.uit.edu.vn/"><img src="https://www.uit.edu.vn/sites/vi/files/banner.png"></a>
+  <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+
+## Thành viên nhóm
+
+| STT | Họ tên | MSSV | Email | Github |
+| :---: | --- | --- | --- | --- |
+| 1 | Nguyễn Nguyên Khôi | 21521009 | 21521009@gm.uit.edu.vn | [davidmorrison-08-30](https://github.com/davidmorrison-08-30) |
+| 2 | Nguyễn Thị Kim Ngân | 21521174 | 21521174@gm.uit.edu.vn | [Ngansan](https://github.com/Ngansan) |
+| 3 | Nguyễn Đông Anh | 21520569 | 21530569@gm.uit.edu.vn | [NgDongAnh2704](https://github.com/NgDongAnh2704) |
+| 4 | Trần Khiết Tường | 21521657 | 21521657@gm.uit.edu.vn | [davidmorrison-08-30](https://github.com/davidmorrison-08-30) |
+
+</p>
+
+# <h1 align="center">🌱QUẢN LÝ CỬA HÀNG BÁN THIẾT BỊ ĐIỆN TỬ🌱</h1>
 
 ## 1. QUẢN LÝ CỬA HÀNG BÁN THIẾT BỊ ĐIỆN TỬ LÀ GÌ?
 
-## 2. TRANG CHỦ/HOME 
+## 2. TRANG CHỦ/HOME :house:
 
 <details>
 
@@ -69,7 +84,7 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 </details>
 
 
-## 3. MENU ĐIỆN THOẠI
+## 3. MENU ĐIỆN THOẠI :iphone:
 
 <details>
 <summary>a. User stories</summary>
@@ -79,7 +94,7 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 <summary>b. Thiết kế giao diện</summary>
 </details>
 
-## 4. MENU LAPTOP
+## 4. MENU LAPTOP :computer:
 
 <details>
 <summary>a. User stories</summary>
@@ -89,7 +104,7 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 <summary>b. Thiết kế giao diện</summary>
 </details>
 
-## 5. MENU TỦ LẠNH
+## 5. MENU TỦ LẠNH <i class="fa-solid fa-refrigerator"></i>
 
 <details>
 <summary>a. User stories</summary>
@@ -109,7 +124,59 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 <summary>b. Thiết kế giao diện</summary>
 </details>
 
-## 7. MENU TV
+## 7. MENU TV :tv:
+
+<details>
+<summary>a. User stories</summary>
+- Quảng cáo TV mới nhất nằm ở top
+
+- Phải có đầy đủ TV của các hãng:
+
+	* Sony
+	* Samsung
+	* LG
+	* TCL
+	
+- Những TV mới nhất
+
+- Một thanh gồm các filter để lọc ra những TV theo ý muốn
+
+
+- Tất cả TV, hoặc các TV thỏa yêu cầu của filter đều hiển thị ra hết trên cùng trang
+</details>
+
+<details>
+<summary>b. Thiết kế giao diện</summary>
+
+- Một tấm quảng cáo TV mới nhất, hình chữ nhật, trải hết chiều rộng của màn hình, chính giữa là hình smartphone, ở top trang web
+
+- Bộ lọc gồm các tiêu chí:
+
+	* Hãng: Sony, Samsung, LG, TCL
+
+	* Kích cỡ màn hình: 27 -> 110 inch
+
+	* Giá: từ <= 5tr --> >=85 tr
+
+	* Độ phân giải: HD, 2K, 4K, 8K, Full HD
+
+	* Tiện ích: 
+			
+		+ Tìm kiếm bằng giọng nói tiếng Việt
+
+		+ Bluetooth
+
+		+ Google Assistant
+
+		+ Cast smartphone to TV
+
+	* Hệ điều hành: Android, webOS, TizenOS, Google TV
+
+	* Các TV được sắp xếp theo thứ tự giá (chưa tính sale off) giảm dần từ trái sang phải, từ trên xuống dưới
+
+</details>
+
+## 8. MENU MÁY LẠNH <img class="fa-solid fa-snowflake"></img>
 
 <details>
 <summary>a. User stories</summary>
@@ -119,18 +186,7 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 <summary>b. Thiết kế giao diện</summary>
 </details>
 
-## 8. MENU MÁY LẠNH
-
-<details>
-<summary>a. User stories</summary>
-</details>
-
-<details>
-<summary>b. Thiết kế giao diện</summary>
-</details>
-
-## 9. MENU QUẠT
-
+## 9. MENU QUẠT 
 <details>
 <summary>a. User stories</summary>
 </details>
