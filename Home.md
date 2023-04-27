@@ -13,11 +13,11 @@
 
 </p>
 
-# <h1 align="center">🌱QUẢN LÝ CỬA HÀNG BÁN THIẾT BỊ ĐIỆN TỬ🌱</h1>
+# <h1 align="center">:fire: QUẢN LÝ CỬA HÀNG BÁN THIẾT BỊ ĐIỆN TỬ :fire:</h1>
 
-## 1. QUẢN LÝ CỬA HÀNG BÁN THIẾT BỊ ĐIỆN TỬ LÀ GÌ?
+## ✨QUẢN LÝ CỬA HÀNG BÁN THIẾT BỊ ĐIỆN TỬ LÀ GÌ? :thinking:
 
-## 2. TRANG CHỦ/HOME :house:
+## ✨TRANG CHỦ/HOME :house:
 
 <details>
 
@@ -84,7 +84,7 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 </details>
 
 
-## 3. MENU ĐIỆN THOẠI :iphone:
+## ✨MENU ĐIỆN THOẠI :iphone:
 
 <details>
 <summary>a. User stories</summary>
@@ -94,7 +94,7 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 <summary>b. Thiết kế giao diện</summary>
 </details>
 
-## 4. MENU LAPTOP :computer:
+## ✨MENU LAPTOP :computer:
 
 <details>
 <summary>a. User stories</summary>
@@ -104,7 +104,7 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 <summary>b. Thiết kế giao diện</summary>
 </details>
 
-## 5. MENU TỦ LẠNH <i class="fa-solid fa-refrigerator"></i>
+## ✨MENU TỦ LẠNH <img src="https://belurkitchen.com/wp-content/uploads/2020/05/002-smart-refrigerator.png" width=30 height=20></img>
 
 <details>
 <summary>a. User stories</summary>
@@ -114,7 +114,7 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 <summary>b. Thiết kế giao diện</summary>
 </details>
 
-## 6. MENU MÁY GIẶT
+## ✨MENU MÁY GIẶT <img src="https://d1nhio0ox7pgb.cloudfront.net/_img/g_collection_png/standard/256x256/laundry_machine.png" width=20 height=20></img>
 
 <details>
 <summary>a. User stories</summary>
@@ -124,7 +124,7 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 <summary>b. Thiết kế giao diện</summary>
 </details>
 
-## 7. MENU TV :tv:
+## ✨MENU TV :tv:
 
 <details>
 <summary>a. User stories</summary>
@@ -176,7 +176,7 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 
 </details>
 
-## 8. MENU MÁY LẠNH <img class="fa-solid fa-snowflake"></img>
+## ✨MENU MÁY LẠNH :cool:
 
 <details>
 <summary>a. User stories</summary>
@@ -186,7 +186,7 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 <summary>b. Thiết kế giao diện</summary>
 </details>
 
-## 9. MENU QUẠT 
+## ✨MENU QUẠT <img src="https://img.freepik.com/free-icon/big-propeller_318-100451.jpg" width=30 height=20></img>
 <details>
 <summary>a. User stories</summary>
 </details>
