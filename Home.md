@@ -9,7 +9,7 @@
 | 1 | Nguyễn Nguyên Khôi | 21521009 | 21521009@gm.uit.edu.vn | [davidmorrison-08-30](https://github.com/davidmorrison-08-30) |
 | 2 | Nguyễn Thị Kim Ngân | 21521174 | 21521174@gm.uit.edu.vn | [Ngansan](https://github.com/Ngansan) |
 | 3 | Nguyễn Đông Anh | 21520569 | 21530569@gm.uit.edu.vn | [NgDongAnh2704](https://github.com/NgDongAnh2704) |
-| 4 | Trần Khiết Tường | 21521657 | 21521657@gm.uit.edu.vn | [davidmorrison-08-30](https://github.com/davidmorrison-08-30) |
+| 4 | Trần Khiết Tường | 21521657 | 21521657@gm.uit.edu.vn | [TuongTran1301](https://github.com/TuongTran1301) |
 
 </p>
 
