@@ -189,20 +189,20 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 ## ✨MENU QUẠT <img src="https://img.freepik.com/free-icon/big-propeller_318-100451.jpg" width=30 height=20></img>
 <details>
 <summary>a. User stories</summary>
-•	Phần đầu của trang web:
+•Phần đầu của trang web:
 
--	Poster quảng cáo sản phẩm đang được sale off, chương trình khuyến mãi (mua sản phẩm… sẽ được tặng…)
+* Poster quảng cáo sản phẩm đang được sale off, chương trình khuyến mãi (mua sản phẩm… sẽ được tặng…)
 
--	Hình ảnh quảng cáo các sản phẩm được dùng thịnh hành nhất trong thời gian gần đây, mỗi sản phẩm gồm có các mục:
-* Hình ảnh sản phẩm đi kèm
+* Hình ảnh quảng cáo các sản phẩm được dùng thịnh hành nhất trong thời gian gần đây, mỗi sản phẩm gồm có các mục:
+* * Hình ảnh sản phẩm đi kèm
 
-* Tên, mã sản phẩm
+* * Tên, mã sản phẩm
 
-* Giá hiện tại, giá đã được giảm (nếu có)
+* * Giá hiện tại, giá đã được giảm (nếu có)
 
-* Đánh giá sao, số lượng đánh giá sản phẩm
+* * Đánh giá sao, số lượng đánh giá sản phẩm
 
-* So sánh với giá của các sản phẩm khác
+* * So sánh với giá của các sản phẩm khác
 
 -	Bộ lọc:
 * Loai quạt:
