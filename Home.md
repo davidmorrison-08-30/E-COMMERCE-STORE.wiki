@@ -194,16 +194,18 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 -	Poster quảng cáo sản phẩm đang được sale off, chương trình khuyến mãi (mua sản phẩm… sẽ được tặng…)
 
 -	Hình ảnh quảng cáo các sản phẩm được dùng thịnh hành nhất trong thời gian gần đây, mỗi sản phẩm gồm có các mục:
-+ Hình ảnh sản phẩm đi kèm
+* Hình ảnh sản phẩm đi kèm
 
-+ Tên, mã sản phẩm
+* Tên, mã sản phẩm
 
-+ Giá hiện tại, giá đã được giảm (nếu có)
-+ Đánh giá sao, số lượng đánh giá sản phẩm
-+ So sánh với giá của các sản phẩm khác
-•	Nội dung:
+* Giá hiện tại, giá đã được giảm (nếu có)
+
+* Đánh giá sao, số lượng đánh giá sản phẩm
+
+* So sánh với giá của các sản phẩm khác
+
 -	Bộ lọc:
-+ Loai quạt:
+* Loai quạt:
 	Quạt treo tường
 	Quạt đứng
 	Quạt lửng
