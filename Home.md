@@ -281,7 +281,7 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 
    - Trả góp 
 
-    - Chọn ra những mẫu mới nhất
+   - Chọn ra những mẫu mới nhất
 </details>
 
 <details>
