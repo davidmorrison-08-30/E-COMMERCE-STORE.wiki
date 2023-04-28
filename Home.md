@@ -190,10 +190,14 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 <details>
 <summary>a. User stories</summary>
 •	Phần đầu của trang web:
--	Poster quảng cáo sản phẩm đang được sale off, chương trình khuyến mãi (mua sản phẩm… sẽ được tặng…), có hình ảnh chủ đề 
+
+-	Poster quảng cáo sản phẩm đang được sale off, chương trình khuyến mãi (mua sản phẩm… sẽ được tặng…)
+
 -	Hình ảnh quảng cáo các sản phẩm được dùng thịnh hành nhất trong thời gian gần đây, mỗi sản phẩm gồm có các mục:
 + Hình ảnh sản phẩm đi kèm
+
 + Tên, mã sản phẩm
+
 + Giá hiện tại, giá đã được giảm (nếu có)
 + Đánh giá sao, số lượng đánh giá sản phẩm
 + So sánh với giá của các sản phẩm khác
@@ -230,9 +234,11 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 
 <details>
 <summary>b. Thiết kế giao diện</summary>
-•	Thiết kế giao diện
+
 -	Mục chọn loại quạt: khi khách hàng nhấn chọn 1 loại quat thì sẽ hiện ra list loại sản phẩm mà khách hàng mong muốn
+
 -	Mục tìm kiếm  nhiều: hiện ra các hãng, các loại quạt, giá cả được khách hàng ưu tiên chọn nhiều nhất
+
 -	Hiện tất cả các loại quạt được bán tại điện máy xanh, mỗi sản phẩm được chia ra thành từng khung, tromg mỗi khung như vậy sẽ có những thông tin về sản phẩm:
 + Hình ảnh sản phẩm 
 + Tên, mã sản phẩm, công suất hoạt động 
