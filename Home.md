@@ -88,20 +88,84 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 
 <details>
 <summary>a. User stories</summary>
+
+- Quảng cáo điện thoại mới nhất (đính kèm ưu đãi) nằm ở đầu trang
+
+- Phải có đầy đủ điện thoại của các hãng:
+ 	* Samsung
+ 	* Apple
+ 	* Xiaomi
+ 	* Oppo
+
+- Một thanh gồm các filter để lọc ra những điện thoại theo ý muốn
+
+- Các tiêu chí bao gồm:
+  	* Hãng
+  	* Dung lượng lưu trữ
+  	* Phân khúc giá
+  	* Nhu cầu
+  	* Năm ra mắt
+
+- Các điện thoại thỏa yêu cầu của filter đều hiển thị ra hết trên cùng trang(sẽ hiển thị tất cả nếu bộ lọc không được sử dụng)
+
 </details>
 
 <details>
 <summary>b. Thiết kế giao diện</summary>
+
+- Một tấm quảng cáo điện thoại mới nhất, hình chữ nhật, trải hết chiều rộng của màn hình, ở ngay bên dưới là danh sách các điện thoại còn hàng thỏa filter.
+
+- Bộ lọc gồm các tiêu chí:
+ 	* Hãng: Apple, Samsung, Xiaomi, Oppo
+ 	* Dung lượng lưu trữ: từ 32GB đến 1TB
+ 	* Giá: từ dưới 5 triệu --> trên 30 triệu
+ 	* Nhu cầu: Gọn nhẹ, chơi game, quay phim chụp ảnh
+ 	* Năm ra mắt: Từ năm 2018 đến nay
+
+- Các điện thoại được sắp xếp theo thứ tự giá (chưa tính sale off) giảm dần từ trái sang phải, từ trên xuống dưới
+
 </details>
 
 ## ✨MENU LAPTOP :computer:
 
 <details>
 <summary>a. User stories</summary>
+
+- Quảng cáo laptop mới nhất (đính kèm ưu đãi) nằm ở đầu trang
+
+- Phải có đầy đủ laptop của các hãng:
+ 	* Dell
+ 	* Asus
+ 	* HP
+ 	* Macbook
+ 	* MSI
+
+- Một thanh gồm các filter để lọc ra những laptop theo ý muốn
+
+- Các tiêu chí filter bao gồm:
+  	* Hãng
+  	* CPU sử dụng
+  	* Phân khúc giá
+  	* Nhu cầu
+  	* Năm ra mắt
+
+- Các điện thoại thỏa yêu cầu của filter đều hiển thị ra hết trên cùng trang (sẽ hiển thị tất cả nếu bộ lọc không được dùng)
+
 </details>
 
 <details>
 <summary>b. Thiết kế giao diện</summary>
+
+- Một tấm quảng cáo laptop mới nhất, hình chữ nhật, trải hết chiều rộng của màn hình, ở ngay bên dưới là danh sách các điện thoại còn hàng thỏa filter
+
+- Bộ lọc gồm các tiêu chí:
+  	* Hãng: Dell, Asus, HP, Macbook, MSI
+  	* CPU sử dụng: Intel , AMD
+  	* Giá: từ dưới 10 triệu --> trên 40 triệu
+  	* Nhu cầu: Gọn nhẹ, chơi game, laptop văn phòng, đồ họa - kỹ thuật
+  	* Năm ra mắt: Từ năm 2018 đến nay
+
+- Các laptop được sắp xếp theo thứ tự giá (chưa tính sale off) giảm dần từ trái sang phải, từ trên xuống dưới
 </details>
 
 ## ✨MENU TỦ LẠNH <img src="https://belurkitchen.com/wp-content/uploads/2020/05/002-smart-refrigerator.png" width=30 height=20></img>
