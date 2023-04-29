@@ -172,20 +172,91 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 
 <details>
 <summary>a. User stories</summary>
+
+- Khung quảng cáo tủ lạnh đời mới nhất, tiếp theo là những trang quảng cáo tủ lạnh đang giảm giá hoặc phiên bản mới. 
+
+- Panel giảm giá, deal hot, trả góp,…
+
+- Dãy các ô chọn: Bộ lọc, Hãng, Giá, Dung tích, Kích thước, Tiện ích, Sản xuất tại, Chất liệu cửa tủ.
+
+- Hình ảnh thực tế của các sản phẩm hiện cùng thông tin.
+
+
 </details>
 
 <details>
 <summary>b. Thiết kế giao diện</summary>
+
+- Khung quảng cáo đặt dưới mục chọn các sản phẩm, trang đầu tiên về máy giặt phiên bản mới nhất. Có các nút lướt sang trái hoặc phải hoặc dùng tác vụ lướt để xem tiếp các trang quảng cáo tiếp theo.
+
+- Panel giảm giá, deal hot, trả góp được đặt bên cạnh khung quảng cáo, phông chữ nổi bật.
+
+- Hiện dãy các ô chọn: Bộ lọc, Hãng, Giá, Dung tích, Kích thước, Tiện ích, Sản xuất tại, Chất liệu cửa tủ.
+
+- Bên trong ô Bộ lọc: 
+	* Hãng: Samsung, Panasonic, Aqua, LG, Sharp,… 
+	* Giá: Hiện các khoảng giá mặc định: 5-8 triệu, 9-11 triệu, …. trên 30 triệu
+
+- Hoặc hiện thanh kéo chọn khoảng giá theo ý muốn.
+	* Dung tích: Dưới 150 lít, Từ 150-300 lít, trên 500 lít,…
+	* Kích thước: Hiện các kích thước thường đi theo Hãng sản phẩm.
+	* Tiện ích: Inverter tiết kiệm điện, Làm đá tự động, Lấy đá ngoài, Ngăn cấp đông,…
+	* Sản xuất tại: Thái Lan, Việt Nam, Nhật Bản, Philippines,…
+	* Chất liệu cửa tủ: Mặt gương soi, Mặt gương mờ, Giả gương, Thép, Kim loại, Thép.
+
+- Hiện tìm kiếm nhiều: Tên các sản phẩm có lượt kiếm giảm dần từ trái sang phải.
+
+- Ô sắp xếp: Theo giá tăng dần, Theo giá giảm dần, Sản phẩm nổi bật, Sản phẩm theo bộ lọc.
+
+- Phía dưới hiện danh sách cách máy giặt hiện theo ô chọn sắp xếp. Hiện hình ảnh và các thông tin đi kèm của từng loại máy được chọn xem.
+
+
 </details>
 
 ## ✨MENU MÁY GIẶT <img src="https://d1nhio0ox7pgb.cloudfront.net/_img/g_collection_png/standard/256x256/laundry_machine.png" width=20 height=20></img>
 
 <details>
 <summary>a. User stories</summary>
+
+- Khung quảng cáo máy giặt: 
+	* Phiên bản năm nay nổi bật ở trang nhất, tiếp theo là các trang quảng cáo các máy giặt khác.
+	* Panel giảm giá, deal, trả góp không lãi suất. 
+
+- Dãy các ô: Bộ lọc, Hãng, Loại máy, Giá, Khối lượng giặt, Kích thước, Tiện ích.
+
+- Hình ảnh thực tế của sản phẩm hiện cùng kích thước và các thông tin.
+
 </details>
 
 <details>
 <summary>b. Thiết kế giao diện</summary>
+
+- Khung quảng cáo nằm phía dưới mục chọn các sản phẩm, hiện các thông báo về phiên bản máy giặt mới nhất. Có các nút sang trái hoặc sang phải hoặc sử dụng tác vụ lướt để xem thêm các quảng cáo máy giặt mới nhất.
+
+- Bên cạnh khung quảng cáo là panel giảm giá, các deal cho khách hàng cũ, trả góp không lãi suất.
+
+- Phía dưới khung quảng cáo là các 1 dãy các ô chọn: Bộ lọc, Hãng, Loại máy, Giá, Khối lượng giặt, Kích thước, Tiện ích. 
+
+- Bên trong ô Bộ lọc:
+	* Hãng: LG, SamSung, Panasonic, Toshiba, Electrolux,…
+	* Loại máy: cửa ngang, cửa trên, tủ chăm sóc quần áo.
+	* Giá: hiện các khoảng giá mặc định: dưới 5 triệu, 5-7 triệu, 7-10 triệu,…
+
+- Hoặc hiện thanh kéo chọn giá:
+	* Khối lượng giặt: hiện các khoảng khối lượng mặc định: dưới 8kg, 8-10kg,…
+	* Kích thước: Thường hiện theo mục loại máy hoặc khách hàng có thể nhập kích thước mong muốn và hiện ra kết quả sai số gần giống nhất.
+	* Tiện ích: tiết kiệm điện, sấy nhanh, giặt đồ mềm, phân bổ nước xả nước giặt riêng,…
+   
+- Hoặc nhấp vào bộ lọc để chỉnh sửa tất cả các ô chọn trên:
+
+- Hiện dòng các tìm kiếm nhiều: Tên sản phẩm có lượt tìm kiếm nhiều nhất, giảm dần từ trái sang phải.
+
+- Hiện ô chọn sắp xếp: theo nổi bật nhất, giá cao đến thấp, giá thấp đến cao, theo phù hợp.
+
+- Phía dưới hiện danh sách cách máy giặt hiện theo ô chọn sắp xếp. Hiện hình ảnh và các thông tin đi kèm của từng loại máy được chọn xem.
+
+
+
 </details>
 
 ## ✨MENU TV :tv:
