@@ -373,74 +373,116 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 ## ✨MENU QUẠT <img src="https://img.freepik.com/free-icon/big-propeller_318-100451.jpg" width=30 height=20></img>
 <details>
 <summary>a. User stories</summary>
-+ Phần đầu của trang web:
 
-*Poster quảng cáo sản phẩm đang được sale off, chương trình khuyến mãi (mua sản phẩm… sẽ được tặng…)
+- Phần đầu của trang web:
 
-*Hình ảnh quảng cáo các sản phẩm được dùng thịnh hành nhất trong thời gian gần đây, mỗi sản phẩm gồm có các mục:
+	* Poster quảng cáo sản phẩm đang được sale off, chương trình khuyến mãi (mua sản phẩm… sẽ được tặng…)
 
-   - Hình ảnh sản phẩm đi kèm
+	* Hình ảnh quảng cáo các sản phẩm được dùng thịnh hành nhất trong thời gian gần đây, mỗi sản phẩm gồm có các mục:
 
-   - Tên, mã sản phẩm
+- Hình ảnh sản phẩm đi kèm
 
-   - Giá hiện tại, giá đã được giảm (nếu có)
+- Tên, mã sản phẩm
 
-   - Đánh giá sao, số lượng đánh giá sản phẩm
+- Giá hiện tại, giá đã được giảm (nếu có)
 
-   - So sánh với giá của các sản phẩm khác
-+ Bộ lọc:
+- Đánh giá sao, số lượng đánh giá sản phẩm
 
-*Loai quạt: Quạt treo tường, quạt đứng, quạt lửng, quạt sạc điện, quạt sàn, quạt trần
+- So sánh với giá của các sản phẩm khác
 
-*Hãng: SENKO, ASIA, MITSUBISHI, TOSHIBA, SHARP, SUNHOUSE, KANGAROO, LIFAN, AC, GREE
+- Bộ lọc:
 
-*Giá: Dưới 300 nghìn, từ 300 đến 500 nghìn, từ 500 nghìn đến 1 triệu trở lên, từ 1 đến 2 triệu, trên 2 triệu
+	* Loai quạt: Quạt treo tường, quạt đứng, quạt lửng, quạt sạc điện, quạt sàn, quạt trần
 
-*Số cánh quạt: 4 cánh, 5 cánh, 6 cánh
+	* Hãng: SENKO, ASIA, MITSUBISHI, TOSHIBA, SHARP, SUNHOUSE, KANGAROO, LIFAN, AC, GREE
 
-*Chức năng tiện ích mong muốn:
+	* Giá: Dưới 300k, từ 300 đến 500k, từ 500k đến 1M trở lên, từ 1 đến 2M, trên 2M (đơn vị tính: VNĐ)
 
-   - Có remote
+	* Số cánh quạt: 4 cánh, 5 cánh, 6 cánh
 
-   - Hẹn giờ tắt
+- Chức năng tiện ích mong muốn:
 
-   - Có inverter
+	* Có remote:
 
-   - Có đèn
+ 	* Hẹn giờ tắt
 
-*Các thông tin thêm mà người dùng muốn: 
+	* Có inverter
 
-   - Hình thức giao hàng
+	* Có đèn
 
-   - Giảm giá
+- Các thông tin thêm mà người dùng muốn: 
 
-   - Trả góp 
+   * Hình thức giao hàng
 
-   - Chọn ra những mẫu mới nhất
+   * Giảm giá
+
+   * Trả góp 
+
+   * Chọn ra những mẫu mới nhất
+
 </details>
 
 <details>
 <summary>b. Thiết kế giao diện</summary>
 
-*Mục chọn loại quạt: khi khách hàng nhấn chọn 1 loại quat thì sẽ hiện ra list loại sản phẩm mà khách hàng mong muốn
+- Mục chọn loại quạt: khi khách hàng nhấn chọn 1 loại quat thì sẽ hiện ra list loại sản phẩm mà khách hàng mong muốn
 
-*Mục tìm kiếm  nhiều: hiện ra các hãng, các loại quạt, giá cả được khách hàng ưu tiên chọn nhiều nhất
+- Mục tìm kiếm  nhiều: hiện ra các hãng, các loại quạt, giá cả được khách hàng ưu tiên chọn nhiều nhất
 
-*Hiện tất cả các loại quạt được bán tại điện máy xanh, mỗi sản phẩm được chia ra thành từng khung, trong mỗi khung như vậy sẽ có những thông tin về sản phẩm:
+- Hiện tất cả các loại quạt được bán tại điện máy xanh, mỗi sản phẩm được chia ra thành từng khung, trong mỗi khung như vậy sẽ có những thông tin về sản phẩm:
 
-   - Hình ảnh sản phẩm 
+   * Hình ảnh sản phẩm 
 
-   - Tên, mã sản phẩm, công suất hoạt động 
+   * Tên, mã sản phẩm, công suất hoạt động 
 
-   - Giá trước khi giảm, giá sau khi giảm
+   * Giá trước khi giảm, giá sau khi giảm
 
-   - Đánh giá sao để biết mức độ yêu chuộng của khách hàng đối với sản phẩm đó
+   * Đánh giá sao để biết mức độ yêu chuộng của khách hàng đối với sản phẩm đó
 
-   - Số lượng người đánh giá sản phẩm
+   * Số lượng người đánh giá sản phẩm
 
-   - So sánh các mặt hàng: nếu chọn mục này, khách hàng có thể chọn ra các sản phẩm cùng hoặc khác loại để đem so sánh về các tiêu chí như: giá cả, chất lượng, đặc tính của sản phầm, tiện ích của mỗi quạt, thông số kỹ thuật
+   * So sánh các mặt hàng: nếu chọn mục này, khách hàng có thể chọn ra các sản phẩm cùng hoặc khác loại để đem so sánh về các tiêu chí như: giá cả, chất lượng, đặc tính của sản phầm, tiện ích của mỗi quạt, thông số kỹ thuật
 
-   - Thông tin về bảo hành sản phẩm, hình thức giao hàng, các chương trình khuyến mãi
+   * Thông tin về bảo hành sản phẩm, hình thức giao hàng, các chương trình khuyến mãi
+
+- Các thao tác của khách hàng trên trang web:
+	* Khi khách hàng nhấn chọn 1 sản phẩm thì sẽ hiện ra trang web mới có những thông tin:
+	* Phần đầu: tên, mã sản phẩm 
+	* Hình ảnh chụp chi tiết về sản phẩm: 
+
+- Nêu ra những điểm nổi bật của quạt:
+	* Thiết kế tiện lợi phù hợp cho không gian, 
+	* Hoạt động công suất bao nhiêu W?, 
+	* Cấu tạo của cánh quạt giúp ích như thế nào?, 
+	* Các nút điều chỉnh của quạt
+
+- Các thông tin về bảo hành sản phẩm: 
+	* Bảo hảnh bao nhiêu năm
+	* Địa điểm bảo hành; 
+	* Hình thức giao hàng
+
+- Thông tin chi tiết về sản phẩm:
+	* Thông số kỹ thuật của quạt
+	* Hình ảnh có kèm chú thích từng bộ phận của quạt
+	* Thiết kế của sản phẩm
+	* Loại motor và công suất hoạt động
+	* Mức gió, chế độ gió
+	* Bảng điều khiển
+
+- Thông tin khuyến mãi:
+	* Giá cả và thời gian khuyến mãi dự kiến
+
+- Các hình thức khuyến mãi:
+	* Mục điền thông tin địa chỉ nhận hàng
+	* Những ưu đãi áp dụng cho các khách hàng lần đầu mua
+	* Thông tin về các app, hệ thống giúp khách hàng dễ dàng tìm hiểu, liên hệ với Điện máy xanh để được phục vụ các vấn đề của sản phẩm
+
+- Đánh giá sản phẩm:
+	* Đánh giá thông qua trung bình số ngôi sao khách hàng vote
+	* Có vấn đề về sản phẩm, khách hàng có thể viết đánh giá, chụp hình ảnh lên mục này để được các nhân viên chăm sóc khách hàng phục vụ tốt nhất. Tại đây, cũng có thể xem đánh giá của khách hàng khác 
+
+
+
 </details>
 
 ***
