@@ -332,7 +332,7 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 
 		+ Công suất làm lạnh: 0.8 HP, 1 HP, 1.5 HP, 2 HP, 2.5 HP, > 2.5 HP
 
-		+ Giá: < 7M, Từ 7–9M, 9-12M, 12-15M, 15-20M, > 20M
+		+ Giá: < 7M, Từ 7–9M, 9-12M, 12-15M, 15-20M, > 20M (đơn vị tính: VNĐ)
 
 		+ Công nghệ Inverter: Có, Không
 
@@ -433,7 +433,7 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 
 	* Hãng: SENKO, ASIA, MITSUBISHI, TOSHIBA, SHARP, SUNHOUSE, KANGAROO, LIFAN, AC, GREE
 
-	* Giá: Dưới 300k, từ 300 đến 500k, từ 500k đến 1M trở lên, từ 1 đến 2M, trên 2M (đơn vị tính: VNĐ)
+	* Giá: Dưới 300K, từ 300 đến 500K, từ 500K đến 1M trở lên, từ 1 đến 2M, trên 2M (đơn vị tính: VNĐ)
 
 	* Số cánh quạt: 4 cánh, 5 cánh, 6 cánh
 
