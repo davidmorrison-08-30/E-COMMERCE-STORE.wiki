@@ -263,6 +263,7 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 
 <details>
 <summary>a. User stories</summary>
+
 - Quảng cáo TV mới nhất nằm ở top
 
 - Phải có đầy đủ TV của các hãng:
@@ -315,58 +316,94 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 
 <details>
 <summary>a. User stories</summary>
-*Phần đầu trang web:
 
-- Poster quảng cáo sản phẩm đang được sale off, chương trình khuyến mãi (mua sản phẩm… sẽ được tặng…), có hình ảnh chủ đề 
+- Phần đầu trang web:
+	* Poster quảng cáo sản phẩm đang được sale off, chương trình khuyến mãi (mua sản phẩm… sẽ được tặng…), có hình ảnh chủ đề 
+	* Hình ảnh quảng cáo các sản phẩm được dùng thịnh hành nhất trong thời gian gần đây, mỗi sản phẩm gồm có các mục:
 
-- Hình ảnh quảng cáo các sản phẩm được dùng thịnh hành nhất trong thời gian gần đây, mỗi sản phẩm gồm có các mục:
+- Nội dung:
+	* Bộ lọc: 
 
-*Bộ lọc: 
-+ Loại máy: 
-  - 1 chiều (chỉ làm lạnh)
-  - 2 chiều (có sưởi ấm)
-+ Kiểu dáng:
-  - Máy lạnh tủ đứng
-  - Máy lạnh âm trần
-  - Máy lạnh treo tường
-+ Hãng: Panasonic, DAIKIN, TOSHIBA, SAMSUNG, LG, SHARP, AQUA, Funiki, beko
+		+ Loại máy: 1 chiều (chỉ làm lạnh), 2 chiều (có sưởi ấm)
+	
+		+ Kiểu dáng: Máy lạnh tủ đứng, Máy lạnh âm trần, Máy lạnh treo tường
 
-+ Công suất làm lạnh: Phòng 15m2, 15 đến 20m2, 20 đến 30m2...
+		+ Hãng: Panasonic, DAIKIN, TOSHIBA, SAMSUNG, LG, SHARP, AQUA, Funiki, Beko
 
-+ Giá: Dưới 7 triệu, từ 7tr đến 9tr, 9tr đến 12tr, 12tr đến 15tr, 15tr đến 20tr, trên 20tr
+		+ Công suất làm lạnh: 0.8 HP, 1 HP, 1.5 HP, 2 HP, 2.5 HP, > 2.5 HP
 
-+ Công nghệ Inverter: 	Có hoặc không
+		+ Giá: < 7M, Từ 7–9M, 9-12M, 12-15M, 15-20M, > 20M
 
-+ Tiện ích
-  - Tạo ion không khí
-  - Màn hình hiển thị nhiệt độ trên dàn lạnh
-  - Hoạt động siêu êm
-  - Chế độ ngủ tránh buốt
-  - Bộ lọc bụi mịn
-  - Có Wifi, chỉnh bẳng điện thoại
+		+ Công nghệ Inverter: Có, Không
+
+		+ Tiện ích:
+
+			. Tạo ion không khí
+			. Màn hình hiển thị nhiệt độ trên dàn lạnh
+			. Hoạt động siêu êm
+			. Chế độ ngủ tránh buốt
+			. Bộ lọc bụi mịn
+			. Có Wifi, chỉnh bẳng điện thoại
 
 </details>
 
 <details>
 <summary>b. Thiết kế giao diện</summary>
-* Mục chọn loại máy lạnh: khi khách hàng nhấn chọn 1 loại máy lạnh theo kiểu dáng thì sẽ hiện ra list loại sản phẩm mà khách hàng mong muốn
 
-* Mục tìm kiếm  nhiều: hiện ra các hãng, các loại máy lạnh, giá cả máy lạnh được khách hàng ưu tiên chọn nhiều nhất
+- Mục chọn loại máy lạnh: khi khách hàng nhấn chọn 1 loại máy lạnh theo kiểu dáng thì sẽ hiện ra list loại sản phẩm mà khách hàng mong muốn
 
-* Hiện tất cả các loại máy lạnh được bán tại điện máy xanh, mỗi sản phẩm được chia ra thành từng khung, tromg mỗi khung như vậy sẽ có những thông tin về sản phẩm:
-    + Hình ảnh sản phẩm 
-    + Tên, mã sản phẩm, công suất làm lạnh 
-    + Giá trước khi giảm, giá sau khi giảm
-    + Đánh giá sao để biết mức độ yêu chuộng của khách hàng đối với sản phẩm đó
-    + Số lượng người đánh giá sản phẩm
-    + So sánh các mặt hàng: nếu chọn mục này, khách hàng có thể chọn ra các sản phẩm cùng hoặc khác loại để đem so sánh về các tiêu chí như: giá cả, công 
-  nghệ làm lạnh, đặc tính của sản phầm, tiện ích của mỗi máy lạnh, thông số kỹ thuật, mức tiêu thụ điện năng, khả năng lọc không khí
+- Mục tìm kiếm  nhiều: hiện ra các hãng, các loại máy lạnh, giá cả máy lạnh được khách hàng ưu tiên chọn nhiều nhất
 
-    + Hình thức mua: trả góp bằng thẻ (VISA, MasterCard) hoặc trả hết 1 lần
+- Hiện tất cả các loại máy lạnh được bán tại điện máy xanh, mỗi sản phẩm được chia ra thành từng khung, tromg mỗi khung như vậy sẽ có những thông tin về sản phẩm:
 
-    + Thông tin bảo hành
+	* Hình ảnh sản phẩm 
+	* Tên, mã sản phẩm, công suất làm lạnh 
+	* Giá trước khi giảm, giá sau khi giảm
+	* Đánh giá sao để biết mức độ yêu chuộng của khách hàng đối với sản phẩm đó
+	* Số lượng người đánh giá sản phẩm
+	* So sánh các mặt hàng: nếu chọn mục này, khách hàng có thể chọn ra các sản phẩm cùng hoặc khác loại để đem so sánh về các tiêu chí như: giá cả, công nghệ làm lạnh, đặc tính của sản phầm, tiện ích của mỗi máy lạnh, thông số kỹ thuật, mức tiêu thụ điện năng, khả năng lọc không khí
 
-    + Hình thức giao hành
+- Các thao tác của khách hàng trên trang web:
+	* Khi khách hàng nhấn chọn 1 sản phẩm thì sẽ hiện ra trang web mới có những thông tin:
+		+ Phần đầu: tên, mã sản phẩm 
+		+ Hình ảnh chụp chi tiết, liệt kê ra những điểm nổi bật của sản phẩm
+		+ Nêu ra những điểm nổi bật của máy lạnh:
+			. Tiết kiệm điện hay không?
+			. Chức năng và mức độ làm lạnh nhanh như thế nào?
+			. Cấu tạo của cánh quạt giúp ích như thế nào? 
+			. Công suất mạnh hay yếu?
+
+- Các thông tin thêm về các dịch vụ của sản phẩm: 
+	* Lắp đặt miễn phí hay không?
+	* Bảo hảnh bao nhiêu năm
+	* Địa điểm bảo hành
+	* Hình thức giao hàng
+	* Dịch vụ hút chân không miễn phí
+
+- Thông tin chi tiết về sản phẩm:
+	* Thông số kỹ thuật của máy lạnh
+	* Hình ảnh có kèm chú thích từng bộ phận của máy lạnh
+	* Thiết kế của sản phẩm
+	* Loại motor và công suất hoạt động
+	* Bảng điều khiển
+
+- Thông tin khuyến mãi
+	* Giá cả và thời gian khuyến mãi dự kiến
+	* Các hình thức khuyến mãi
+
+- Mục điền thông tin địa chỉ nhận hàng
+
+- Những ưu đãi áp dụng cho các khách hàng lần đầu mua
+
+- Thông tin về các app, hệ thống giúp khách hàng dễ dàng tìm hiểu, liên hệ với Điện máy xanh để được phục vụ, giải đáp thắc mắc về vấn đề của sản phẩm
+
+- Đánh giá sản phẩm:
+	* Đánh giá thông qua trung bình số ngôi sao khách hàng vote
+	* Có vấn đề về sản phẩm, khách hàng có thể viết đánh giá, chụp hình ảnh lên mục này để được các nhân viên chăm sóc khách hàng phục vụ tốt nhất. Tại đây, cũng có thể xem đánh giá của khách hàng khác
+
+-	Hình thức mua:
+	* Mua trả liền: chuyển tiền online
+	* Mua trả góp: trả góp bằng thẻ (Visa, Mastercard…) hoặc trả tiền mặt
 
 </details>
 
