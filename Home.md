@@ -59,9 +59,9 @@
 
         * Khoảng thời gian diễn ra chương trình khuyến mãi
 
-	* % giảm giá
+        * % giảm giá
 
-	* Quà tặng (ví dụ: mua 2 tặng 1)
+        * Quà tặng (ví dụ: mua 2 tặng 1)
 
 - Ở góc bên trái trên cùng là logo của cửa hàng, đứng cạnh là tên của cửa hàng
 
