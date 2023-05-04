@@ -29,7 +29,7 @@
 
 <summary>a. User stories</summary>
 
-- Quảng cáo smartphone mới nhất ở top
+- Chương trình khuyến mãi của cửa hàng
 	
 - Logo + tên cửa hàng
 
@@ -55,7 +55,13 @@
 
 <summary>b. Thiết kế giao diện</summary> 
 
-- Một tấm quảng cáo smartphone mới nhất, hình chữ nhật, trải hết chiều rộng của màn hình, chính giữa là hình smartphone, ở top trang web
+- Trên cùng là một ô hình chữ nhật trải hết chiều rộng của màn hình ghi thông tin khuyến mãi của cửa hàng gồm có:
+
+        * Khoảng thời gian diễn ra chương trình khuyến mãi
+
+	* % giảm giá
+
+	* Quà tặng (ví dụ: mua 2 tặng 1)
 
 - Ở góc bên trái trên cùng là logo của cửa hàng, đứng cạnh là tên của cửa hàng
 
@@ -71,11 +77,13 @@
 	* Máy lạnh
 	* Quạt
 
-- Bên dưới thanh menu là phần liệt kê các sản phẩm mới nhất. Mỗi sản phẩm hiển thị 
-dưới dạng thumbnail, trong một ô hình chữ nhật. Trong ô này, dưới hình sản phẩm còn 
-có các thông tin: tên sản phẩm, giá, % sale off (nếu có), số sao đánh giá 
-trung bình của khách hàng, số khách hàng đã đánh giá. Mỗi thông tin được trình bày 
-trên một dòng. Giá và % sale off được in đậm, trở nên nổi bật nhất trong ô thumbnail
+- Bên dưới thanh menu là phần liệt kê các sản phẩm mới nhất
+
+- Mỗi sản phẩm hiển thị dưới dạng thumbnail, trong một ô hình chữ nhật. Trong ô này, dưới hình 
+  sản phẩm còn có các thông tin: tên sản phẩm, giá, % sale off (nếu có), số sao đánh giá 
+  trung bình của khách hàng, số khách hàng đã đánh giá. Mỗi thông tin được trình bày 
+  trên một dòng. Giá và % sale off được in đậm, trở nên nổi bật nhất trong ô thumbnail
+
 
 - Cuối trang chủ, ở góc bên trái là thông tin liên hệ cửa hàng bao gồm:
 
@@ -83,7 +91,7 @@ trên một dòng. Giá và % sale off được in đậm, trở nên nổi bậ
 
 	* Trang fanpage
 
-	* Trang Zalo
+	* Tài khoản Zalo
 
 	* Email
 
