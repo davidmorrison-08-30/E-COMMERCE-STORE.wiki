@@ -95,6 +95,9 @@
 
 	* Email
 
+- Các đặc điểm của trang chủ được mô tả ở gạch đầu dòng thứ 1, 2, 3, 4 và 6 cũng được áp dụng 
+ cho toàn bộ các trang web khác có URL ở dạng `http://dienmayxanh.com/...` 
+
 </details>
 
 
