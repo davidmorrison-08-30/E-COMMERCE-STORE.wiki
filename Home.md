@@ -21,7 +21,31 @@
 
 # <h1 align="center">:fire: QUẢN LÝ CỬA HÀNG BÁN THIẾT BỊ ĐIỆN TỬ :fire:</h1>
 
-## ✨QUẢN LÝ CỬA HÀNG BÁN THIẾT BỊ ĐIỆN TỬ LÀ GÌ? :thinking:
+## ⭐SƠ LƯỢC VỀ TRANG WEB CỬA HÀNG BÁN THIẾT BỊ ĐIỆN TỬ 💡💡
+
+<details>
+
+<summary>a. Thành phần cơ bản</summary>
+
+- Trang chủ (Home)
+
+- Các menu: điện thoại, laptop, tủ lạnh, máy giặt, TV, máy lạnh, quạt
+
+- Các sản phẩm hiển thị dưới dạng các thumbnail hình chữ nhật (sẽ được mô tả kỹ ở 
+những phần dưới)
+
+- Thông tin liên hệ cửa hàng
+
+</details>
+<details>
+
+<summary>b. Thành phần khác</summary>
+
+- Thông tin khuyến mãi
+
+- Quảng cáo các sản phẩm mới nhất
+
+</details>
 
 ## ✨TRANG CHỦ/HOME :house:
 
