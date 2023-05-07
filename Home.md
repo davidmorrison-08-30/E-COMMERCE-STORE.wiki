@@ -67,7 +67,7 @@
 
 </details>
 
-## ✨YÊU CẦU CỦA WEBSITE :house:
+## ✨YÊU CẦU CỦA WEBSITE
 
 <details>
 
@@ -97,7 +97,7 @@
 </details>
 
 
-## ✨MỤC TIÊU CỦA WEBSITE :iphone:
+## ✨MỤC TIÊU CỦA WEBSITE
 
 - Tìm hiểu về cách xây dựng website bán thiết bị điện tử
 
@@ -109,7 +109,7 @@
 không cần vác chân tới cửa hàng để viết giấy và bỏ vào hộp thư góp ý
 
 
-## ✨USER STORIES :computer:
+## ✨USER STORIES
 
 Với tư cách là một khách hàng, tôi muốn:
 
@@ -127,7 +127,7 @@ Với tư cách là một khách hàng, tôi muốn:
 
 - Được hỗ trợ và giải quyết mọi vấn đề với đơn hàng của tôi
 
-## ✨PHÂN TÍCH BUSINESS ROLE <img src="https://belurkitchen.com/wp-content/uploads/2020/05/002-smart-refrigerator.png" width=30 height=20></img>
+## ✨PHÂN TÍCH BUSINESS ROLE
 
 <details>
 <summary>a. Khách hàng</summary>
@@ -144,7 +144,7 @@ Với tư cách là một khách hàng, tôi muốn:
 
 - So sánh hai sản phẩm thuộc cùng 1 loại với nhau dựa trên các thuộc tính của chúng
 
-- Thêm sản phẩm muốn mua vào giỏ hàng
+- Thêm sản phẩm muốn mua vào giỏ hàng, xóa sản phẩm khỏi giỏ hàng
 
 - Thực hiện thanh toán giỏ hàng với các bước:
 
@@ -158,7 +158,8 @@ Với tư cách là một khách hàng, tôi muốn:
 
 - Sau khi mua một món hàng xong, khách hàng có thể cho số sao đánh giá và feedback
 
-- Khách hàng có thể liên hệ tổng đài của cửa hàng hoặc gửi mail để nhờ hỗ trợ hoặc giải đáp thắc mắc về đơn hàng, bảo hành hoặc chất lượng sản phẩm. Mỗi mục đích sẽ có một số điện thoại riêng
+- Khách hàng có thể liên hệ tổng đài của cửa hàng hoặc gửi mail để nhờ hỗ trợ hoặc giải đáp thắc mắc về đơn hàng, bảo hành hoặc 
+chất lượng sản phẩm. Mỗi mục đích sẽ có một số điện thoại riêng
 
 
 </details>
@@ -166,339 +167,54 @@ Với tư cách là một khách hàng, tôi muốn:
 <details>
 <summary>b. Nhân viên bán hàng</summary>
 
-- Khung quảng cáo đặt dưới mục chọn các sản phẩm, trang đầu tiên về máy giặt phiên bản mới nhất. Có các nút lướt sang trái hoặc phải hoặc dùng tác vụ lướt để xem tiếp các trang quảng cáo tiếp theo.
+- Quản lý các mặt hàng:
 
-- Panel giảm giá, deal hot, trả góp được đặt bên cạnh khung quảng cáo, phông chữ nổi bật.
+	+ Tải các mặt hàng mới lên website
 
-- Hiện dãy các ô chọn: Bộ lọc, Hãng, Giá, Dung tích, Kích thước, Tiện ích, Sản xuất tại, Chất liệu cửa tủ.
+	+ Loại bỏ những mặt hàng không còn bán nữa
 
-- Bên trong ô Bộ lọc: 
-	* Hãng: Samsung, Panasonic, Aqua, LG, Sharp,… 
-	* Giá: Hiện các khoảng giá mặc định: 5-8 triệu, 9-11 triệu, …. trên 30 triệu
+	+ Cập nhật hàng tồn kho lên hệ thống quản lý cửa hàng
 
-- Hoặc hiện thanh kéo chọn khoảng giá theo ý muốn.
-	* Dung tích: Dưới 150 lít, Từ 150-300 lít, trên 500 lít,…
-	* Kích thước: Hiện các kích thước thường đi theo Hãng sản phẩm.
-	* Tiện ích: Inverter tiết kiệm điện, Làm đá tự động, Lấy đá ngoài, Ngăn cấp đông,…
-	* Sản xuất tại: Thái Lan, Việt Nam, Nhật Bản, Philippines,…
-	* Chất liệu cửa tủ: Mặt gương soi, Mặt gương mờ, Giả gương, Thép, Kim loại, Thép.
+- Quản lý các đơn đặt hàng:
 
-- Hiện tìm kiếm nhiều: Tên các sản phẩm có lượt kiếm giảm dần từ trái sang phải.
+	+ Tiếp nhận những đơn đặt hàng mới
 
-- Ô sắp xếp: Theo giá tăng dần, Theo giá giảm dần, Sản phẩm nổi bật, Sản phẩm theo bộ lọc.
+	+ Các trạng thái của đơn: tiếp nhận, đang xử lý, đang vận chuyển, đã giao 
 
-- Phía dưới hiện danh sách cách máy giặt hiện theo ô chọn sắp xếp. Hiện hình ảnh và các thông tin đi kèm của từng loại máy được chọn xem.
+	+ Nếu khách hàng hủy order trước khi vận chuyển ==> gọi điện báo cho quản lý kho rồi xóa order
 
+	+ Nếu khách hàng hủy order ở trạng thái đã giao ==> tiếp nhận thông tin từ nhân viên
+giao hàng và xóa order
 
-</details>
-
-## ✨MENU MÁY GIẶT <img src="https://d1nhio0ox7pgb.cloudfront.net/_img/g_collection_png/standard/256x256/laundry_machine.png" width=20 height=20></img>
-
-<details>
-<summary>a. User stories</summary>
-
-- Khung quảng cáo máy giặt: 
-	* Phiên bản năm nay nổi bật ở trang nhất, tiếp theo là các trang quảng cáo các máy giặt khác.
-	* Panel giảm giá, deal, trả góp không lãi suất. 
-
-- Dãy các ô: Bộ lọc, Hãng, Loại máy, Giá, Khối lượng giặt, Kích thước, Tiện ích.
-
-- Hình ảnh thực tế của sản phẩm hiện cùng kích thước và các thông tin.
+- Tiếp nhận và phản hồi các feedback, đánh giá và thắc mắc của khách hàng
 
 </details>
 
 <details>
-<summary>b. Thiết kế giao diện</summary>
+<summary>c. Administrator</summary>
 
-- Khung quảng cáo nằm phía dưới mục chọn các sản phẩm, hiện các thông báo về phiên bản máy giặt mới nhất. Có các nút sang trái hoặc sang phải hoặc sử dụng tác vụ lướt để xem thêm các quảng cáo máy giặt mới nhất.
+- Chịu trách nhiệm cho nội dung và cách thiết kế website
 
-- Bên cạnh khung quảng cáo là panel giảm giá, các deal cho khách hàng cũ, trả góp không lãi suất.
+- Kiểm soát hoạt động ra vào website của người dùng nhằm ngăn chặn website không bị tấn công DDoS
 
-- Phía dưới khung quảng cáo là các 1 dãy các ô chọn: Bộ lọc, Hãng, Loại máy, Giá, Khối lượng giặt, Kích thước, Tiện ích. 
-
-- Bên trong ô Bộ lọc:
-	* Hãng: LG, SamSung, Panasonic, Toshiba, Electrolux,…
-	* Loại máy: cửa ngang, cửa trên, tủ chăm sóc quần áo.
-	* Giá: hiện các khoảng giá mặc định: dưới 5 triệu, 5-7 triệu, 7-10 triệu,…
-
-- Hoặc hiện thanh kéo chọn giá:
-	* Khối lượng giặt: hiện các khoảng khối lượng mặc định: dưới 8kg, 8-10kg,…
-	* Kích thước: Thường hiện theo mục loại máy hoặc khách hàng có thể nhập kích thước mong muốn và hiện ra kết quả sai số gần giống nhất.
-	* Tiện ích: tiết kiệm điện, sấy nhanh, giặt đồ mềm, phân bổ nước xả nước giặt riêng,…
-   
-- Hoặc nhấp vào bộ lọc để chỉnh sửa tất cả các ô chọn trên:
-
-- Hiện dòng các tìm kiếm nhiều: Tên sản phẩm có lượt tìm kiếm nhiều nhất, giảm dần từ trái sang phải.
-
-- Hiện ô chọn sắp xếp: theo nổi bật nhất, giá cao đến thấp, giá thấp đến cao, theo phù hợp.
-
-- Phía dưới hiện danh sách cách máy giặt hiện theo ô chọn sắp xếp. Hiện hình ảnh và các thông tin đi kèm của từng loại máy được chọn xem.
-
-
+- Xử lý các vấn đề kỹ thuật và rủi ro bảo mật 
 
 </details>
 
-## ✨MENU TV :tv:
+## ✨YÊU CẦU CHỨC NĂNG CỦA HỆ THỐNG
 
 <details>
-<summary>a. User stories</summary>
-
-- Quảng cáo TV mới nhất nằm ở top
-
-- Phải có đầy đủ TV của các hãng:
-
-	* Sony
-	* Samsung
-	* LG
-	* TCL
-	
-- Những TV mới nhất
-
-- Một thanh gồm các filter để lọc ra những TV theo ý muốn
-
-
-- Tất cả TV, hoặc các TV thỏa yêu cầu của filter đều hiển thị ra hết trên cùng trang
-</details>
-
-<details>
-<summary>b. Thiết kế giao diện</summary>
-
-- Một tấm quảng cáo TV mới nhất, hình chữ nhật, trải hết chiều rộng của màn hình, chính giữa là hình smartphone, ở top trang web
-
-- Bộ lọc gồm các tiêu chí:
-
-	* Hãng: Sony, Samsung, LG, TCL
-
-	* Kích cỡ màn hình: 27 -> 110 inch
-
-	* Giá: từ <= 5tr --> >=85 tr
-
-	* Độ phân giải: HD, 2K, 4K, 8K, Full HD
-
-	* Tiện ích: 
-			
-		+ Tìm kiếm bằng giọng nói tiếng Việt
-
-		+ Bluetooth
-
-		+ Google Assistant
-
-		+ Cast smartphone to TV
-
-	* Hệ điều hành: Android, webOS, TizenOS, Google TV
-
-	* Các TV được sắp xếp theo thứ tự giá (chưa tính sale off) giảm dần từ trái sang phải, từ trên xuống dưới
-
-</details>
-
-## ✨MENU MÁY LẠNH :cool:
-
-<details>
-<summary>a. User stories</summary>
-
-- Phần đầu trang web:
-	* Poster quảng cáo sản phẩm đang được sale off, chương trình khuyến mãi (mua sản phẩm… sẽ được tặng…), có hình ảnh chủ đề 
-	* Hình ảnh quảng cáo các sản phẩm được dùng thịnh hành nhất trong thời gian gần đây, mỗi sản phẩm gồm có các mục:
-
-- Nội dung:
-	* Bộ lọc: 
-
-		+ Loại máy: 1 chiều (chỉ làm lạnh), 2 chiều (có sưởi ấm)
-	
-		+ Kiểu dáng: Máy lạnh tủ đứng, Máy lạnh âm trần, Máy lạnh treo tường
-
-		+ Hãng: Panasonic, DAIKIN, TOSHIBA, SAMSUNG, LG, SHARP, AQUA, Funiki, Beko
-
-		+ Công suất làm lạnh: 0.8 HP, 1 HP, 1.5 HP, 2 HP, 2.5 HP, > 2.5 HP
-
-		+ Giá: < 7M, Từ 7–9M, 9-12M, 12-15M, 15-20M, > 20M (đơn vị tính: VNĐ)
-
-		+ Công nghệ Inverter: Có, Không
-
-		+ Tiện ích:
-
-			. Tạo ion không khí
-			. Màn hình hiển thị nhiệt độ trên dàn lạnh
-			. Hoạt động siêu êm
-			. Chế độ ngủ tránh buốt
-			. Bộ lọc bụi mịn
-			. Có Wifi, chỉnh bẳng điện thoại
+<summary>a. Khách hàng</summary>
 
 </details>
 
 <details>
-<summary>b. Thiết kế giao diện</summary>
-
-- Mục chọn loại máy lạnh: khi khách hàng nhấn chọn 1 loại máy lạnh theo kiểu dáng thì sẽ hiện ra list loại sản phẩm mà khách hàng mong muốn
-
-- Mục tìm kiếm  nhiều: hiện ra các hãng, các loại máy lạnh, giá cả máy lạnh được khách hàng ưu tiên chọn nhiều nhất
-
-- Hiện tất cả các loại máy lạnh được bán tại điện máy xanh, mỗi sản phẩm được chia ra thành từng khung, tromg mỗi khung như vậy sẽ có những thông tin về sản phẩm:
-
-	* Hình ảnh sản phẩm 
-	* Tên, mã sản phẩm, công suất làm lạnh 
-	* Giá trước khi giảm, giá sau khi giảm
-	* Đánh giá sao để biết mức độ yêu chuộng của khách hàng đối với sản phẩm đó
-	* Số lượng người đánh giá sản phẩm
-	* So sánh các mặt hàng: nếu chọn mục này, khách hàng có thể chọn ra các sản phẩm cùng hoặc khác loại để đem so sánh về các tiêu chí như: giá cả, công nghệ làm lạnh, đặc tính của sản phầm, tiện ích của mỗi máy lạnh, thông số kỹ thuật, mức tiêu thụ điện năng, khả năng lọc không khí
-
-- Các thao tác của khách hàng trên trang web:
-	* Khi khách hàng nhấn chọn 1 sản phẩm thì sẽ hiện ra trang web mới có những thông tin:
-		+ Phần đầu: tên, mã sản phẩm 
-		+ Hình ảnh chụp chi tiết, liệt kê ra những điểm nổi bật của sản phẩm
-		+ Nêu ra những điểm nổi bật của máy lạnh:
-			. Tiết kiệm điện hay không?
-			. Chức năng và mức độ làm lạnh nhanh như thế nào?
-			. Cấu tạo của cánh quạt giúp ích như thế nào? 
-			. Công suất mạnh hay yếu?
-
-- Các thông tin thêm về các dịch vụ của sản phẩm: 
-	* Lắp đặt miễn phí hay không?
-	* Bảo hảnh bao nhiêu năm
-	* Địa điểm bảo hành
-	* Hình thức giao hàng
-	* Dịch vụ hút chân không miễn phí
-
-- Thông tin chi tiết về sản phẩm:
-	* Thông số kỹ thuật của máy lạnh
-	* Hình ảnh có kèm chú thích từng bộ phận của máy lạnh
-	* Thiết kế của sản phẩm
-	* Loại motor và công suất hoạt động
-	* Bảng điều khiển
-
-- Thông tin khuyến mãi
-	* Giá cả và thời gian khuyến mãi dự kiến
-	* Các hình thức khuyến mãi
-
-- Mục điền thông tin địa chỉ nhận hàng
-
-- Những ưu đãi áp dụng cho các khách hàng lần đầu mua
-
-- Thông tin về các app, hệ thống giúp khách hàng dễ dàng tìm hiểu, liên hệ với Điện máy xanh để được phục vụ, giải đáp thắc mắc về vấn đề của sản phẩm
-
-- Đánh giá sản phẩm:
-	* Đánh giá thông qua trung bình số ngôi sao khách hàng vote
-	* Có vấn đề về sản phẩm, khách hàng có thể viết đánh giá, chụp hình ảnh lên mục này để được các nhân viên chăm sóc khách hàng phục vụ tốt nhất. Tại đây, cũng có thể xem đánh giá của khách hàng khác
-
--	Hình thức mua:
-	* Mua trả liền: chuyển tiền online
-	* Mua trả góp: trả góp bằng thẻ (Visa, Mastercard…) hoặc trả tiền mặt
-
-</details>
-
-## ✨MENU QUẠT <img src="https://img.freepik.com/free-icon/big-propeller_318-100451.jpg" width=30 height=20></img>
-<details>
-<summary>a. User stories</summary>
-
-- Phần đầu của trang web:
-
-	* Poster quảng cáo sản phẩm đang được sale off, chương trình khuyến mãi (mua sản phẩm… sẽ được tặng…)
-
-	* Hình ảnh quảng cáo các sản phẩm được dùng thịnh hành nhất trong thời gian gần đây, mỗi sản phẩm gồm có các mục:
-
-- Hình ảnh sản phẩm đi kèm
-
-- Tên, mã sản phẩm
-
-- Giá hiện tại, giá đã được giảm (nếu có)
-
-- Đánh giá sao, số lượng đánh giá sản phẩm
-
-- So sánh với giá của các sản phẩm khác
-
-- Bộ lọc:
-
-	* Loai quạt: Quạt treo tường, quạt đứng, quạt lửng, quạt sạc điện, quạt sàn, quạt trần
-
-	* Hãng: SENKO, ASIA, MITSUBISHI, TOSHIBA, SHARP, SUNHOUSE, KANGAROO, LIFAN, AC, GREE
-
-	* Giá: Dưới 300K, từ 300 đến 500K, từ 500K đến 1M trở lên, từ 1 đến 2M, trên 2M (đơn vị tính: VNĐ)
-
-	* Số cánh quạt: 4 cánh, 5 cánh, 6 cánh
-
-- Chức năng tiện ích mong muốn:
-
-	* Có remote:
-
- 	* Hẹn giờ tắt
-
-	* Có inverter
-
-	* Có đèn
-
-- Các thông tin thêm mà người dùng muốn: 
-
-   * Hình thức giao hàng
-
-   * Giảm giá
-
-   * Trả góp 
-
-   * Chọn ra những mẫu mới nhất
+<summary>b. Nhân viên bán hàng</summary>
 
 </details>
 
 <details>
-<summary>b. Thiết kế giao diện</summary>
-
-- Mục chọn loại quạt: khi khách hàng nhấn chọn 1 loại quat thì sẽ hiện ra list loại sản phẩm mà khách hàng mong muốn
-
-- Mục tìm kiếm  nhiều: hiện ra các hãng, các loại quạt, giá cả được khách hàng ưu tiên chọn nhiều nhất
-
-- Hiện tất cả các loại quạt được bán tại điện máy xanh, mỗi sản phẩm được chia ra thành từng khung, trong mỗi khung như vậy sẽ có những thông tin về sản phẩm:
-
-   * Hình ảnh sản phẩm 
-
-   * Tên, mã sản phẩm, công suất hoạt động 
-
-   * Giá trước khi giảm, giá sau khi giảm
-
-   * Đánh giá sao để biết mức độ yêu chuộng của khách hàng đối với sản phẩm đó
-
-   * Số lượng người đánh giá sản phẩm
-
-   * So sánh các mặt hàng: nếu chọn mục này, khách hàng có thể chọn ra các sản phẩm cùng hoặc khác loại để đem so sánh về các tiêu chí như: giá cả, chất lượng, đặc tính của sản phầm, tiện ích của mỗi quạt, thông số kỹ thuật
-
-   * Thông tin về bảo hành sản phẩm, hình thức giao hàng, các chương trình khuyến mãi
-
-- Các thao tác của khách hàng trên trang web:
-	* Khi khách hàng nhấn chọn 1 sản phẩm thì sẽ hiện ra trang web mới có những thông tin:
-	* Phần đầu: tên, mã sản phẩm 
-	* Hình ảnh chụp chi tiết về sản phẩm: 
-
-- Nêu ra những điểm nổi bật của quạt:
-	* Thiết kế tiện lợi phù hợp cho không gian, 
-	* Hoạt động công suất bao nhiêu W?, 
-	* Cấu tạo của cánh quạt giúp ích như thế nào?, 
-	* Các nút điều chỉnh của quạt
-
-- Các thông tin về bảo hành sản phẩm: 
-	* Bảo hảnh bao nhiêu năm
-	* Địa điểm bảo hành; 
-	* Hình thức giao hàng
-
-- Thông tin chi tiết về sản phẩm:
-	* Thông số kỹ thuật của quạt
-	* Hình ảnh có kèm chú thích từng bộ phận của quạt
-	* Thiết kế của sản phẩm
-	* Loại motor và công suất hoạt động
-	* Mức gió, chế độ gió
-	* Bảng điều khiển
-
-- Thông tin khuyến mãi:
-	* Giá cả và thời gian khuyến mãi dự kiến
-
-- Các hình thức khuyến mãi:
-	* Mục điền thông tin địa chỉ nhận hàng
-	* Những ưu đãi áp dụng cho các khách hàng lần đầu mua
-	* Thông tin về các app, hệ thống giúp khách hàng dễ dàng tìm hiểu, liên hệ với Điện máy xanh để được phục vụ các vấn đề của sản phẩm
-
-- Đánh giá sản phẩm:
-	* Đánh giá thông qua trung bình số ngôi sao khách hàng vote
-	* Có vấn đề về sản phẩm, khách hàng có thể viết đánh giá, chụp hình ảnh lên mục này để được các nhân viên chăm sóc khách hàng phục vụ tốt nhất. Tại đây, cũng có thể xem đánh giá của khách hàng khác 
-
-
+<summary>c. Administrator</summary>
 
 </details>
 
-***
