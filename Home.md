@@ -109,7 +109,7 @@
 không cần vác chân tới cửa hàng để viết giấy và bỏ vào hộp thư góp ý
 
 
-## ✨User stories :computer:
+## ✨USER STORIES :computer:
 
 Với tư cách là một khách hàng, tôi muốn:
 
@@ -127,24 +127,44 @@ Với tư cách là một khách hàng, tôi muốn:
 
 - Được hỗ trợ và giải quyết mọi vấn đề với đơn hàng của tôi
 
-## ✨MENU TỦ LẠNH <img src="https://belurkitchen.com/wp-content/uploads/2020/05/002-smart-refrigerator.png" width=30 height=20></img>
+## ✨PHÂN TÍCH BUSINESS ROLE <img src="https://belurkitchen.com/wp-content/uploads/2020/05/002-smart-refrigerator.png" width=30 height=20></img>
 
 <details>
-<summary>a. User stories</summary>
+<summary>a. Khách hàng</summary>
 
-- Khung quảng cáo tủ lạnh đời mới nhất, tiếp theo là những trang quảng cáo tủ lạnh đang giảm giá hoặc phiên bản mới. 
+- Duyệt sản phẩm theo các cách:
 
-- Panel giảm giá, deal hot, trả góp,…
+	+ Duyệt theo kết quả tìm kiếm
 
-- Dãy các ô chọn: Bộ lọc, Hãng, Giá, Dung tích, Kích thước, Tiện ích, Sản xuất tại, Chất liệu cửa tủ.
+	+ Duyệt theo từng loại sản phẩm
 
-- Hình ảnh thực tế của các sản phẩm hiện cùng thông tin.
+	+ Duyệt ở ngay trang chủ của website
+
+- Xem những thuộc tính của một sản phẩm như: hình minh họa, giá cả, các thông số kỹ thuật, đánh giá
+
+- So sánh hai sản phẩm thuộc cùng 1 loại với nhau dựa trên các thuộc tính của chúng
+
+- Thêm sản phẩm muốn mua vào giỏ hàng
+
+- Thực hiện thanh toán giỏ hàng với các bước:
+
+	+ Điền họ tên
+
+	+ Điền số điện thoại
+
+	+ Điền địa chỉ giao hàng
+
+	+ Chọn hình thức thanh toán: Internet Banking hoặc trả tiền mặt
+
+- Sau khi mua một món hàng xong, khách hàng có thể cho số sao đánh giá và feedback
+
+- Khách hàng có thể liên hệ tổng đài của cửa hàng hoặc gửi mail để nhờ hỗ trợ hoặc giải đáp thắc mắc về đơn hàng, bảo hành hoặc chất lượng sản phẩm. Mỗi mục đích sẽ có một số điện thoại riêng
 
 
 </details>
 
 <details>
-<summary>b. Thiết kế giao diện</summary>
+<summary>b. Nhân viên bán hàng</summary>
 
 - Khung quảng cáo đặt dưới mục chọn các sản phẩm, trang đầu tiên về máy giặt phiên bản mới nhất. Có các nút lướt sang trái hoặc phải hoặc dùng tác vụ lướt để xem tiếp các trang quảng cáo tiếp theo.
 
