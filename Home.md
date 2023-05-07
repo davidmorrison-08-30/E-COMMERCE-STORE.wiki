@@ -21,193 +21,111 @@
 
 # <h1 align="center">:fire: QUẢN LÝ CỬA HÀNG BÁN THIẾT BỊ ĐIỆN TỬ :fire:</h1>
 
-## ⭐SƠ LƯỢC VỀ TRANG WEB CỬA HÀNG BÁN THIẾT BỊ ĐIỆN TỬ 💡💡
+## ⭐GIỚI THIỆU💡💡
 
 <details>
 
-<summary>a. Thành phần cơ bản</summary>
+<summary>a. Hoàn cảnh</summary>
 
-- Trang chủ (Home)
+- Internet phổ biến, nhu cầu mua sắm online ngày càng cao
 
-- Các menu: điện thoại, laptop, tủ lạnh, máy giặt, TV, máy lạnh, quạt
+- Cửa hàng ngày càng có nhiều nhân viên, số lượng mặt hàng ==> quản lý bằng giấy bút trở nên bất khả thi
 
-- Các sản phẩm hiển thị dưới dạng các thumbnail hình chữ nhật (sẽ được mô tả kỹ ở 
-những phần dưới)
-
-- Thông tin liên hệ cửa hàng
+👉 Cần phải có một website để quản lý cửa hàng bán thiết bị điện tử 
 
 </details>
 <details>
 
-<summary>b. Thành phần khác</summary>
+<summary>b. Cửa hàng bán những gì?</summary>
 
-- Thông tin khuyến mãi
+- Điện thoại
 
-- Quảng cáo các sản phẩm mới nhất
+- Laptop
 
-</details>
+- Tủ lạnh
 
-## ✨TRANG CHỦ/HOME :house:
+- Máy giặt
 
-<details>
+- TV
 
-<summary>a. User stories</summary>
+- Máy lạnh
 
-- Chương trình khuyến mãi của cửa hàng
-	
-- Logo + tên cửa hàng
-
-- Thanh tìm kiếm
-
-- Một thanh menu:
-
-	* Điện thoại (smartphone/cục gạch)
-	* Laptop
-	* Tủ lạnh
-	* Máy giặt
-	* TV
-	* Máy lạnh
-	* Quạt
-
-- Những mặt hàng mới nhất
-
-- Thông tin liên hệ
+- Quạt
 
 </details>
 
 <details>
+<summary>c. Sơ lược trang wiki</summary>
 
-<summary>b. Thiết kế giao diện</summary> 
+- Yêu cầu của website
 
-- Trên cùng là một ô hình chữ nhật trải hết chiều rộng của màn hình ghi thông tin khuyến mãi của cửa hàng gồm có:
+- Mục tiêu của website
 
-        * Khoảng thời gian diễn ra chương trình khuyến mãi
+- User stories
 
-        * % giảm giá
-
-        * Quà tặng (ví dụ: mua 2 tặng 1)
-
-- Ở góc bên trái trên cùng là logo của cửa hàng, đứng cạnh là tên của cửa hàng
-
-- Nằm cùng hàng với logo và tên, ở "giữa" chiều rộng của màn hình là thanh tìm kiếm có label = "Bạn tìm gì?..."
-
-- Bên dưới thanh tìm kiếm là một thanh gồm các menu mặt hàng, theo thứ tự từ trái sang phải:
-
-	* Điện thoại (smartphone/cục gạch)
-	* Laptop
-	* Tủ lạnh
-	* Máy giặt
-	* TV
-	* Máy lạnh
-	* Quạt
-
-- Bên dưới thanh menu là phần liệt kê các sản phẩm mới nhất
-
-- Mỗi sản phẩm hiển thị dưới dạng thumbnail, trong một ô hình chữ nhật. Trong ô này, dưới hình 
-  sản phẩm còn có các thông tin: tên sản phẩm, giá, % sale off (nếu có), số sao đánh giá 
-  trung bình của khách hàng, số khách hàng đã đánh giá. Mỗi thông tin được trình bày 
-  trên một dòng. Giá và % sale off được in đậm, trở nên nổi bật nhất trong ô thumbnail
-
-
-- Cuối trang chủ, ở góc bên trái là thông tin liên hệ cửa hàng bao gồm:
-
-	* Tổng đài hỗ trợ: gọi mua, khiếu nại, bảo hành
-
-	* Trang fanpage
-
-	* Tài khoản Zalo
-
-	* Email
-
-- Các đặc điểm của trang chủ được mô tả ở gạch đầu dòng thứ 1, 2, 3, 4 và 6 cũng được áp dụng 
- cho toàn bộ các trang web khác có URL ở dạng `http://dienmayxanh.com/...` 
+- Business roles của khách hàng, nhân viên bán hàng và administrator
 
 </details>
 
-
-## ✨MENU ĐIỆN THOẠI :iphone:
+## ✨YÊU CẦU CỦA WEBSITE :house:
 
 <details>
-<summary>a. User stories</summary>
 
-- Quảng cáo điện thoại mới nhất (đính kèm ưu đãi) nằm ở đầu trang
+<summary>a. Giao diện</summary>
 
-- Phải có đầy đủ điện thoại của các hãng:
- 	* Samsung
- 	* Apple
- 	* Xiaomi
- 	* Oppo
 
-- Một thanh gồm các filter để lọc ra những điện thoại theo ý muốn
+- Thiết kế đẹp mắt (tham khảo dienmayxanh), khách hàng dễ dàng làm quen và sử dụng 
 
-- Các tiêu chí bao gồm:
-  	* Hãng
-  	* Dung lượng lưu trữ
-  	* Phân khúc giá
-  	* Nhu cầu
-  	* Năm ra mắt
+- Trang web có thể sử dụng được trên cả desktop và smartphone
 
-- Các điện thoại thỏa yêu cầu của filter đều hiển thị ra hết trên cùng trang(sẽ hiển thị tất cả nếu bộ lọc không được sử dụng)
+- Có công cụ tìm kiếm và filter
+
+- Có đầy đủ các kênh thông tin liên hệ của cửa hàng
 
 </details>
 
 <details>
-<summary>b. Thiết kế giao diện</summary>
 
-- Một tấm quảng cáo điện thoại mới nhất, hình chữ nhật, trải hết chiều rộng của màn hình, ở ngay bên dưới là danh sách các điện thoại còn hàng thỏa filter.
+<summary>b. Hệ thống</summary> 
 
-- Bộ lọc gồm các tiêu chí:
- 	* Hãng: Apple, Samsung, Xiaomi, Oppo
- 	* Dung lượng lưu trữ: từ 32GB đến 1TB
- 	* Giá: từ dưới 5 triệu --> trên 30 triệu
- 	* Nhu cầu: Gọn nhẹ, chơi game, quay phim chụp ảnh
- 	* Năm ra mắt: Từ năm 2018 đến nay
+- Bảo đảm việc thanh toán phải an toàn để bảo vệ dữ liệu khách hàng và các giao dịch tài chính.
 
-- Các điện thoại được sắp xếp theo thứ tự giá (chưa tính sale off) giảm dần từ trái sang phải, từ trên xuống dưới
+- Bảo đảm việc xử lý đơn hàng và giao hàng phải hoạt động chính xác và đúng thời gian
+
+- Quản lý được hàng tồn kho 
 
 </details>
 
-## ✨MENU LAPTOP :computer:
 
-<details>
-<summary>a. User stories</summary>
+## ✨MỤC TIÊU CỦA WEBSITE :iphone:
 
-- Quảng cáo laptop mới nhất (đính kèm ưu đãi) nằm ở đầu trang
+- Tìm hiểu về cách xây dựng website bán thiết bị điện tử
 
-- Phải có đầy đủ laptop của các hãng:
- 	* Dell
- 	* Asus
- 	* HP
- 	* Macbook
- 	* MSI
+- Tăng doanh thu bán hàng và thu hút khách hàng
 
-- Một thanh gồm các filter để lọc ra những laptop theo ý muốn
+- Cải thiện việc giữ chân khách hàng và sự hài lòng của khách hàng
 
-- Các tiêu chí filter bao gồm:
-  	* Hãng
-  	* CPU sử dụng
-  	* Phân khúc giá
-  	* Nhu cầu
-  	* Năm ra mắt
+- Khách hàng có thể feedback dễ dàng ngay sau khi mua sản phẩm,
+không cần vác chân tới cửa hàng để viết giấy và bỏ vào hộp thư góp ý
 
-- Các điện thoại thỏa yêu cầu của filter đều hiển thị ra hết trên cùng trang (sẽ hiển thị tất cả nếu bộ lọc không được dùng)
 
-</details>
+## ✨User stories :computer:
 
-<details>
-<summary>b. Thiết kế giao diện</summary>
+Với tư cách là một khách hàng, tôi muốn:
 
-- Một tấm quảng cáo laptop mới nhất, hình chữ nhật, trải hết chiều rộng của màn hình, ở ngay bên dưới là danh sách các điện thoại còn hàng thỏa filter
+- Duyệt và tìm kiếm các thiết bị điện tử theo nhiều tiêu chí khác nhau
 
-- Bộ lọc gồm các tiêu chí:
-  	* Hãng: Dell, Asus, HP, Macbook, MSI
-  	* CPU sử dụng: Intel , AMD
-  	* Giá: từ dưới 10 triệu --> trên 40 triệu
-  	* Nhu cầu: Gọn nhẹ, chơi game, laptop văn phòng, đồ họa - kỹ thuật
-  	* Năm ra mắt: Từ năm 2018 đến nay
+- Đọc mô tả sản phẩm chi tiết, thông số kỹ thuật và đánh giá
 
-- Các laptop được sắp xếp theo thứ tự giá (chưa tính sale off) giảm dần từ trái sang phải, từ trên xuống dưới
-</details>
+- So sánh các sản phẩm một cách trực quan
+
+- Có một "giỏ hàng" online để mua hàng
+
+- Để lại feedback và rating
+
+- Lịch sử mua hàng trước đó được lưu lại
+
+- Được hỗ trợ và giải quyết mọi vấn đề với đơn hàng của tôi
 
 ## ✨MENU TỦ LẠNH <img src="https://belurkitchen.com/wp-content/uploads/2020/05/002-smart-refrigerator.png" width=30 height=20></img>
 
