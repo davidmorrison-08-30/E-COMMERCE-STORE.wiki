@@ -206,6 +206,19 @@ giao hàng và xóa order
 <details>
 <summary>a. Khách hàng</summary>
 
+- Khách hàng muốn mua hoặc xem sản phẩm có thể bấm chọn vào ô tìm kiếm sản phẩm mong muốn ==> lúc này sẽ hiện ra hình ảnh kèm thông tin cơ bản nhất của sản phẩm(tên sản phẩm, hãng, giá cả, giá sale). 
+
+- Nếu muốn tiện lợi hơn khách hàng có thể bấm chọn sản phẩm theo thông tin cơ bản mà trang web đã cung cấp sẵn => lúc này kết quả sản phẩm hiện ra sẽ được lọc ra gần sát với thông tin sản phẩm mà khách hàng chọn. Ví dụ: khách hàng chọn mua tivi thì sẽ thực hiện chọn để lọc ra kết quả nhanh nhất: bấm vào mục tivi -> hãng -> giá -> độ phân giải -> loại tivi -> tiện ích
+
+-Khách hàng có thể bấm chọn sản phẩm ngay tại trang chủ website 
+
+- Nếu muốn xem chi tiết các thông tin: thông số kỹ thuật, chức năng, hình thức trả tiền, khuyến mãi... thì phải bấm vào sản phẩm đó
+
+- Khách hàng khi mua cảm thấy còn phân vân không biết sản phẩm này có phù hợp không, có quá nhiều loại, nhiều hãng nên không biết chọn thể nào. Trang web đã có mục so sánh các sản phẩm. Bấm vào mục so sánh -> chọn ra một vài sản phẩm của hãng khác mà khách hàng phân vân ==> hiện ra thông tin chi tiết của từng sản phẩm KH chọn để KH dễ dàng theo dõi, so sánh với nhau
+
+- Khi bấm vào mua sản phẩm và điền tất cả thông tin của khách hàng thì sẽ được xuất ra một hóa đơn xác nhận là KH mua sản phẩm đó
+
+- KH có thể cho sao và viết đánh giá sản phẩm trên website
 </details>
 
 <details>
