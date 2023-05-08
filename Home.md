@@ -210,7 +210,7 @@ giao hàng và xóa order
 
 - Nếu muốn tiện lợi hơn khách hàng có thể bấm chọn sản phẩm theo thông tin cơ bản mà trang web đã cung cấp sẵn => lúc này kết quả sản phẩm hiện ra sẽ được lọc ra gần sát với thông tin sản phẩm mà khách hàng chọn. Ví dụ: khách hàng chọn mua tivi thì sẽ thực hiện chọn để lọc ra kết quả nhanh nhất: bấm vào mục tivi -> hãng -> giá -> độ phân giải -> loại tivi -> tiện ích
 
--Khách hàng có thể bấm chọn sản phẩm ngay tại trang chủ website 
+- Khách hàng có thể bấm chọn sản phẩm ngay tại trang chủ website 
 
 - Nếu muốn xem chi tiết các thông tin: thông số kỹ thuật, chức năng, hình thức trả tiền, khuyến mãi... thì phải bấm vào sản phẩm đó
 
