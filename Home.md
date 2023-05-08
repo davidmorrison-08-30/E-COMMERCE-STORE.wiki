@@ -21,6 +21,32 @@
 
 # <h1 align="center">:fire: QUẢN LÝ CỬA HÀNG BÁN THIẾT BỊ ĐIỆN TỬ :fire:</h1>
 
+## ✨MÔ TẢ CỬA HÀNG
+
+<details>
+
+<summary>a. Bố trí và thiết kế</summary>
+
+</details>
+
+<details>
+
+<summary>b. Kho hàng</summary>
+
+</details>
+
+<details>
+
+<summary>c. Dịch vụ khách hàng</summary>
+
+</details>
+
+<details>
+
+<summary>d. Trải nghiệm tại cửa hàng</summary>
+
+</details>
+
 ## ⭐GIỚI THIỆU💡💡
 
 <details>
