@@ -31,7 +31,7 @@
 
 - Chuyên bán nhiều loại thiết bị điện tử gồm: điện thoại, laptop, TV, máy giặt, tủ lạnh, máy lạnh, quạt
 
-- Thời gian mở cửa: từ 9 giờ đến 20 giờ hằng ngà
+- Thời gian mở cửa: từ 9 giờ đến 20 giờ hằng ngày
 
 </details>
 
