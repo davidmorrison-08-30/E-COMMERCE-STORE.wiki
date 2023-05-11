@@ -209,6 +209,16 @@ giao hàng và xóa order
 
 - Tiếp nhận và phản hồi các feedback, đánh giá và thắc mắc của khách hàng
 
+- Quản lý khách hàng:
+  
+        + Xem thông tin khách hàng
+
+        + Thực hiện những thay đổi trong thông tin của khách hàng
+
+        + Xem lịch sử mua hàng của khách hàng
+
+- Quản lý các chương trình khuyến mãi
+
 </details>
 
 <details>
