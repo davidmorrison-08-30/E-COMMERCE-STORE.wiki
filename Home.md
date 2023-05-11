@@ -227,6 +227,8 @@ giao hàng và xóa order
 <details>
 <summary>a. Khách hàng</summary>
 
+- Khách hàng muốn thêm sản phẩm vào giỏ hàng hoặc muốn truy cập vào giỏ hàng thì phải tạo tài khoản
+
 - Khách hàng muốn mua hoặc xem sản phẩm có thể bấm chọn vào ô tìm kiếm sản phẩm mong muốn ==> lúc này sẽ hiện ra hình ảnh kèm thông tin cơ bản nhất của sản phẩm(tên sản phẩm, hãng, giá cả, giá sale). 
 
 - Nếu muốn tiện lợi hơn khách hàng có thể bấm chọn sản phẩm theo thông tin cơ bản mà trang web đã cung cấp sẵn => lúc này kết quả sản phẩm hiện ra sẽ được lọc ra gần sát với thông tin sản phẩm mà khách hàng chọn. Ví dụ: khách hàng chọn mua tivi thì sẽ thực hiện chọn để lọc ra kết quả nhanh nhất: bấm vào mục tivi -> hãng -> giá -> độ phân giải -> loại tivi -> tiện ích
