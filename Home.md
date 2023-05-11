@@ -252,5 +252,64 @@ giao hàng và xóa order
 <details>
 <summary>c. Administrator</summary>
 
+<details>
+
+<summary>1. Quản lý sản phẩm</summary>
+
+- Quản lý các sản phẩm trong cửa hàng bao gồm:
+
+  + Thêm, xóa, sửa sản phẩm 
+
+  + Cập nhật thông tin sản phẩm 
+
+  + Cập nhật chương trình khuyến mãi của sản phẩm 
+
+  + Quản lý số lượng sản phẩm trong kho, giảm thiểu tình trạng tồn kho hoặc thiếu hụt sản phẩm
+
+</details>
+
+<details>
+<summary>2. Quản lý nhân viên</summary>
+
+- Thêm, sửa, xóa thông tin nhân viên
+
+- Phân quyền truy cập cơ sở dữ liệu cho nhân viên
+
+- Nắm bắt được khối lượng công việc của nhân viên 
+
+- Nắm bắt mức lương cũng như thực lãnh, thưởng, phạt của từng nhân viên
+
+</details>
+
+<details>
+<summary>3. Thống kê báo cáo</summary>
+
+- Tạo báo cáo định kỳ (theo tháng, quý, năm):
+
+  + Tổng doanh thu của cửa hàng 
+
+  + Doanh thu của cửa hàng tính theo từng mặt hàng
+
+  + Tổng số lượng sản phẩm đã được mua
+
+  + Số lượng sản phẩm của từng mặt hàng đã được mua
+
+  + Tổng lợi nhuận của cửa hàng
+
+  + Lợi nhuận của từng mặt hàng
+
+</details>
+
+<details>
+<summary>4. Quản lý hệ thống</summary>
+
+- Cập nhật thông tin website của cửa hàng
+
+- Sao lưu dữ liệu về sản phẩm, nhân viên, báo cáo doanh thu, mã nguồn của website
+
+- Cập nhật và bảo trì trực tiếp trên hệ thống
+
+</details>
+
 </details>
 
