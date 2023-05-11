@@ -226,6 +226,8 @@ giao hàng và xóa order
 
 - Chịu trách nhiệm cho nội dung và cách thiết kế website
 
+- Thống kê về tình hình kinh doanh của cửa hàng theo định kỳ (tháng, quý, năm)
+
 - Kiểm soát hoạt động ra vào website của người dùng nhằm ngăn chặn website không bị tấn công DDoS
 
 - Xử lý các vấn đề kỹ thuật và rủi ro bảo mật 
@@ -256,6 +258,64 @@ giao hàng và xóa order
 
 <details>
 <summary>b. Nhân viên bán hàng</summary>
+
+<details>
+<summary>1. Quản lý các mặt hàng</summary>
+
+- Thêm, xóa, sửa các sản phẩm
+
+- Thêm, xóa, sửa một mặt hàng nào đó (VD: laptop)
+
+- Thêm, xóa, sửa các sản phẩm còn tồn kho
+
+</details>
+
+<details>
+<summary>2. Quản lý đơn hàng</summary>
+
+- Tiếp nhận các đơn hàng mới
+
+- Cập nhật trạng thái đơn hàng 
+
+- Khi đơn hàng ở trạng thái "đang vận chuyển" thì gửi thời gian giao hàng đến nơi dự kiến cho khách hàng
+
+- Truy cập và truy xuất các dữ liệu đơn hàng chưa giao, đơn hàng bị khiếu nại hoặc bị hoàn trả
+
+</details>
+
+<details>
+<summary>3. Quản lý chương trình khuyến mãi</summary>
+
+- Cho phép nhân viên thêm, sửa, xóa các chương trình khuyến mãi 
+
+- Cập nhật thông tin chương trình khuyến mãi 
+
+- Thống kê các loại khách hàng (được administrator cho phép truy cập nhưng không được sửa, thêm, xóa) được áp dụng khuyến mãi 
+
+- Thống kê các sản phẩm được áp dụng cho chương trình khuyến mãi
+
+</details>
+
+<details>
+<summary>4. Tạo hóa đơn</summary>
+
+- Tạo và in hóa đơn cho khách hàng sau khi đơn hàng đã vượt qua trạng thái xử lý
+
+- Một hóa đơn bao gồm:
+
+	+ Họ và tên khách hàng
+
+	+ Tên và mã sản phẩm
+
+	+ Địa điểm nhận hàng: có các ô dưới dạng drop list để chọn: số nhà, tên đường, tên phường/xã, tên quận/huyện, tên thành phố/tỉnh 
+
+	+ Tổng tiền của đơn hàng
+
+	+ Thời gian giao hàng
+
+	+ Các yêu cầu khác
+
+</details>
 
 </details>
 
