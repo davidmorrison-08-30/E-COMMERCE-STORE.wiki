@@ -39,7 +39,7 @@
 <details>
 <summary>2. Quản lý đơn hàng</summary>
 
-- Tiếp nhận các đơn hàng mới
+- Tiếp nhận các đơn hàng mới, thông tin của một đơn hàng đã được nêu cụ thể ở phần business role
 
 - Cập nhật trạng thái đơn hàng 
 
