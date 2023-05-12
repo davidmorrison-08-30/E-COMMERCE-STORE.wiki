@@ -134,6 +134,8 @@ không cần vác chân tới cửa hàng để viết giấy và bỏ vào hộ
 
 Với tư cách là một khách hàng, tôi muốn:
 
+- Đăng ký tài khoản mới
+
 - Duyệt và tìm kiếm các thiết bị điện tử theo nhiều tiêu chí khác nhau
 
 - Đọc mô tả sản phẩm chi tiết, thông số kỹ thuật và đánh giá
