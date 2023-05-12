@@ -228,6 +228,8 @@ giao hàng và xóa order
 
 - Chịu trách nhiệm cho nội dung và cách thiết kế website
 
+- Quy định cách đặt tài khoản và mật khẩu cho khách hàng và nhân viên
+
 - Thống kê về tình hình kinh doanh của cửa hàng theo định kỳ (tháng, quý, năm)
 
 - Kiểm soát hoạt động ra vào website của người dùng nhằm ngăn chặn website không bị tấn công DDoS
@@ -323,6 +325,15 @@ giao hàng và xóa order
 
 <details>
 <summary>c. Administrator</summary>
+
+<details>
+<summary>1. Quy định cách tạo tài khoản cho khách hàng và nhân viên</summary>
+
+- Username: email
+
+- Password: ít nhất 12 ký tự, bắt đầu bằng chữ cái và phải có chữ hoa, chữ thường và chữ số
+
+</details>
 
 <details>
 
