@@ -127,7 +127,8 @@
 
 - Thêm, sửa, xóa thông tin nhân viên
 
-- Phân quyền truy cập cơ sở dữ liệu cho nhân viên
+- Phân quyền truy cập cơ sở dữ liệu cho nhân viên: nhân viên được truy cập các table nào, có được thực hiện chỉnh sửa trên các table ko, chỉnh sửa
+  tới cỡ nào,...
 
 - Nắm bắt mức lương cũng như thực lãnh, thưởng, phạt của từng nhân viên
 
