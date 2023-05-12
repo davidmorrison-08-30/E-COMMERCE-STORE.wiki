@@ -97,6 +97,9 @@
 
 - Username: mỗi username là duy nhất, muốn đặt như thế nào cũng được nhưng không được để trống
 
+- Nếu user đặt username mà bị trùng với một username khác thì hiển thị thông báo: "Mật khẩu đã được sử dụng" ngay dưới ô nhập mật khẩu, background
+ được tô màu đỏ
+
 - Password: ít nhất 12 ký tự, bắt đầu bằng chữ cái và phải có chữ hoa, chữ thường và chữ số
 
 </details>
