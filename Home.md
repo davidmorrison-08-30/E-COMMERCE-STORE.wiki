@@ -95,11 +95,11 @@ mọi sự cố mà khách hàng có thể gặp phải
 <summary>a. Giao diện</summary>
 
 
-- Thiết kế đẹp mắt (tham khảo dienmayxanh), khách hàng dễ dàng làm quen và sử dụng 
+- Thiết kế đẹp mắt, khách hàng dễ dàng làm quen và sử dụng 
 
 - Trang web có thể sử dụng được trên cả desktop và smartphone
 
-- Có công cụ tìm kiếm và filter
+- Có công cụ tìm kiếm và filter để lọc ra các sản phẩm mong muốn
 
 - Có đầy đủ các kênh thông tin liên hệ của cửa hàng
 
@@ -109,9 +109,11 @@ mọi sự cố mà khách hàng có thể gặp phải
 
 <summary>b. Hệ thống</summary> 
 
-- Bảo đảm việc thanh toán phải an toàn để bảo vệ dữ liệu khách hàng và các giao dịch tài chính.
+- Bảo đảm việc thanh toán phải an toàn để bảo vệ dữ liệu khách hàng và các giao dịch tài chính
 
 - Bảo đảm việc xử lý đơn hàng và giao hàng phải hoạt động chính xác và đúng thời gian
+
+- Thống kê được hoạt động kinh doanh của cửa hàng
 
 - Quản lý được hàng tồn kho 
 
@@ -243,9 +245,9 @@ giao hàng và xóa order
 <details>
 <summary>a. Khách hàng</summary>
 
-- Khách hàng muốn thêm sản phẩm vào giỏ hàng hoặc muốn truy cập vào giỏ hàng thì phải tạo tài khoản
+- Thao tác khi mua hàng online: Nhấn vào nút “Mua ngay”. Tiếp tục nhấn vào nút ”Địa chỉ giao hàng”. KH điền đầy đủ thông tin cần thiết, số lượng muốn mua và mã phiếu mua hàng để được giảm giá thêm (nếu có) để Điện máy XANH có thể liên lạc theo thông tin mà bạn cung cấp. Sau đó chọn hình thức thanh toán để xác nhận đơn hàng
 
-- Khách hàng muốn mua hoặc xem sản phẩm có thể bấm chọn vào ô tìm kiếm sản phẩm mong muốn ==> lúc này sẽ hiện ra hình ảnh kèm thông tin cơ bản nhất của sản phẩm(tên sản phẩm, hãng, giá cả, giá sale). 
+- Khách hàng muốn mua hoặc xem sản phẩm có thể bấm chọn vào ô tìm kiếm sản phẩm mong muốn ==> lúc này sẽ hiện ra hình ảnh kèm thông tin cơ bản nhất của sản phẩm (tên sản phẩm, hãng, giá cả, giá sale)
 
 - Nếu muốn tiện lợi hơn khách hàng có thể bấm chọn sản phẩm theo thông tin cơ bản mà trang web đã cung cấp sẵn => lúc này kết quả sản phẩm hiện ra sẽ được lọc ra gần sát với thông tin sản phẩm mà khách hàng chọn. Ví dụ: khách hàng chọn mua tivi thì sẽ thực hiện chọn để lọc ra kết quả nhanh nhất: bấm vào mục tivi -> hãng -> giá -> độ phân giải -> loại tivi -> tiện ích
 
@@ -257,7 +259,7 @@ giao hàng và xóa order
 
 - Khi bấm vào mua sản phẩm và điền tất cả thông tin của khách hàng thì sẽ được xuất ra một hóa đơn xác nhận là KH mua sản phẩm đó
 
-- KH có thể cho sao và viết đánh giá sản phẩm trên website
+- Khách hàng có thể cho sao và viết đánh giá sản phẩm trên website
 </details>
 
 <details>
@@ -329,7 +331,7 @@ giao hàng và xóa order
 <details>
 <summary>1. Quy định cách tạo tài khoản cho khách hàng và nhân viên</summary>
 
-- Username: email
+- Username: mỗi username là duy nhất, muốn đặt như thế nào cũng được
 
 - Password: ít nhất 12 ký tự, bắt đầu bằng chữ cái và phải có chữ hoa, chữ thường và chữ số
 
@@ -337,7 +339,7 @@ giao hàng và xóa order
 
 <details>
 
-<summary>1. Quản lý sản phẩm</summary>
+<summary>2. Quản lý sản phẩm</summary>
 
 - Quản lý các sản phẩm trong cửa hàng bao gồm:
 
@@ -352,7 +354,7 @@ giao hàng và xóa order
 </details>
 
 <details>
-<summary>2. Quản lý nhân viên</summary>
+<summary>3. Quản lý nhân viên</summary>
 
 - Thêm, sửa, xóa thông tin nhân viên
 
@@ -365,7 +367,7 @@ giao hàng và xóa order
 </details>
 
 <details>
-<summary>3. Thống kê báo cáo</summary>
+<summary>4. Thống kê báo cáo</summary>
 
 - Tạo báo cáo định kỳ (theo tháng, quý, năm):
 
@@ -384,7 +386,7 @@ giao hàng và xóa order
 </details>
 
 <details>
-<summary>4. Quản lý hệ thống</summary>
+<summary>5. Quản lý hệ thống</summary>
 
 - Cập nhật thông tin website của cửa hàng
 
