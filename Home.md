@@ -245,6 +245,8 @@ giao hàng và xóa order
 <details>
 <summary>a. Khách hàng</summary>
 
+- Tạo tài khoản theo đúng format được quy định bởi administrator. Xem mục Administrator để biết format đó
+
 - Thao tác khi mua hàng online: Nhấn vào nút “Mua ngay”. Tiếp tục nhấn vào nút ”Địa chỉ giao hàng”. KH điền đầy đủ thông tin cần thiết, số lượng muốn mua và mã phiếu mua hàng để được giảm giá thêm (nếu có) để Điện máy XANH có thể liên lạc theo thông tin mà bạn cung cấp. Sau đó chọn hình thức thanh toán để xác nhận đơn hàng
 
 - Khách hàng muốn mua hoặc xem sản phẩm có thể bấm chọn vào ô tìm kiếm sản phẩm mong muốn ==> lúc này sẽ hiện ra hình ảnh kèm thông tin cơ bản nhất của sản phẩm (tên sản phẩm, hãng, giá cả, giá sale)
@@ -294,11 +296,15 @@ giao hàng và xóa order
 
 - Cho phép nhân viên thêm, sửa, xóa các chương trình khuyến mãi 
 
-- Cập nhật thông tin chương trình khuyến mãi 
-
 - Thống kê các loại khách hàng (được administrator cho phép truy cập nhưng không được sửa, thêm, xóa) được áp dụng khuyến mãi 
 
 - Thống kê các sản phẩm được áp dụng cho chương trình khuyến mãi
+
+-  Cập nhật chương trình khuyến mãi (CTKM) của sản phẩm. Thông tin CTKM gồm: % sale off, mặt hàng được áp dụng (VD: điện thoại, laptop), 
+   thời gian diễn ra CTKM (VD: từ 1/1/2023 đến 10/1/2023)
+
+- Quản lý số lượng sản phẩm trong kho, giảm thiểu tình trạng tồn kho (TTTK) hoặc thiếu hụt sản phẩm. Thông tin TTTK gồm: tên sản phẩm, tên mặt hàng
+  số ngày tồn tại từ khi được nhập khẩu vào cửa hàng, thời điểm dự kiến tiêu hủy sản phẩm
 
 </details>
 
@@ -317,9 +323,9 @@ giao hàng và xóa order
 
 	+ Tổng tiền của đơn hàng
 
-	+ Thời gian giao hàng
+	+ Thời gian giao hàng dự kiến
 
-	+ Các yêu cầu khác
+	+ Các yêu cầu khác của khách hàng
 
 </details>
 
@@ -331,7 +337,7 @@ giao hàng và xóa order
 <details>
 <summary>1. Quy định cách tạo tài khoản cho khách hàng và nhân viên</summary>
 
-- Username: mỗi username là duy nhất, muốn đặt như thế nào cũng được
+- Username: mỗi username là duy nhất, muốn đặt như thế nào cũng được nhưng không được để trống
 
 - Password: ít nhất 12 ký tự, bắt đầu bằng chữ cái và phải có chữ hoa, chữ thường và chữ số
 
@@ -347,9 +353,11 @@ giao hàng và xóa order
 
   + Cập nhật thông tin sản phẩm 
 
-  + Cập nhật chương trình khuyến mãi của sản phẩm 
+  + Cập nhật chương trình khuyến mãi (CTKM) của sản phẩm. Thông tin CTKM gồm: % sale off, mặt hàng được áp dụng (VD: điện thoại, laptop), 
+   thời gian diễn ra CTKM (VD: từ 1/1/2023 đến 10/1/2023)
 
-  + Quản lý số lượng sản phẩm trong kho, giảm thiểu tình trạng tồn kho hoặc thiếu hụt sản phẩm
+  + Quản lý số lượng sản phẩm trong kho, giảm thiểu tình trạng tồn kho (TTTK) hoặc thiếu hụt sản phẩm. Thông tin TTTK gồm: tên sản phẩm, tên mặt hàng
+    số ngày tồn tại từ khi được nhập khẩu vào cửa hàng, thời điểm dự kiến tiêu hủy sản phẩm
 
 </details>
 
@@ -359,8 +367,6 @@ giao hàng và xóa order
 - Thêm, sửa, xóa thông tin nhân viên
 
 - Phân quyền truy cập cơ sở dữ liệu cho nhân viên
-
-- Nắm bắt được khối lượng công việc của nhân viên 
 
 - Nắm bắt mức lương cũng như thực lãnh, thưởng, phạt của từng nhân viên
 
