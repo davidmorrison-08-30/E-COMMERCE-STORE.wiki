@@ -3,7 +3,10 @@
 <details>
 <summary>a. Khách hàng</summary>
 
-- Tạo tài khoản theo đúng format được quy định bởi administrator. Xem mục Administrator để biết format đó
+- Tạo tài khoản: Nhấn vào 'Đăng ký' -> 
+theo đúng format được quy định bởi administrator. Xem mục Administrator để biết format đó
+
+
 
 - Thao tác khi mua hàng online: Nhấn vào nút “Mua ngay”. Tiếp tục nhấn vào nút ”Địa chỉ giao hàng”. KH điền đầy đủ thông tin cần thiết, số lượng muốn mua và mã phiếu mua hàng để được giảm giá thêm (nếu có) để Điện máy XANH có thể liên lạc theo thông tin mà bạn cung cấp. Sau đó chọn hình thức thanh toán để xác nhận đơn hàng
 
