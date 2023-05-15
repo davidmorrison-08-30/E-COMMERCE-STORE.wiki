@@ -20,6 +20,11 @@
 
 - Khách hàng khi mua cảm thấy còn phân vân không biết sản phẩm này có phù hợp không, có quá nhiều loại, nhiều hãng nên không biết chọn thể nào. Trang web đã có mục so sánh các sản phẩm. Bấm vào mục so sánh -> chọn ra một vài sản phẩm của hãng khác mà khách hàng phân vân ==> hiện ra thông tin chi tiết của từng sản phẩm KH chọn để KH dễ dàng theo dõi, so sánh với nhau
 
+- Thao tác thêm SP vào giỏ hàng: KH nhấn vào xem thông tin chi tiết của SP -> Nếu mua thì nhấn chọn vào SP -> SP được thêm vào -> SL SP sẽ tăng lên. Nếu còn phân vân chưa mua thì KH tiếp tục chọn những SP khác thêm vào giỏ hàng -> Muốn xem chi tiết giỏ hàng thì nhấn vào 'Thêm vào giỏ hàng ' sẽ thấy hiện DS các SP đã được KH thêm vào -> Nếu muốn mua SP nào thì bấm tick vào ô vuông bên góc phải mỗi SP. 
+
+- Xoá: Nếu không chọn mua thì nhấn nút 'Xoá ' nằm bên cạnh ô vuông tick chọn -> SP bị xoá đi -> SL SP giảm xuống
+- Sửa: Nhấn xoá SP rồi tiếp tục chọn SP khác thêm vào
+
 - Khi bấm vào mua sản phẩm và điền tất cả thông tin của khách hàng thì sẽ được xuất ra một hóa đơn xác nhận là KH mua sản phẩm đó
 
 - Khách hàng có thể cho sao và viết đánh giá sản phẩm trên website
