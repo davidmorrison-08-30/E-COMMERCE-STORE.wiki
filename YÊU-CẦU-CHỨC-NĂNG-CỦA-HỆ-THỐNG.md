@@ -3,9 +3,9 @@
 <details>
 <summary>a. Khách hàng</summary>
 
-- Tạo tài khoản: Nhấn vào 'Đăng ký' -> 
-theo đúng format được quy định bởi administrator. Xem mục Administrator để biết format đó
+- Tạo tài khoản: Nhấn vào 'Tạo tài khoản' -> Chuyển sang trang khác thực hiện đk -> KH nhập thông tin theo đúng format được quy định bởi administrator(Xem mục Administrator để biết format đó) -> Sau khi điền xong hết tất cả thông tin, KH nhấn vào 'Đăng ký' -> Trang web sẽ tự động lưu thông tin của KH -> Hiện ra thông tin của KH để xem lại -> Nếu  
 
+ *Có ràng buộc của mỗi trường thông tin: nếu viết KH điền thông tin không đúng format thì ở trong khung của mỗi trường sẽ có dấu tick đỏ, kèm theo ở phía dưới khung sẽ có hướng dẫn cách viết và yêu cầu(theo như format mà admin đã đặt sẵn)(chữ viết màu đỏ). Nếu điền thông tin đúng thì trong khung mỗi trường sẽ có dấu tick xanh.
 
 
 - Thao tác khi mua hàng online: Nhấn vào nút “Mua ngay”. Tiếp tục nhấn vào nút ”Địa chỉ giao hàng”. KH điền đầy đủ thông tin cần thiết, số lượng muốn mua và mã phiếu mua hàng để được giảm giá thêm (nếu có) để Điện máy XANH có thể liên lạc theo thông tin mà bạn cung cấp. Sau đó chọn hình thức thanh toán để xác nhận đơn hàng
