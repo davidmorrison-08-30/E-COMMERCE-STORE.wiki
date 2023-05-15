@@ -3,16 +3,21 @@
 <details>
 <summary>a. Khách hàng</summary>
 
-- Tạo tài khoản: Nhấn vào 'Tạo tài khoản' -> Chuyển sang trang khác thực hiện đk -> KH nhập thông tin theo đúng format được quy định bởi administrator(Xem mục Administrator để biết format đó) -> Sau khi điền xong hết tất cả thông tin, KH nhấn vào 'Đăng ký' -> Trang web sẽ tự động lưu thông tin của KH -> Hiện ra thông tin của KH để xem lại -> Nếu  
+- Tạo tài khoản: Nhấn vào 'Tạo tài khoản' -> Chuyển sang trang khác thực hiện đk -> KH nhập thông tin theo đúng format được quy định bởi administrator(Xem mục Administrator để biết format đó) -> Sau khi điền xong hết tất cả thông tin, KH nhấn vào 'Đăng ký' -> Trang web sẽ tự động lưu thông tin của KH -> Hiện ra thông tin của KH để xem lại -> Nếu muốn chỉnh sửa thông tin thì nhấn vào 'Chỉnh sửa' ở góc cuối bên phải màn hình. Nếu không chỉnh sửa thì nhấn back để trở lại trang chủ
 
  *Có ràng buộc của mỗi trường thông tin: nếu viết KH điền thông tin không đúng format thì ở trong khung của mỗi trường sẽ có dấu tick đỏ, kèm theo ở phía dưới khung sẽ có hướng dẫn cách viết và yêu cầu(theo như format mà admin đã đặt sẵn)(chữ viết màu đỏ). Nếu điền thông tin đúng thì trong khung mỗi trường sẽ có dấu tick xanh.
 
 
-- Thao tác khi mua hàng online: Nhấn vào nút “Mua ngay”. Tiếp tục nhấn vào nút ”Địa chỉ giao hàng”. KH điền đầy đủ thông tin cần thiết, số lượng muốn mua và mã phiếu mua hàng để được giảm giá thêm (nếu có) để Điện máy XANH có thể liên lạc theo thông tin mà bạn cung cấp. Sau đó chọn hình thức thanh toán để xác nhận đơn hàng
-
-- Khách hàng muốn mua hoặc xem sản phẩm có thể bấm chọn vào ô tìm kiếm sản phẩm mong muốn ==> lúc này sẽ hiện ra hình ảnh kèm thông tin cơ bản nhất của sản phẩm (tên sản phẩm, hãng, giá cả, giá sale)
+- Khách hàng muốn mua hoặc xem sản phẩm có thể bấm chọn vào ô 'Tìm kiếm' sản phẩm mong muốn ==> hiện ra hình ảnh kèm thông tin cơ bản nhất của sản phẩm (tên sản phẩm, hãng, giá cả, giá sale) 
 
 - Nếu muốn tiện lợi hơn khách hàng có thể bấm chọn sản phẩm theo thông tin cơ bản mà trang web đã cung cấp sẵn => lúc này kết quả sản phẩm hiện ra sẽ được lọc ra gần sát với thông tin sản phẩm mà khách hàng chọn. Ví dụ: khách hàng chọn mua tivi thì sẽ thực hiện chọn để lọc ra kết quả nhanh nhất: bấm vào mục tivi -> hãng -> giá -> độ phân giải -> loại tivi -> tiện ích
+
+- Thao tác khi mua hàng online: Nhấn vào nút “Mua ngay”. Tiếp tục nhấn vào nút ”Địa chỉ giao hàng”. KH điền đầy đủ thông tin cần thiết, số lượng muốn mua và mã phiếu mua hàng để được giảm giá thêm (nếu có) để Điện máy XANH có thể liên lạc theo thông tin mà bạn cung cấp. Sau đó chọn hình thức thanh toán để xác nhận đơn hàng
+
+- Nếu muốn xem chi tiết các thông tin: thông số kỹ thuật, chức năng, hình thức trả tiền, khuyến mãi... thì phải bấm vào sản phẩm đó
+
+
+
 
 - Khách hàng có thể bấm chọn sản phẩm ngay tại trang chủ website 
 
