@@ -8,3 +8,9 @@
 
 - Bằng cách cung cấp các hình ảnh minh họa chi tiết và bắt mắt, chúng tôi mong muốn nâng cao trải nghiệm mua sắm trực tuyến cho khách hàng, cho phép họ đánh giá tính thẩm mỹ, thiết kế và chất lượng tổng thể của sản phẩm trước khi mua hàng
 
+- Hình minh họa được xuất hiện tại:
+ + Tại trang chủ (home): 
+* Phần header của trang web có hình ảnh quảng cáo, giới thiệu SP được thiết kế tại phần trên với chiều cao tương đối nhỏ nhưng vẫn có thể nhìn rõ hình ảnh 
+* Dưới phần header có mục hình ảnh với chiều ngang cả màn hình, chiều cao cỡ nhỏ hơn 1 gang tay một chút. Mục này sẽ chứa bên trái là hình ảnh, bên phải chia ra từng khung hình nhỏ hơn(có hình ảnh, tên, giá SP )
+Mục giới thiệu sản phẩm bán ra, thường hiện ngay tại trang chủ (home) -> được thiết kế chia ra thành từng mục nhỏ  
+
