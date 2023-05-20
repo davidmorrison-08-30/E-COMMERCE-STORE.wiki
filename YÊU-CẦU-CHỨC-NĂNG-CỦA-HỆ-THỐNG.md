@@ -40,11 +40,13 @@
 <details>
 <summary>1. Quản lý các mặt hàng</summary>
 
-- Thêm: Admin sẽ thêm các SP lên 
+ Nhân viên được phân quyền cho thao tác thêm, xóa, sửa một SP:
 
-- Thêm, xóa, sửa một mặt hàng nào đó (VD: laptop)
+- Thêm: Nhân viên vào mục quản lý SP -> chọn SP mà nhân viên muốn thêm vào -> hiện ra DS các SP mà nhân viên đã chọn -> nhấn nút 'thêm SP' -> SP sẽ hiện ra trên trang web
 
-- Thêm, xóa, sửa các sản phẩm còn tồn kho
+- Xóa: Chọn vào SP muốn xóa -> nhấn nút 'xóa' ở góc cuối bên phải màn hình
+
+- Sửa: Chọn SP muốn sửa thông tin -> nhấn vào 'Sửa thông tin SP' ở góc trên bên phải màn hình -> Sửa thông tin -> Nhấn 'Lưu thông tin'
 
 </details>
 
