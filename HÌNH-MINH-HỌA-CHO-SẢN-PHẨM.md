@@ -12,5 +12,12 @@
  + Tại trang chủ (home): 
 * Phần header của trang web có hình ảnh quảng cáo, giới thiệu SP được thiết kế tại phần trên với chiều cao tương đối nhỏ nhưng vẫn có thể nhìn rõ hình ảnh 
 * Dưới phần header có mục hình ảnh với chiều ngang cả màn hình, chiều cao cỡ nhỏ hơn 1 gang tay một chút. Mục này sẽ chứa bên trái là hình ảnh, bên phải chia ra từng khung hình nhỏ hơn(có hình ảnh, tên, giá SP )
-Mục giới thiệu sản phẩm bán ra, thường hiện ngay tại trang chủ (home) -> được thiết kế chia ra thành từng mục nhỏ  
+
+* Mục giới thiệu các SP được mua nhiều nhất trong tháng vừa qua: tại đây được thiết kế theo dạng slide, ở 2 bên khung trái và phải có 2 mũi tên ( mũi tên bên trái khi nhấn vào thì các SP sẽ trượt qua trái, còn mũi tên bên phải thì sẽ trượt qua phải). 
+
+* Ở ngay góc phải dưới cùng của footer sẽ có hình ảnh + logo website của các công ty cùng tập đoàn
+
+
+
+
 
