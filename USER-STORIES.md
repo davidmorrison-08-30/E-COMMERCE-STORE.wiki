@@ -20,4 +20,4 @@ Với tư cách là một khách hàng không am hiểu về công nghệ, tôi 
 
 - Các đánh giá của tôi phải nhận được sự tương tác tích cực từ cửa hàng
 
-- Có mục để tôi có thể xem lịch sử mua hàng. Tuy nhiên, những lần mua hàng cách thời điểm tôi vào website mà lâu quá thì có thể xóa đi 
+- Có mục để tôi có thể xem toàn bộ lịch sử mua hàng
