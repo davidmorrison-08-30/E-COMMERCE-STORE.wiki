@@ -4,7 +4,7 @@ Với tư cách là một khách hàng không am hiểu về công nghệ, tôi 
 
 - Giao diện phải đơn giản, rõ ràng, màu sắc ôn hòa
 
-- Việc tạo tài khoản trên website của cửa hàng phải dễ dàng và tiết kiệm thời gian, không phức tạp và cầu kỳ
+- Việc tạo và đăng nhập tài khoản trên website của cửa hàng phải dễ dàng và tiết kiệm thời gian, không phức tạp và cầu kỳ
 
 - Có chức năng nhập sản phẩm mình muốn tìm kiếm 
 
