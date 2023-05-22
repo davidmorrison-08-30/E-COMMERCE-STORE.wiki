@@ -36,7 +36,7 @@ chất lượng sản phẩm. Mỗi mục đích sẽ có một số điện tho
 </details>
 
 <details>
-<summary>b. Nhân viên bán hàng</summary>
+<summary>b. Administrator</summary>
 
 - Quản lý các mặt hàng:
 
@@ -67,13 +67,6 @@ giao hàng và xóa order
 
         + Xem lịch sử mua hàng của khách hàng
 
-- Quản lý các chương trình khuyến mãi
-
-</details>
-
-<details>
-<summary>c. Administrator</summary>
-
 - Chịu trách nhiệm cho nội dung và cách thiết kế website
 
 - Quy định cách đặt tài khoản và mật khẩu cho khách hàng và nhân viên
@@ -81,7 +74,5 @@ giao hàng và xóa order
 - Thống kê về tình hình kinh doanh của cửa hàng theo định kỳ (tháng, quý, năm)
 
 - Kiểm soát hoạt động ra vào website của người dùng nhằm ngăn chặn website không bị tấn công DDoS
-
-- Xử lý các vấn đề kỹ thuật và rủi ro bảo mật 
 
 </details>
