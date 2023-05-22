@@ -50,12 +50,7 @@ chất lượng sản phẩm. Mỗi mục đích sẽ có một số điện tho
 
 	+ Tiếp nhận những đơn đặt hàng mới
 
-	+ Các trạng thái của đơn: tiếp nhận, đang xử lý, đang vận chuyển, đã giao 
-
-	+ Nếu khách hàng hủy order trước khi vận chuyển ==> gọi điện báo cho quản lý kho rồi xóa order
-
-	+ Nếu khách hàng hủy order ở trạng thái đã giao ==> tiếp nhận thông tin từ nhân viên
-giao hàng và xóa order
+	+ Các trạng thái của đơn: Pending và Delivered. Pending: đang được xử lý bởi administrator và chưa được gia. Delivered: đã được giao
 
 - Tiếp nhận và phản hồi các feedback, đánh giá và thắc mắc của khách hàng
 
