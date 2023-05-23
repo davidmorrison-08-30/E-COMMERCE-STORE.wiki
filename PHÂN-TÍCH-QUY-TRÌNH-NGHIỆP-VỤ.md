@@ -1,4 +1,44 @@
-## ✨PHÂN TÍCH BUSINESS ROLE
+## ✨PHÂN TÍCH QUY TRÌNH NGHIỆP VỤ
+
+<details>
+<summary>1. Chức năng đăng ký</summary>
+</details>
+
+<details>
+<summary>2. Chức năng đăng nhập/summary>
+</details>
+
+<details>
+<summary>3. Chức năng xem thông tin cá nhân</summary>
+</details>
+
+<details>
+<summary>4. Chức năng tìm kiếm sản phẩm</summary>
+</details>
+
+<details>
+<summary>5. Chức năng xem sản phẩm</summary>
+</details>
+
+<details>
+<summary>6. Chức năng quản lý giỏ hàng</summary>
+</details>
+
+<details>
+<summary>7. Chức năng đánh giá</summary>
+</details>
+
+<details>
+<summary>8. Chức năng quản lý đơn hàng</summary>
+</details>
+
+<details>
+<summary>9. Chức năng nhận đơn hàng và giao hàng</summary>
+</details>
+
+<details>
+<summary>10. Chức năng quản lý sản phẩm</summary>
+</details>
 
 <details>
 <summary>a. Khách hàng</summary>
