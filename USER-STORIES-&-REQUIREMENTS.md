@@ -1,0 +1,41 @@
+## ✨USER STORIES
+
+Với tư cách là một khách hàng không am hiểu về công nghệ, tôi muốn website:
+
+- Giao diện phải đơn giản, rõ ràng, màu sắc ôn hòa
+
+- Việc tạo và đăng nhập tài khoản trên website của cửa hàng phải dễ dàng và tiết kiệm thời gian, không phức tạp và cầu kỳ
+
+- Có chức năng nhập sản phẩm mình muốn tìm kiếm 
+
+- Các sản phẩm phải được trình bày gọn gàng, có đầy đủ hình ảnh minh họa, giá cả và các thông số kỹ thuật cần thiết
+
+- Có chức năng so sánh các sản phẩm thuộc cùng một mặt hàng với nhau, việc so sánh phải diễn ra đơn giản, trực quan và tiết kiệm thời gian
+
+- Có một "giỏ hàng" online để mua hàng, việc thêm sản phẩm vào giỏ hàng diễn ra chỉ cần một cú click
+
+- Việc thanh toán phải diễn ra thật dễ dàng, nhanh gọn lẹ, thông tin thanh toán do tôi nhập vào được cửa hàng tiếp nhận một cách chính xác và đầy đủ
+
+## ✨REQUIREMENTS
+
+- Tạo tài khoản: Nhấn vào 'Tạo tài khoản' -> Chuyển sang trang khác thực hiện đk -> KH nhập thông tin theo đúng format được quy định bởi administrator(Xem mục Administrator để biết format đó) -> Sau khi điền xong hết tất cả thông tin, KH nhấn vào 'Đăng ký' -> Trang web sẽ tự động lưu thông tin của KH -> Hiện ra thông tin của KH để xem lại -> Nếu muốn chỉnh sửa thông tin thì nhấn vào 'Chỉnh sửa' ở góc cuối bên phải màn hình. Nếu không chỉnh sửa thì nhấn back để trở lại trang chủ
+
+- Có ràng buộc của mỗi trường thông tin: điền thông tin không đúng format thì ở trong khung của mỗi trường sẽ có dấu tick đỏ, kèm theo ở phía dưới khung sẽ có hướng dẫn cách viết và yêu cầu (theo như format mà admin đã đặt sẵn)(chữ viết màu đỏ).
+
+- Khách hàng muốn mua hoặc xem sản phẩm có thể bấm chọn vào ô 'Tìm kiếm' sản phẩm mong muốn -> hiện ra hình ảnh kèm thông tin cơ bản nhất của sản phẩm (tên sản phẩm, hãng, giá cả, giá sale, hình)
+
+- Nếu muốn tiện lợi hơn, khách hàng có thể bấm chọn lọc sản phẩm theo thông tin cơ bản (SP, hãng, giá, tiện ích, đặc điểm của mỗi loại SP) mà trang web đã cung cấp sẵn => lúc này kết quả sản phẩm hiện ra sẽ được lọc ra gần sát với thông tin sản phẩm mà KH chọn. Ví dụ: khách hàng chọn mua tivi thì sẽ thực hiện chọn để lọc ra kết quả nhanh nhất: bấm vào mục tivi -> hãng -> giá -> độ phân giải -> loại tivi -> tiện ích
+
+- Thao tác khi mua hàng online: Nhấn vào nút “Mua ngay” -> nhấn vào nút ”Địa chỉ giao hàng” -> khách hàng điền đầy đủ thông tin cần thiết để shop có thể liên lạc. Sau đó chọn hình thức thanh toán để xác nhận đơn hàng -> nhấn nút 'Xác nhận đơn hàng' ở góc cuối bên phải màn hình để xác nhận hóa đơn -> Xuất hóa đơn -> Hiện ra màn hình thông báo đơn hàng đã được tạo thành công (kèm theo thông tin ...). Nếu khách hàng không mua thì nhấn nút 'Hủy' ở bên cạnh nút 'Xác nhận đơn hàng'
+
+- Đơn hàng sau khi tạo thành công sẽ không thể chỉnh sửa được nữa. Nếu khách hàng có sai sót trong khi điền thông tin thì có thể liên hệ với administrator thông qua số điện thoại ở cuối website
+
+- Nếu muốn xem chi tiết các thông tin: thông số kỹ thuật, chức năng, hình thức trả tiền, khuyến mãi... thì phải bấm vào sản phẩm đó
+
+- Ngay tại trang chủ website: có hiện sẵn tất cả các sản phẩm (kèm các thông tin cơ bản của SP) -> user nhấn chọn vào và tiến hành quá trình mua sản phẩm
+
+- Thao tác thêm sản phẩm vào giỏ hàng: khách hàng nhấn vào xem thông tin chi tiết của sản phẩm -> Nếu mua thì nhấn chọn vào sản phẩm -> sản phẩm được thêm vào -> số lượng sản phẩm sẽ tăng lên. Nếu còn phân vân chưa mua thì KH tiếp tục chọn những SP khác thêm vào giỏ hàng -> Muốn xem chi tiết giỏ hàng thì nhấn vào 'Thêm vào giỏ hàng ' sẽ thấy hiện DS các SP đã được KH thêm vào -> Nếu muốn mua SP nào thì bấm tick vào ô vuông bên góc phải mỗi SP.
+
+- Xoá: Nếu không chọn mua thì nhấn nút 'Xoá ' nằm bên cạnh ô vuông tick chọn -> sản phẩm bị xoá đi -> số lượng sản phẩm giảm xuống
+
+- Phía dưới cùng của trang thông chi tiết SP có phần để KH viết comment và đánh giá sao cho SP. Tại đây KH sẽ viết đánh giá cho SP, có thể upload hình ảnh của SP sau khi sử dụng lên
