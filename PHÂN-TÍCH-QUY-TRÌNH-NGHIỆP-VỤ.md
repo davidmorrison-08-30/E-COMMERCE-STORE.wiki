@@ -12,6 +12,7 @@
 <summary>3. Chức năng xem thông tin cá nhân</summary>
 Chức này cho phép khách hàng truy cập vào để xem kiểm tra lại và thực hiện thao tác chỉnh sửa thông tin cá nhân mà mình đã đăng ký để tránh trường hợp bị sai thông tin: địa chỉ nhà, họ tên, số điện thoại... 
 
+
 ![Quy trình xem thông tin cá nhân](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/126219192/9d17f0c0-7c47-4901-acc5-398ed9410cbc)
 
 
