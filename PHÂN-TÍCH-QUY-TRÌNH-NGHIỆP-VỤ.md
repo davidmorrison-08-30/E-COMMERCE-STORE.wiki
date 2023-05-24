@@ -12,7 +12,7 @@
 <summary>3. Chức năng xem thông tin cá nhân</summary>
 Chức này cho phép khách hàng truy cập vào để xem kiểm tra lại và thực hiện thao tác chỉnh sửa thông tin cá nhân mà mình đã đăng ký để tránh trường hợp bị sai thông tin: địa chỉ nhà, họ tên, số điện thoại... 
 
-https://bom.so/ywKps0
+
 </details>
 
 <details>
