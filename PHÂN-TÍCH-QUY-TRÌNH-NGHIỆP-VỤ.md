@@ -1,4 +1,4 @@
-## ✨PHÂN TÍCH QUY TRÌNH NGHIỆP VỤ
+![Xem thông tin cá nhân](D:\Tong_Hop_TL_Cac_Mon\NMCNPM\Quy trình xem thông tin cá nhân.png)## ✨PHÂN TÍCH QUY TRÌNH NGHIỆP VỤ
 
 <details>
 <summary>1. Chức năng đăng ký</summary>
