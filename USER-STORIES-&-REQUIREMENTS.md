@@ -18,7 +18,7 @@ Với tư cách là một khách hàng không am hiểu về công nghệ, tôi 
 
 ## ✨REQUIREMENTS
 
-- Tạo tài khoản: Nhấn vào 'Tạo tài khoản' -> Chuyển sang trang khác thực hiện đk -> KH nhập thông tin theo đúng format được quy định bởi administrator(Xem mục Administrator để biết format đó) -> Sau khi điền xong hết tất cả thông tin, KH nhấn vào 'Đăng ký' -> Trang web sẽ tự động lưu thông tin của KH -> Hiện ra thông tin của KH để xem lại -> Nếu muốn chỉnh sửa thông tin thì nhấn vào 'Chỉnh sửa' ở góc cuối bên phải màn hình. Nếu không chỉnh sửa thì nhấn back để trở lại trang chủ
+- Tạo tài khoản: Nhấn vào 'Tạo tài khoản' -> Chuyển sang trang khác thực hiện đk -> KH nhập thông tin theo đúng format được quy định bởi administrator(Xem mục Administrator để biết format đó) -> Sau khi điền xong hết tất cả thông tin, KH nhấn vào 'Đăng ký' -> Trang web sẽ tự động lưu thông tin của KH -> Hiện ra thông tin của KH để xem lại -> Nếu muốn chỉnh sửa thông tin thì nhấn vào 'Chỉnh sửa' ở góc cuối bên phải màn hình. Nếu không chỉnh sửa thì nhấn 'Hủy' để trở lại trang chủ
 
 - Có ràng buộc của mỗi trường thông tin: điền thông tin không đúng format thì ở trong khung của mỗi trường sẽ có dấu tick đỏ, kèm theo ở phía dưới khung sẽ có hướng dẫn cách viết và yêu cầu (theo như format mà admin đã đặt sẵn)(chữ viết màu đỏ).
 
