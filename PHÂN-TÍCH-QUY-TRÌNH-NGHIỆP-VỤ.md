@@ -13,13 +13,8 @@
 
 Chức này cho phép khách hàng truy cập vào để xem kiểm tra lại và thực hiện thao tác chỉnh sửa thông tin cá nhân mà mình đã đăng ký để tránh trường hợp bị sai thông tin: địa chỉ nhà, họ tên, số điện thoại... 
 
-Thao tác khi thực hiện chức năng xem thông tin cá nhân:
-
-Khách hàng nhấn chọn vào mục 'Xem thông tin cá nhân' -> Màn hình hiện ra thông tin khách hàng đã đăng ký trước đó -> Khách hàng kiểm tra thông tin -> Có thực hiện thay đổi không (Nếu không thì nhấn nút 'Hủy' -> màn hình trở về trang chủ) (Nếu có thì nhấn nút chỉnh sửa ở góc )
-
 
 ![Quy trình xem thông tin cá nhân_1](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/126219192/11a518d0-e9b5-456a-9edb-e8bb18b60292)
-
 
 </details>
 
