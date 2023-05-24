@@ -1,4 +1,4 @@
-![Xem thông tin cá nhân](D:\Tong_Hop_TL_Cac_Mon\NMCNPM\Quy trình xem thông tin cá nhân.png)## ✨PHÂN TÍCH QUY TRÌNH NGHIỆP VỤ
+## ✨PHÂN TÍCH QUY TRÌNH NGHIỆP VỤ
 
 <details>
 <summary>1. Chức năng đăng ký</summary>
@@ -11,6 +11,8 @@
 <details>
 <summary>3. Chức năng xem thông tin cá nhân</summary>
 Chức này cho phép khách hàng truy cập vào để xem kiểm tra lại và thực hiện thao tác chỉnh sửa thông tin cá nhân mà mình đã đăng ký để tránh trường hợp bị sai thông tin: địa chỉ nhà, họ tên, số điện thoại... 
+
+![Xem thông tin cá nhân](D:\Tong_Hop_TL_Cac_Mon\NMCNPM\Quy trình xem thông tin cá nhân.png)
 
 
 </details>
