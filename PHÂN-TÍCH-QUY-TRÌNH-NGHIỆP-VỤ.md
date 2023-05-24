@@ -21,7 +21,9 @@ Chức này cho phép khách hàng truy cập vào để xem kiểm tra lại v�
 <details>
 <summary>4. Chức năng tìm kiếm sản phẩm</summary>
 
-Chức năng này giúp khách hàng tìm kiếm được sản phẩm bằng cách thao tác trên thanh tìm kiếm. Khách hàng gõ tên sản phẩm 
+Chức năng này giúp khách hàng tìm kiếm được sản phẩm bằng cách thao tác trên thanh tìm kiếm. Khách hàng gõ tên sản phẩm lên thanh tìm kiếm, hệ thống sẽ lọc ra các kết quả tìm kiếm sản phẩm có tên gần nhất với tên sản phẩm khách hàng đưa ra. Nếu không tìm thấy thì kết quả sẽ hiển thị 'Không tìm thấy'
+
+ 
 
 </details>
 
