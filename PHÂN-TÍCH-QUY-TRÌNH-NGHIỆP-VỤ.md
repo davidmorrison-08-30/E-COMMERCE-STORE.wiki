@@ -2,10 +2,32 @@
 
 <details>
 <summary>1. Chức năng đăng ký</summary>
+
+- Quy tắc đăng ký tài khoản đã được quy định trong trang [TÀI KHOẢN USER](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/TÀI-KHOẢN-USER)
+
+- Điền các thông tin cần thiết vào form tạo tài khoản:
+
+  + User nhập username mong muốn của mình, chú ý đến các nguyên tắc đã được đề cập ở trên
+  + Tạo một password mạnh, an toàn và đáp ứng các nguyên tắc đã được đề cập ở trên
+  + Xác nhận lại password để bảo đảm sự chính xác và tránh lỗi đánh máy
+  + Nhập số điện thoại của bạn, mã vùng mặc định là +84
+
+![USER](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/4aa78b5d-6861-485c-930a-8d79400d054d)
+
 </details>
 
 <details>
 <summary>2. Chức năng đăng nhập</summary>
+
+- Sau khi tạo tài khoản thì user có thể đăng nhập vào website. User nhập username và password đã tạo trước đó, hệ thống sẽ kiểm tra thông tin
+  vừa nhập có tồn tại trong database hay không
+ 
+- Nếu không thì hệ thống sẽ báo lỗi và yêu cầu user nhập lại username và password
+
+- Nếu có thì chuyển đến trang chủ của user
+
+![USER_2](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/403061ea-d497-4fe3-9910-19166db92515)
+
 </details>
 
 <details>
@@ -22,8 +44,6 @@ Chức này cho phép khách hàng truy cập vào để xem kiểm tra lại v�
 <summary>4. Chức năng tìm kiếm sản phẩm</summary>
 
 Chức năng này giúp khách hàng tìm kiếm được sản phẩm bằng cách thao tác trên thanh tìm kiếm. Khách hàng gõ tên sản phẩm lên thanh tìm kiếm, hệ thống sẽ lọc ra các kết quả tìm kiếm sản phẩm có tên gần nhất với tên sản phẩm khách hàng đưa ra. Nếu không tìm thấy thì kết quả sẽ hiển thị 'Không tìm thấy'
-
- 
 
 </details>
 
