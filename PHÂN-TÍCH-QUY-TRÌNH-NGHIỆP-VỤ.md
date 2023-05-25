@@ -11,6 +11,7 @@
   + Tạo một password mạnh, an toàn và đáp ứng các nguyên tắc đã được đề cập ở trên
   + Xác nhận lại password để bảo đảm sự chính xác và tránh lỗi đánh máy
   + Nhập số điện thoại của bạn, mã vùng mặc định là +84
+  + Hệ thống sẽ báo lỗi khi các thông tin trên quy phạm các quy tắc trong trang [TÀI KHOẢN USER](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/TÀI-KHOẢN-USER)
 
 ![USER](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/4aa78b5d-6861-485c-930a-8d79400d054d)
 
