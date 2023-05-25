@@ -11,7 +11,6 @@
   + Tạo một password mạnh, an toàn và đáp ứng các nguyên tắc đã được đề cập ở trên
   + Xác nhận lại password để bảo đảm sự chính xác và tránh lỗi đánh máy
   + Nhập số điện thoại của bạn, mã vùng mặc định là +84
-  + Hệ thống sẽ báo lỗi khi các thông tin trên quy phạm các quy tắc trong trang [TÀI KHOẢN USER](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/TÀI-KHOẢN-USER)
 
 ![USER](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/4aa78b5d-6861-485c-930a-8d79400d054d)
 
@@ -45,6 +44,10 @@ Chức này cho phép khách hàng truy cập vào để xem kiểm tra lại v�
 <summary>4. Chức năng tìm kiếm sản phẩm</summary>
 
 Chức năng này giúp khách hàng tìm kiếm được sản phẩm bằng cách thao tác trên thanh tìm kiếm. Khách hàng gõ tên sản phẩm lên thanh tìm kiếm, hệ thống sẽ lọc ra các kết quả tìm kiếm sản phẩm có tên gần nhất với tên sản phẩm khách hàng đưa ra. Nếu không tìm thấy thì kết quả sẽ hiển thị 'Không tìm thấy'
+
+
+![tìm kiếm sp_1png](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/126219192/73162483-91b8-4f52-905b-add298b4a30e)
+
 
 </details>
 
