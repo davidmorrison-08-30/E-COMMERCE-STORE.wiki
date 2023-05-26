@@ -73,6 +73,8 @@
   + Lọc ra những đánh giá spam, không trực quan( những đánh giá không liên quan, những đánh giá dùng ngôn từ nhạy cảm, những đánh giá có số sao không tương ứng với nhận xét)
   + Sau khi tính trung bình số sao sẽ làm tròn đến hàng phần chục(VD: 4,4/5 sao)
 
+![RATING](https://github.com/NgDongAnh2704/hello/blob/donganh/RATING.drawio.png)
+
 </details>
 
 <details>
