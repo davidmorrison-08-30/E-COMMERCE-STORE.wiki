@@ -90,53 +90,61 @@
 
 <details>
 <summary>8. Chức năng quản lý đơn hàng</summary>
-1. Tiếp nhận đơn hàng:
-   • Khách hàng đặt hàng thông qua website, điện thoại hoặc tới cửa hàng để đặt hàng.
-   • Nhân viên cửa hàng tiếp nhận thông tin đơn hàng của khách hàng, bao gồm sản phẩm, số lượng, giá cả và địa chỉ giao hàng.
-   • Nhân viên kiểm tra thông tin đơn hàng để đảm bảo tính chính xác và đầy đủ của thông tin.
-   • Nếu thông tin đơn hàng chưa đầy đủ hoặc không rõ ràng, nhân viên sẽ liên lạc với khách hàng để xác nhận thêm thông tin.
-
-2. Xử lý đơn hàng:
-   • Nhân viên cửa hàng kiểm tra thông tin đơn hàng và xác nhận số lượng sản phẩm, giá cả và thông tin khách hàng.
-   • Sau khi xác nhận thông tin đơn hàng, nhân viên tạo ra đơn hàng trong hệ thống quản lý đơn hàng của cửa hàng.
-   • Đơn hàng sẽ được đánh số để dễ dàng theo dõi và quản lý.
-   • Hệ thống quản lý đơn hàng sẽ tự động cập nhật số lượng sản phẩm còn lại trong kho của cửa hàng.
-
-3. Lựa chọn sản phẩm:
-   • Nhân viên kho hàng sẽ xác nhận danh sách sản phẩm trong đơn hàng và kiểm tra số lượng sản phẩm còn lại trong kho.
-   • Sau đó, họ sẽ lấy các sản phẩm cần thiết từ kho và chuẩn bị cho việc giao hàng.
-
-4. Giao hàng:
-   • Nhân viên giao hàng sẽ xác nhận thông tin giao hàng, bao gồm tên khách hàng, địa chỉ, số điện thoại liên lạc và thời gian giao hàng.
-   • Họ sẽ lấy sản phẩm từ kho hàng và kiểm tra lại số lượng và tính trạng sản phẩm trước khi đi giao hàng.
-   • Nhân viên đi đến địa chỉ giao hàng của khách hàng theo thời gian đã hẹn và giao hàng.
-   • Nếu khách hàng không có mặt tại địa chỉ giao hàng, nhân viên sẽ liên lạc để xác nhận thông tin hoặc sắp xếp lại thời gian giao hàng.
-
-5. Cập nhật đơn hàng:
-   • Sau khi giao hàng thành công, nhân viên cửa hàng sẽ cập nhật lại đơn hàng trong hệ thống quản lý đơn hàng của cửa hàng với thông tin vận chuyển và trạng thái đơn hàng.
-   • Trạng thái đơn hàng được cập nhật để cho biết đơn hàng đã được giao thành công hoặc có vấn đề trong quá trình giao hàng.
-
-6. Thanh toán:
-   • Hệ thống thanh toán của cửa hàng sẽ tự động tính toán số tiền phải thu từ khách hàng dựa trên thông tin đơn hàng và giao hàng.
-   •Sau đó, nhân viên cửa hàng sẽ thu tiền từ khách hàng và cập nhật lại trạng thái thanh toán trong hệ thống quản lý đơn hàng.
-
-7. Hoàn tất đơn hàng:
-   • Đơn hàng sẽ được đánh dấu là hoàn tất trong hệ thống quản lý đơn hàng của cửa hàng sau khi quá trình giao hàng và thanh toán hoàn thành.
-   • Nếu khách hàng yêu cầu đổi trả sản phẩm, nhân viên sẽ hỗ trợ khách hàng và hướng dẫn thực hiện quy trình đổi trả sản phẩm cho khách hàng.
-
-8. Quản lý kho:
-   • Nhân viên cửa hàng sẽ kiểm tra số lượng sản phẩm còn lại trong kho hàng sau khi đã lấy ra các sản phẩm để chuẩn bị giao hàng.
-   • Nếu kho hàng không đủ số lượng sản phẩm để phục vụ khách hàng, nhân viên sẽ thông báo cho người quản lý để lập kế hoạch nhập hàng mới.
-   • Các sản phẩm mới sẽ được nhập vào kho hàng và cập nhật trong hệ thống quản lý đơn hàng để tiếp tục phục vụ khách hàng một cách tốt nhất.
-
-9. Quản lý đơn hàng:
-   • Hệ thống quản lý đơn hàng sẽ giúp nhân viên cập nhật và theo dõi trạng thái của đơn hàng một cách nhanh chóng và hiệu quả.
-   • Điều này giúp cho nhân viên có thể xử lý các vấn đề liên quan đến đơn hàng và giải quyết các khó khăn một cách nhanh chóng và chính xác.
-
 </details>
 
 <details>
 <summary>9. Chức năng nhận đơn hàng và giao hàng</summary>
+1. Tiếp nhận đơn hàng:
+
+*   • Khách hàng đặt hàng thông qua website, điện thoại hoặc tới cửa hàng để đặt hàng.
+*   • Nhân viên cửa hàng tiếp nhận thông tin đơn hàng của khách hàng, bao gồm sản phẩm, số lượng, giá cả và địa chỉ giao hàng.
+*   • Nhân viên kiểm tra thông tin đơn hàng để đảm bảo tính chính xác và đầy đủ của thông tin.
+*   • Nếu thông tin đơn hàng chưa đầy đủ hoặc không rõ ràng, nhân viên sẽ liên lạc với khách hàng để xác nhận thêm thông tin.
+
+2. Xử lý đơn hàng:
+
+*   • Nhân viên cửa hàng kiểm tra thông tin đơn hàng và xác nhận số lượng sản phẩm, giá cả và thông tin khách hàng.
+*   • Sau khi xác nhận thông tin đơn hàng, nhân viên tạo ra đơn hàng trong hệ thống quản lý đơn hàng của cửa hàng.
+*   • Đơn hàng sẽ được đánh số để dễ dàng theo dõi và quản lý.
+*   • Hệ thống quản lý đơn hàng sẽ tự động cập nhật số lượng sản phẩm còn lại trong kho của cửa hàng.
+
+3. Lựa chọn sản phẩm:
+
+*   • Nhân viên kho hàng sẽ xác nhận danh sách sản phẩm trong đơn hàng và kiểm tra số lượng sản phẩm còn lại trong kho.
+*   • Sau đó, họ sẽ lấy các sản phẩm cần thiết từ kho và chuẩn bị cho việc giao hàng.
+
+4. Giao hàng:
+
+*   • Nhân viên giao hàng sẽ xác nhận thông tin giao hàng, bao gồm tên khách hàng, địa chỉ, số điện thoại liên lạc và thời gian giao hàng.
+*   • Họ sẽ lấy sản phẩm từ kho hàng và kiểm tra lại số lượng và tính trạng sản phẩm trước khi đi giao hàng.
+*   • Nhân viên đi đến địa chỉ giao hàng của khách hàng theo thời gian đã hẹn và giao hàng.
+*   • Nếu khách hàng không có mặt tại địa chỉ giao hàng, nhân viên sẽ liên lạc để xác nhận thông tin hoặc sắp xếp lại thời gian giao hàng.
+
+5. Cập nhật đơn hàng:
+
+*   • Sau khi giao hàng thành công, nhân viên cửa hàng sẽ cập nhật lại đơn hàng trong hệ thống quản lý đơn hàng của cửa hàng với thông tin vận chuyển và trạng thái đơn hàng.
+*   • Trạng thái đơn hàng được cập nhật để cho biết đơn hàng đã được giao thành công hoặc có vấn đề trong quá trình giao hàng.
+
+6. Thanh toán:
+
+*   • Hệ thống thanh toán của cửa hàng sẽ tự động tính toán số tiền phải thu từ khách hàng dựa trên thông tin đơn hàng và giao hàng.
+*   • Sau đó, nhân viên cửa hàng sẽ thu tiền từ khách hàng và cập nhật lại trạng thái thanh toán trong hệ thống quản lý đơn hàng.
+
+7. Hoàn tất đơn hàng:
+
+*   • Đơn hàng sẽ được đánh dấu là hoàn tất trong hệ thống quản lý đơn hàng của cửa hàng sau khi quá trình giao hàng và thanh toán hoàn thành.
+*   • Nếu khách hàng yêu cầu đổi trả sản phẩm, nhân viên sẽ hỗ trợ khách hàng và hướng dẫn thực hiện quy trình đổi trả sản phẩm cho khách hàng.
+
+8. Quản lý kho:
+
+*   • Nhân viên cửa hàng sẽ kiểm tra số lượng sản phẩm còn lại trong kho hàng sau khi đã lấy ra các sản phẩm để chuẩn bị giao hàng.
+*   • Nếu kho hàng không đủ số lượng sản phẩm để phục vụ khách hàng, nhân viên sẽ thông báo cho người quản lý để lập kế hoạch nhập hàng mới.
+*   • Các sản phẩm mới sẽ được nhập vào kho hàng và cập nhật trong hệ thống quản lý đơn hàng để tiếp tục phục vụ khách hàng một cách tốt nhất.
+
+9. Quản lý đơn hàng:
+*   • Hệ thống quản lý đơn hàng sẽ giúp nhân viên cập nhật và theo dõi trạng thái của đơn hàng một cách nhanh chóng và hiệu quả.
+*   • Điều này giúp cho nhân viên có thể xử lý các vấn đề liên quan đến đơn hàng và giải quyết các khó khăn một cách nhanh chóng và chính xác.
+
 </details>
 
 <details>
