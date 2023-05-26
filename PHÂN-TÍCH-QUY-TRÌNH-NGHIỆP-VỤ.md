@@ -150,6 +150,36 @@
 
 <details>
 <summary>10. Chức năng quản lý sản phẩm</summary>
+1. Nhập sản phẩm vào hệ thống:
+
+* Nhân viên quản lý sản phẩm tiếp nhận thông tin sản phẩm từ nhà cung cấp hoặc kiểm tra các đơn đặt hàng của khách hàng để xác định sản phẩm cần nhập.
+* Thông tin sản phẩm bao gồm: tên sản phẩm, mã sản phẩm, giá bán, số lượng, mô tả, hình ảnh và danh mục.
+* Nhân viên nhập thông tin sản phẩm vào hệ thống và gắn thẻ sản phẩm để dễ dàng quản lý trong kho.
+
+2. Quản lí kho hàng:
+
+* Nhân viên quản lý kho hàng sẽ kiểm tra số lượng sản phẩm trong kho hàng và cập nhật số liệu vào hệ thống.
+* Nếu số lượng sản phẩm còn ít, nhân viên quản lý kho hàng sẽ đặt hàng với nhà cung cấp để đảm bảo đủ hàng cho khách hàng.
+
+3. Cập nhật giá bán sản phẩm:
+
+* Các sản phẩm có giá bán thay đổi theo thời gian và nhân viên quản lí sản phẩm phải luôn cập nhật giá bán mới nhất.
+* Khi có chính sách giảm giá, nhân viên quản lí sản phẩm sẽ cập nhật giá bán theo chính sách đó.
+
+4. Xử lí hàng hóa không còn sử dụng được:
+
+* Khi sản phẩm cũ hoặc hỏng hóc, nhân viên quản lý sản phẩm sẽ xác định số lượng sản phẩm và loại bỏ chúng khỏi danh sách sản phẩm trong hệ thống.
+* Nếu sản phẩm còn bảo hành, nhân viên sẽ thực hiện các thủ tục bảo hành để đổi hoặc sửa chữa sản phẩm.
+
+5. Quản lí doanh số sản phẩm:
+
+* Nhân viên quản lý sản phẩm sẽ theo dõi số lượng sản phẩm bán ra và tính toán doanh số theo từng sản phẩm hoặc danh mục sản phẩm.
+* Dựa vào số liệu doanh số, nhân viên quản lý sản phẩm sẽ thực hiện phân tích, đánh giá và điều chỉnh chiến lược bán hàng để tăng doanh số sản phẩm.
+
+6. Tổng kết và báo cáo:
+
+* Cuối mỗi kỳ tính toán (thường là một tháng), nhân viên quản lý sản phẩm sẽ tổng kết số liệu sản phẩm nhập, số liệu sản phẩm bán ra, số lượng sản phẩm tồn kho và doanh số.
+* Nhân viên quản lý sản phẩm sẽ lập báo cáo và gửi cho quản lý cửa hàng để họ có thể đánh giá hiệu quả của chiến lược kinh doanh và đưa ra các điều chỉnh cần thiết.
 </details>
 
 <details>
