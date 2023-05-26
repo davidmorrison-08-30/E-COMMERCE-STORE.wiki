@@ -60,7 +60,7 @@
   + [GIÁ CẢ](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/GI%C3%81-C%E1%BA%A2).
 - Khi nhấn vào xem sản phẩm, nếu database báo về hết sản phẩm sẽ thông báo về cho khách hàng:"Sản phẩm đã bán hết." sau đó khách hàng sẽ lựa chọn đợi hàng mới hoặc xem sản phẩm khác
 
-![VIEW](https://github.com/NgDongAnh2704/hello/blob/donganh/VIEW.drawio.png)
+![VIEW](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/blob/%C4%90.Anh-21520569/VIEW.drawio.png)
 
 </details>
 
@@ -84,7 +84,7 @@
   + Lọc ra những đánh giá spam, không trực quan( những đánh giá không liên quan, những đánh giá dùng ngôn từ nhạy cảm, những đánh giá có số sao không tương ứng với nhận xét)
   + Sau khi tính trung bình số sao sẽ làm tròn đến hàng phần chục(VD: 4,4/5 sao)
 
-![RATING](https://github.com/NgDongAnh2704/hello/blob/donganh/RATING.drawio.png)
+![RATING](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/blob/%C4%90.Anh-21520569/RATING.drawio.png)
 
 </details>
 
