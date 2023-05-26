@@ -51,6 +51,15 @@
 
 <details>
 <summary>5. Chức năng xem sản phẩm</summary>
+
+- Sau khi người dùng tìm được sản phẩm mình cần, nhấp chuột trái vào hình sản phẩm sẽ giúp khách hàng tham khảo được thông tin về sản phẩm.
+
+- Các tiêu chí có thể xem bao gồm:
+  + [CÁC THÔNG SỐ KĨ THUẬT](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/C%C3%81C-TH%C3%94NG-S%E1%BB%90-K%E1%BB%B8-THU%E1%BA%ACT). 
+  + [HÌNH MINH HỌA CHO SẢN PHẨM](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/H%C3%8CNH-MINH-H%E1%BB%8CA-CHO-S%E1%BA%A2N-PH%E1%BA%A8M). 
+  + [GIÁ CẢ](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/GI%C3%81-C%E1%BA%A2).
+- Khi nhấn vào xem sản phẩm, nếu database báo về hết sản phẩm sẽ thông báo về cho khách hàng:"Sản phẩm đã bán hết." sau đó khách hàng sẽ lựa chọn đặt hàng hoặc xem sản phẩm khác
+
 </details>
 
 <details>
