@@ -61,7 +61,18 @@
 <summary>7. Chức năng đánh giá</summary>
 </details>
 
+- Quy tắc đánh giá bằng số sao được quy định ở trang [HỆ THỐNG ĐÁNH GIÁ BẰNG SỐ SAO](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/H%E1%BB%86-TH%E1%BB%90NG-%C4%90%C3%81NH-GI%C3%81-B%E1%BA%B0NG-S%E1%BB%90-SAO)
 
+- Hiển thị trên đánh gia sản phẩm bao gồm:
+
+  + Tên người đánh giá được hiển thị là tên đã dùng khi đăng kí thành viên
+  + Số sao đánh giá (là số nguyên n, 0<=n<=5)
+  + Lý do đưa ra đánh giá (tối thiểu 50 ký tự)
+ 
+- Yêu cầu hệ thống:
+
+  + Lọc ra những đánh giá spam, không trực quan( những đánh giá không liên quan, những đánh giá dùng ngôn từ nhạy cảm, những đánh giá có số sao không tương ứng với nhận xét)
+  + Sau khi tính trung bình số sao sẽ làm tròn đến hàng phần chục(VD: 4,4/5 sao)
 
 <details>
 <summary>8. Chức năng quản lý đơn hàng</summary>
