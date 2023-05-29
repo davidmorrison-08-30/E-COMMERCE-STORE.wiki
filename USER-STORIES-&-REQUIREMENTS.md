@@ -16,6 +16,8 @@ Với tư cách là một khách hàng không am hiểu về công nghệ, tôi 
 
 - Việc thanh toán phải diễn ra thật dễ dàng, nhanh gọn lẹ, thông tin thanh toán do tôi nhập vào được cửa hàng tiếp nhận một cách chính xác và đầy đủ
 
+- Có chức năng đánh giá sản phẩm sau khi đặt order, không có sự kiểm duyệt nào đối với đánh giá
+
 ## ✨REQUIREMENTS
 
 - Tạo tài khoản: Nhấn vào 'Tạo tài khoản' -> Chuyển sang trang khác thực hiện đk -> KH nhập thông tin theo đúng format được quy định bởi administrator(Xem mục Administrator để biết format đó) -> Sau khi điền xong hết tất cả thông tin, KH nhấn vào 'Đăng ký' -> Trang web sẽ tự động lưu thông tin của KH -> Hiện ra thông tin của KH để xem lại -> Nếu muốn chỉnh sửa thông tin thì nhấn vào 'Chỉnh sửa' ở góc cuối bên phải màn hình. Nếu không chỉnh sửa thì nhấn 'Hủy' để trở lại trang chủ
