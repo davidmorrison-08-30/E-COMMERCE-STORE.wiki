@@ -22,6 +22,8 @@ Với tư cách là một khách hàng không am hiểu về công nghệ, tôi 
 
 - Tạo tài khoản: Nhấn vào 'Tạo tài khoản' -> Chuyển sang trang khác thực hiện đk -> KH nhập thông tin theo đúng format được quy định bởi administrator(Xem mục Administrator để biết format đó) -> Sau khi điền xong hết tất cả thông tin, KH nhấn vào 'Đăng ký' -> Trang web sẽ tự động lưu thông tin của KH -> Hiện ra thông tin của KH để xem lại -> Nếu muốn chỉnh sửa thông tin thì nhấn vào 'Chỉnh sửa' ở góc cuối bên phải màn hình. Nếu không chỉnh sửa thì nhấn 'Hủy' để trở lại trang chủ
 
+
+
 - Thao tác khi thực hiện chức năng xem thông tin cá nhân:
 
   - Khách hàng nhấn chọn vào mục 'Xem thông tin cá nhân' -> Màn hình hiện ra thông tin khách hàng đã đăng ký trước đó -> Khách hàng kiểm tra thông tin -> Có thực hiện thay đổi không (Nếu không thì nhấn nút 'Hủy' -> màn hình trở về trang chủ) (Nếu có thì nhấn nút chỉnh sửa ở góc dưới cùng bên phải kế cạnh nút 'chỉnh sửa') -> chỉnh sửa lại thông tin cá nhân -> hệ thống kiểm tra lại thông tin -> Kiểm tra thông tin có hợp lệ không?(Nếu hợp lệ thì sẽ cập nhật vào CSDL) (Nếu không hợp lệ thì hệ thống sẽ hiện lên thông báo -> (nếu chỉnh sửa thì nhập lại thông tin -> hệ thống sẽ cập nhật lại) (Nếu không muốn nhập lại thông tin mà muốn giữ nguyên như thông tin ban đầu thì bỏ qua -> kết thúc quá trình))
