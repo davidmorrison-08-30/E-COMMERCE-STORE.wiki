@@ -25,3 +25,8 @@
 </p>
 
 ## ✨USE CASE CHO USER
+### 1. Use case cho chức năng đăng kí
+
+<p align="center">
+
+<img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/blob/%C4%90.Anh-21520569/SIGNUP%20Diagram.drawio.png">
