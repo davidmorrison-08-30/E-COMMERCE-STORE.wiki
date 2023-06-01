@@ -243,7 +243,7 @@
 * Cuối mỗi kỳ tính toán (thường là một tháng), nhân viên quản lý sản phẩm sẽ tổng kết số liệu sản phẩm nhập, số liệu sản phẩm bán ra, số lượng sản phẩm tồn kho và doanh số.
 * Nhân viên quản lý sản phẩm sẽ lập báo cáo và gửi cho quản lý cửa hàng để họ có thể đánh giá hiệu quả của chiến lược kinh doanh và đưa ra các điều chỉnh cần thiết.
 
-![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/105165586/762910f5-18f3-45eb-9436-b99383f21a8e)
+![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/105165586/b0110493-4fae-413e-8536-b1fea8644e65)
 
 
 </details>
