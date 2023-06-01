@@ -109,46 +109,46 @@
 
 <details>
 <summary>8. Chức năng quản lý đơn hàng (admin)</summary>
-**1.Xác nhận đơn hàng: **
+1.Xác nhận đơn hàng:
 * Khi khách hàng hoàn tất việc đặt hàng, thông tin đơn hàng sẽ được gửi đến trang quản lý đơn hàng trong hệ thống. 
 * Admin sẽ xem qua thông tin đơn hàng và xác nhận tính hợp lệ của đơn hàng, bao gồm kiểm tra:
-  > Số lượng sản phẩm
-  > Giá cả
-  > Mã sản phẩm
-  > Thông tin khách hàng
-  > Địa chỉ giao hàng 
+  * Số lượng sản phẩm
+  * Giá cả
+  * Mã sản phẩm
+  * Thông tin khách hàng
+  * Địa chỉ giao hàng 
 để đảm bảo rằng đơn hàng được xử lý đúng cách.
 
-**2. Xử lý đơn hàng: **
+2. Xử lý đơn hàng:
 * Nếu đơn hàng hợp lệ, admin sẽ phải xử lý đơn hàng. Quá trình này bao gồm: 
-  > Kiểm tra số lượng sản phẩm trong kho
-  > Phân phối đơn hàng cho các nhân viên vận chuyển
-  > Đưa ra quyết định về việc tiếp nhận, từ chối hoặc điều chỉnh đơn hàng
+  * Kiểm tra số lượng sản phẩm trong kho
+  * Phân phối đơn hàng cho các nhân viên vận chuyển
+  * Đưa ra quyết định về việc tiếp nhận, từ chối hoặc điều chỉnh đơn hàng
 * Nếu trong quá trình xử lý đơn hàng có vấn đề gì xảy ra, admin cần phải giải quyết kịp thời để đảm bảo việc giao hàng cho khách hàng được hoàn thành đúng thời gian và đầy đủ.
 
-**3. Thanh toán và giao hàng: **
+3. Thanh toán và giao hàng:
 * Sau khi đơn hàng được xác nhận và xử lý, admin sẽ chạy quá trình thanh toán và giao hàng. 
 * Trong quá trình này, admin sẽ kiểm tra tính chính xác của hóa đơn thanh toán, đảm bảo rằng khách hàng đã thanh toán đầy đủ số tiền và thông báo cho đội ngũ vận chuyển để giao hàng cho khách hàng. 
 * Admin cần phải theo dõi quá trình giao hàng để đảm bảo rằng đơn hàng được giao tới khách hàng đúng thời điểm và đầy đủ nhất có thể.
 
-**4. Theo dõi đơn hàng: **
+4. Theo dõi đơn hàng:
 * Admin cần theo dõi đơn hàng và cập nhật trạng thái của đơn hàng, bao gồm việc cập nhật khi đơn hàng được xác nhận, xử lý, thanh toán và giao hàng thành công. 
 * Khi gặp vấn đề trong quá trình xử lý đơn hàng, admin cần phải giải quyết những vấn đề này kịp thời để đảm bảo rằng đơn hàng được giao tới khách hàng đúng thời điểm và đầy đủ nhất có thể.
 
-**5. Quản lý kho: **
+5. Quản lý kho:
 * Để đảm bảo rằng các sản phẩm được cung cấp cho khách hàng đúng thời điểm, admin cần phải quản lý kho hàng của cửa hàng. 
 * Trong quá trình này, admin cần kiểm tra số lượng sản phẩm hiện có trong kho, đưa ra quyết định về việc nhập kho hoặc xuất kho sản phẩm và đảm bảo rằng sản phẩm được lưu trữ và quản lý một cách an toàn và hợp lý.
 
-**6. Xử lý khiếu nại hoặc trả hàng:** 
+6. Xử lý khiếu nại hoặc trả hàng:
 * Nếu khách hàng có khiếu nại hoặc yêu cầu trả hàng, admin cần phải xử lý các trường hợp này một cách nhanh chóng và hiệu quả để đảm bảo sự hài lòng của khách hàng
 
 7. Thống kê: 
 * Để đánh giá hiệu quả hoạt động của cửa hàng và đưa ra các quyết định kinh doanh hợp lý, admin cần thực hiện các báo cáo và thống kê về:
-  > Doanh thu 
-  > Sản phẩm bán chạy 
-  > Số lượng đơn hàng
-  > Chi phí 
-  > Lợi nhuận 
+  *  Doanh thu 
+  *  Sản phẩm bán chạy 
+  *  Số lượng đơn hàng
+  *  Chi phí 
+  *  Lợi nhuận 
 * Dựa trên thông tin này, admin có thể đưa ra các quyết định điều chỉnh hoạt động của cửa hàng để tăng hiệu quả và tối ưu hóa lợi nhuận.
 
 </details>
