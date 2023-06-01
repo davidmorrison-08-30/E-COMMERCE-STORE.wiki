@@ -44,6 +44,9 @@
 
 - Chức năng này giúp khách hàng tìm kiếm được sản phẩm bằng cách thao tác trên thanh tìm kiếm. Khách hàng gõ tên sản phẩm lên thanh tìm kiếm, hệ thống sẽ lọc ra các kết quả tìm kiếm sản phẩm có tên gần nhất với tên sản phẩm khách hàng đưa ra. Nếu không tìm thấy thì kết quả sẽ hiển thị 'Không tìm thấy'
 
+- Tìm hiểu thêm về thanh [TÌM KIẾM](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/T%C3%8CM-KI%E1%BA%BEM) tại đây.
+
+
 ![tìm kiếm sp_1png](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/126219192/73162483-91b8-4f52-905b-add298b4a30e)
 
 
