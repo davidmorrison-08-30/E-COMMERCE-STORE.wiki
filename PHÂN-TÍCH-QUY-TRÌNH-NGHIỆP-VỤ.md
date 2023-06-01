@@ -118,7 +118,7 @@
   * Mã sản phẩm
   * Thông tin khách hàng
   * Địa chỉ giao hàng 
-   để đảm bảo rằng đơn hàng được xử lý đúng cách.
+để đảm bảo rằng đơn hàng được xử lý đúng cách.
 
 2. Xử lý đơn hàng:
 * Nếu đơn hàng hợp lệ, admin sẽ phải xử lý đơn hàng. Quá trình này bao gồm: 
