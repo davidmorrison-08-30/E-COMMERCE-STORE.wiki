@@ -66,6 +66,23 @@
 
 <details>
 <summary>6. Chức năng quản lý giỏ hàng</summary>
+
+- Giỏ hàng là "nơi" lưu trữ những sản phẩm đang chờ được đặt mua của khách hàng 
+
+- Khách hàng có thể thêm sản phẩm mình mình thích, thay đổi số lượng hoặc xóa đi những sản phẩm không còn mong muốn nữa
+
+- Đặt mua sản phẩm: 
+
+  + Khách hàng chọn sản phẩm và số lượng muốn mua
+  
+  + Khách hàng điền các thông tin: họ và tên, địa chỉ giao hàng, số điện thoại vào form thanh toán
+
+  + Phương thức thanh toán mặc định là tiền mặt 
+
+- Sau khi đặt mua sản phẩm, một đơn hàng sẽ được tạo ra. Khách hàng vào trang web "Đơn hàng" để xem chi tiết đơn hàng
+
+![Cart](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/eb075a22-746f-47af-a5b7-17c5f0cbc11b)
+
 </details>
 
 <details>
@@ -88,11 +105,11 @@
 </details>
 
 <details>
-<summary>8. Chức năng quản lý đơn hàng</summary>
+<summary>8. Chức năng quản lý đơn hàng (admin)</summary>
 </details>
 
 <details>
-<summary>9. Chức năng nhận đơn hàng và giao hàng</summary>
+<summary>9. Chức năng nhận đơn hàng và giao hàng (admin)</summary>
 1. Tiếp nhận đơn hàng:
 
 *   • Khách hàng đặt hàng thông qua website, điện thoại hoặc tới cửa hàng để đặt hàng.
@@ -148,7 +165,7 @@
 </details>
 
 <details>
-<summary>10. Chức năng quản lý sản phẩm</summary>
+<summary>10. Chức năng quản lý sản phẩm (admin)</summary>
 1. Nhập sản phẩm vào hệ thống:
 
 * Nhân viên quản lý sản phẩm tiếp nhận thông tin sản phẩm từ nhà cung cấp hoặc kiểm tra các đơn đặt hàng của khách hàng để xác định sản phẩm cần nhập.
