@@ -109,7 +109,7 @@
 
 <details>
 <summary>8. Chức năng quản lý đơn hàng (admin)</summary>
-1.Xác nhận đơn hàng:
+1. Xác nhận đơn hàng:
 * Khi khách hàng hoàn tất việc đặt hàng, thông tin đơn hàng sẽ được gửi đến trang quản lý đơn hàng trong hệ thống. 
 * Admin sẽ xem qua thông tin đơn hàng và xác nhận tính hợp lệ của đơn hàng, bao gồm kiểm tra:
   * Số lượng sản phẩm
