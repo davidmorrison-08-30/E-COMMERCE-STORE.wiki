@@ -1,8 +1,16 @@
+## ✨MỤC TIÊU CỦA WEBSITE
+
+- Tìm hiểu về cách xây dựng website bán thiết bị điện tử
+
+- Tăng doanh thu bán hàng và thu hút khách hàng
+
+- Cải thiện việc giữ chân khách hàng và sự hài lòng của khách hàng
+
+- Khách hàng có thể feedback dễ dàng ngay sau khi mua sản phẩm, không cần vác chân tới cửa hàng để viết giấy và bỏ vào hộp thư góp ý
+
 ## ✨YÊU CẦU CỦA WEBSITE
 
-<details>
-
-<summary>a. Giao diện</summary>
+### Giao diện
 
 
 - Thiết kế đẹp mắt, khách hàng dễ dàng làm quen và sử dụng 
@@ -13,11 +21,8 @@
 
 - Có đầy đủ các kênh thông tin liên hệ của cửa hàng
 
-</details>
 
-<details>
-
-<summary>b. Hệ thống</summary> 
+### Hệ thống
 
 - Bảo đảm việc thanh toán phải an toàn để bảo vệ dữ liệu khách hàng và các giao dịch tài chính
 
@@ -26,5 +31,3 @@
 - Thống kê được hoạt động kinh doanh của cửa hàng
 
 - Quản lý được hàng tồn kho 
-
-</details>
