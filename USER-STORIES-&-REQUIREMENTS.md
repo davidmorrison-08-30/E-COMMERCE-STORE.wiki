@@ -22,7 +22,8 @@ Với tư cách là một khách hàng không am hiểu về công nghệ, tôi 
 
 - Tạo tài khoản: Nhấn vào 'Tạo tài khoản' -> Chuyển sang trang khác thực hiện đk -> KH nhập thông tin theo đúng format được quy định bởi administrator(Xem mục Administrator để biết format đó) -> Sau khi điền xong hết tất cả thông tin, KH nhấn vào 'Đăng ký' -> Trang web sẽ tự động lưu thông tin của KH -> Hiện ra thông tin của KH để xem lại -> Nếu muốn chỉnh sửa thông tin thì nhấn vào 'Chỉnh sửa' ở góc cuối bên phải màn hình. Nếu không chỉnh sửa thì nhấn 'Hủy' để trở lại trang chủ
 
-![Create an account1](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/126219192/f47e49b4-b139-439e-9ee4-6ff37e8a91ca)
+![Create an account4](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/126219192/11a194bc-6506-426d-8304-57f6311b2338)
+
 
 
 
@@ -36,14 +37,15 @@ Với tư cách là một khách hàng không am hiểu về công nghệ, tôi 
 
 ![Show info and edit_NOW1](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/126219192/8c0b7228-1a4b-4875-b699-03cb1187a28f)
 
-
-
-
-
-
 - Có ràng buộc của mỗi trường thông tin: điền thông tin không đúng format thì ở trong khung của mỗi trường sẽ có dấu tick đỏ, kèm theo ở phía dưới khung sẽ có hướng dẫn cách viết và yêu cầu (theo như format mà admin đã đặt sẵn)(chữ viết màu đỏ).
 
-- Khách hàng muốn mua hoặc xem sản phẩm có thể bấm chọn vào ô 'Tìm kiếm' sản phẩm mong muốn -> hiện ra hình ảnh kèm thông tin cơ bản nhất của sản phẩm (tên sản phẩm, hãng, giá cả, giá sale, hình)
+- Khách hàng muốn mua hoặc xem sản phẩm có thể bấm chọn vào ô 'Tìm kiếm' sản phẩm mong muốn -> hiện ra hình ảnh kèm thông tin cơ bản nhất của sản phẩm (tên sản phẩm, hãng, giá cả, giá sale, hình, thông số kỹ thuật, )
+
+![Products3](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/126219192/05a6555f-c529-4e8f-b787-8123c3e0720b)
+
+
+
+
 
 - Nếu muốn tiện lợi hơn, khách hàng có thể bấm chọn lọc sản phẩm theo thông tin cơ bản (SP, hãng, giá, tiện ích, đặc điểm của mỗi loại SP) mà trang web đã cung cấp sẵn => lúc này kết quả sản phẩm hiện ra sẽ được lọc ra gần sát với thông tin sản phẩm mà KH chọn. Ví dụ: khách hàng chọn mua tivi thì sẽ thực hiện chọn để lọc ra kết quả nhanh nhất: bấm vào mục tivi -> hãng -> giá -> độ phân giải -> loại tivi -> tiện ích
 
