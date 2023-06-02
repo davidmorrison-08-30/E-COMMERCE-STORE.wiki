@@ -8,9 +8,11 @@
 
 - ### [**Mô tả cửa hàng**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/M%C3%94-T%E1%BA%A2-C%E1%BB%ACA-H%C3%80NG#m%C3%B4-t%E1%BA%A3-c%E1%BB%ADa-h%C3%A0ng)
 
-# 3. [MỤC TIÊU CỦA WEBSITE](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/M%E1%BB%A4C-TI%C3%8AU-C%E1%BB%A6A-WEBSITE)
+# 3. [MỤC TIÊU & YÊU CẦU CỦA WEBSITE](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/M%E1%BB%A4C-TI%C3%8AU-&-Y%C3%8AU-C%E1%BA%A6U-C%E1%BB%A6A-WEBSITE)
 
-- ### [**Mục tiêu của website**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/M%E1%BB%A4C-TI%C3%8AU-C%E1%BB%A6A-WEBSITE#m%E1%BB%A5c-ti%C3%AAu-c%E1%BB%A7a-website)
+- ### [**Mục tiêu của website**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/M%E1%BB%A4C-TI%C3%8AU-&-Y%C3%8AU-C%E1%BA%A6U-C%E1%BB%A6A-WEBSITE#m%E1%BB%A5c-ti%C3%AAu-c%E1%BB%A7a-website)
+
+- ### [**Yêu cầu của website**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/M%E1%BB%A4C-TI%C3%8AU-&-Y%C3%8AU-C%E1%BA%A6U-C%E1%BB%A6A-WEBSITE#y%C3%AAu-c%E1%BA%A7u-c%E1%BB%A7a-website)
 
 # 4. CÁC KHÁI NIỆM BỔ SUNG
 
