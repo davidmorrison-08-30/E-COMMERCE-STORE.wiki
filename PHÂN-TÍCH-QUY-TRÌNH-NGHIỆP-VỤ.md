@@ -206,7 +206,7 @@
 9. Quản lý đơn hàng:
 *   • Hệ thống quản lý đơn hàng sẽ giúp nhân viên cập nhật và theo dõi trạng thái của đơn hàng một cách nhanh chóng và hiệu quả.
 *   • Điều này giúp cho nhân viên có thể xử lý các vấn đề liên quan đến đơn hàng và giải quyết các khó khăn một cách nhanh chóng và chính xác.
-![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/105165586/c3f7aa9d-6c4b-4f12-9b20-bf4920d5ca77)
+![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/105165586/9aab3623-1ba6-4a84-813b-80c052a9e447)
 
 </details>
 
