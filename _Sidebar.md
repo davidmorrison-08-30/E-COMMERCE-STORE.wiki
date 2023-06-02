@@ -44,7 +44,7 @@
 
 - ### [**Use case cho admin**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/S%C6%A0-%C4%90%E1%BB%92-USE-CASE#use-case-cho-admin)
 
-- ### [**USe case cho user**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/S%C6%A0-%C4%90%E1%BB%92-USE-CASE#use-case-cho-user)
+- ### [**Use case cho user**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/S%C6%A0-%C4%90%E1%BB%92-USE-CASE#use-case-cho-user)
 
 # 8. [SƠ ĐỒ CÁC LỚP OBJECT](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/S%C6%A0-%C4%90%E1%BB%92-C%C3%81C-L%E1%BB%9AP-OBJECT)
 
