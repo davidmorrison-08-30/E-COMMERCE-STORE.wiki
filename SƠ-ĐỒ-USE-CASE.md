@@ -37,3 +37,9 @@
 <p align="center">
 
 <img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/blob/%C4%90.Anh-21520569/SIGNIN.drawio.png">
+
+### 3. Use case cho chức năng đăng nhập
+
+<p align="center">
+
+<img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/blob/%C4%90.Anh-21520569/INFO%20Diagram.drawio.png">
