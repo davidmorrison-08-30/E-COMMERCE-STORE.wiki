@@ -4,17 +4,25 @@
 
 - ### [**Giảng viên**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki#gi%E1%BA%A3ng-vi%C3%AAn)
 
-# 2. [MÔ TẢ CỬA HÀNG](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/M%C3%94-T%E1%BA%A2-C%E1%BB%ACA-H%C3%80NG)
+# 2. [CÔNG CỤ QUẢN LÝ DỰ ÁN](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/C%C3%94NG-C%E1%BB%A4-QU%E1%BA%A2N-L%C3%9D-D%E1%BB%B0-%C3%81N)
+
+- ### [Microsoft Teams](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/C%C3%94NG-C%E1%BB%A4-QU%E1%BA%A2N-L%C3%9D-D%E1%BB%B0-%C3%81N#microsoft-teams)
+
+- ### [Slack](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/C%C3%94NG-C%E1%BB%A4-QU%E1%BA%A2N-L%C3%9D-D%E1%BB%B0-%C3%81N#slack)
+
+- ### [Github](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/C%C3%94NG-C%E1%BB%A4-QU%E1%BA%A2N-L%C3%9D-D%E1%BB%B0-%C3%81N#github)
+
+# 3. [MÔ TẢ CỬA HÀNG](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/M%C3%94-T%E1%BA%A2-C%E1%BB%ACA-H%C3%80NG)
 
 - ### [**Mô tả cửa hàng**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/M%C3%94-T%E1%BA%A2-C%E1%BB%ACA-H%C3%80NG#m%C3%B4-t%E1%BA%A3-c%E1%BB%ADa-h%C3%A0ng)
 
-# 3. [MỤC TIÊU & YÊU CẦU CỦA WEBSITE](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/M%E1%BB%A4C-TI%C3%8AU-&-Y%C3%8AU-C%E1%BA%A6U-C%E1%BB%A6A-WEBSITE)
+# 4. [MỤC TIÊU & YÊU CẦU CỦA WEBSITE](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/M%E1%BB%A4C-TI%C3%8AU-&-Y%C3%8AU-C%E1%BA%A6U-C%E1%BB%A6A-WEBSITE)
 
 - ### [**Mục tiêu của website**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/M%E1%BB%A4C-TI%C3%8AU-&-Y%C3%8AU-C%E1%BA%A6U-C%E1%BB%A6A-WEBSITE#m%E1%BB%A5c-ti%C3%AAu-c%E1%BB%A7a-website)
 
 - ### [**Yêu cầu của website**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/M%E1%BB%A4C-TI%C3%8AU-&-Y%C3%8AU-C%E1%BA%A6U-C%E1%BB%A6A-WEBSITE#y%C3%AAu-c%E1%BA%A7u-c%E1%BB%A7a-website)
 
-# 4. CÁC KHÁI NIỆM BỔ SUNG
+# 5. CÁC KHÁI NIỆM BỔ SUNG
 
 - ### [**Thương hiệu**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/TH%C6%AF%C6%A0NG-HI%E1%BB%86U)
 
@@ -32,22 +40,22 @@
 
 - ### [**Tìm kiếm**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/T%C3%8CM-KI%E1%BA%BEM)
 
-# 5. [USER STORIES & REQUIREMENTS](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/USER-STORIES-&-REQUIREMENTS)
+# 6. [USER STORIES & REQUIREMENTS](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/USER-STORIES-&-REQUIREMENTS)
 
 - ### [**User stories**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/USER-STORIES-&-REQUIREMENTS#user-stories)
 
 - ### [**Requirements**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/USER-STORIES-&-REQUIREMENTS#requirements)
 
-# 6. [PHÂN TÍCH QUY TRÌNH NGHIỆP VỤ](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/PH%C3%82N-T%C3%8DCH-QUY-TR%C3%8CNH-NGHI%E1%BB%86P-V%E1%BB%A4)
+# 7. [PHÂN TÍCH QUY TRÌNH NGHIỆP VỤ](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/PH%C3%82N-T%C3%8DCH-QUY-TR%C3%8CNH-NGHI%E1%BB%86P-V%E1%BB%A4)
 
 - ### [**Phân tích quy trình nghiệp vụ**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/PH%C3%82N-T%C3%8DCH-QUY-TR%C3%8CNH-NGHI%E1%BB%86P-V%E1%BB%A4#ph%C3%A2n-t%C3%ADch-quy-tr%C3%ACnh-nghi%E1%BB%87p-v%E1%BB%A5)
 
-# 7. [SƠ ĐỒ USE CASE](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/S%C6%A0-%C4%90%E1%BB%92-USE-CASE)
+# 8. [SƠ ĐỒ USE CASE](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/S%C6%A0-%C4%90%E1%BB%92-USE-CASE)
 
 - ### [**Use case cho admin**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/S%C6%A0-%C4%90%E1%BB%92-USE-CASE#use-case-cho-admin)
 
 - ### [**Use case cho user**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/S%C6%A0-%C4%90%E1%BB%92-USE-CASE#use-case-cho-user)
 
-# 8. [SƠ ĐỒ CÁC LỚP OBJECT](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/S%C6%A0-%C4%90%E1%BB%92-C%C3%81C-L%E1%BB%9AP-OBJECT)
+# 9. [SƠ ĐỒ CÁC LỚP OBJECT](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/S%C6%A0-%C4%90%E1%BB%92-C%C3%81C-L%E1%BB%9AP-OBJECT)
 
 - ### [**Sơ đồ các lớp object**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/S%C6%A0-%C4%90%E1%BB%92-C%C3%81C-L%E1%BB%9AP-OBJECT#s%C6%A1-%C4%91%E1%BB%93-c%C3%A1c-l%E1%BB%9Bp-object)
