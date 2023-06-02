@@ -1,7 +1,7 @@
 ## ✨PHÂN TÍCH QUY TRÌNH NGHIỆP VỤ
 
 <details>
-<summary>1. Chức năng đăng ký</summary>
+<summary>1. Chức năng đăng ký (user)</summary>
 
 - Quy tắc đăng ký tài khoản đã được quy định trong trang [TÀI KHOẢN USER](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/TÀI-KHOẢN-USER)
 
@@ -17,7 +17,7 @@
 </details>
 
 <details>
-<summary>2. Chức năng đăng nhập</summary>
+<summary>2. Chức năng đăng nhập (user)</summary>
 
 - Sau khi tạo tài khoản thì user có thể đăng nhập vào website. User nhập username và password đã tạo trước đó, hệ thống sẽ kiểm tra thông tin
   vừa nhập có tồn tại trong database hay không
@@ -31,7 +31,7 @@
 </details>
 
 <details>
-<summary>3. Chức năng xem thông tin cá nhân</summary>
+<summary>3. Chức năng xem thông tin cá nhân (user)</summary>
 
 - Chức này cho phép khách hàng truy cập vào để xem kiểm tra lại và thực hiện thao tác chỉnh sửa thông tin cá nhân mà mình đã đăng ký để tránh trường hợp bị sai thông tin: số điện thoại, mật khẩu, email, tên người dùng
 
@@ -40,7 +40,7 @@
 </details>
 
 <details>
-<summary>4. Chức năng tìm kiếm sản phẩm</summary>
+<summary>4. Chức năng tìm kiếm sản phẩm (user)</summary>
 
 - Chức năng này giúp khách hàng tìm kiếm được sản phẩm bằng cách thao tác trên thanh tìm kiếm. Khách hàng gõ tên sản phẩm lên thanh tìm kiếm, hệ thống sẽ lọc ra các kết quả tìm kiếm sản phẩm có tên gần nhất với tên sản phẩm khách hàng đưa ra. Nếu không tìm thấy thì kết quả sẽ hiển thị 'Không tìm thấy'
 
@@ -53,7 +53,7 @@
 </details>
 
 <details>
-<summary>5. Chức năng xem sản phẩm</summary>
+<summary>5. Chức năng xem sản phẩm (user)</summary>
 
 - Sau khi người dùng tìm được sản phẩm mình cần, nhấp chuột trái vào hình sản phẩm sẽ giúp khách hàng tham khảo được thông tin về sản phẩm.
 
@@ -68,7 +68,7 @@
 </details>
 
 <details>
-<summary>6. Chức năng quản lý giỏ hàng</summary>
+<summary>6. Chức năng quản lý giỏ hàng (user)</summary>
 
 - Giỏ hàng là "nơi" lưu trữ những sản phẩm đang chờ được đặt mua của khách hàng 
 
@@ -89,7 +89,7 @@
 </details>
 
 <details>
-<summary>7. Chức năng đánh giá</summary>
+<summary>7. Chức năng đánh giá (user)</summary>
 
 - Quy tắc đánh giá bằng số sao được quy định ở trang [HỆ THỐNG ĐÁNH GIÁ BẰNG SỐ SAO](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/H%E1%BB%86-TH%E1%BB%90NG-%C4%90%C3%81NH-GI%C3%81-B%E1%BA%B0NG-S%E1%BB%90-SAO)
 
