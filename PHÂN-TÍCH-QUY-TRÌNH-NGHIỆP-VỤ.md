@@ -63,7 +63,7 @@
   + [GIÁ CẢ](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/GI%C3%81-C%E1%BA%A2).
 - Khi nhấn vào xem sản phẩm, nếu database báo về hết sản phẩm sẽ thông báo về cho khách hàng:"Sản phẩm đã bán hết." sau đó khách hàng sẽ lựa chọn đợi hàng mới hoặc xem sản phẩm khác
 
-![VIEW](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/blob/%C4%90.Anh-21520569/VIEW.drawio.png)
+![VIEW](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/blob/%C4%90.Anh-21520569/VIEW.drawio%20(1).png)
 
 </details>
 
