@@ -4,13 +4,14 @@ Với tư cách là một khách hàng không am hiểu về công nghệ, tôi 
 
 - Giao diện phải đơn giản, rõ ràng, màu sắc ôn hòa
 
-- Việc tạo và đăng nhập tài khoản trên website của cửa hàng phải dễ dàng và tiết kiệm thời gian, không phức tạp và cầu kỳ
+- Việc đăng ký và đăng nhập tài khoản trên website của cửa hàng phải dễ dàng và tiết kiệm thời gian, không phức tạp và cầu kỳ
+
+- Cho tôi xem thông tin cá nhân và tài khoản của mình trên website. Tôi cũng có thể thực hiện chỉnh sửa những thông tin ấy. Thông tin có thể xem
+bao gồm: Họ và Tên, số điện thoại, username, password
 
 - Có chức năng nhập sản phẩm mình muốn tìm kiếm 
 
 - Các sản phẩm phải được trình bày gọn gàng, có đầy đủ hình ảnh minh họa, giá cả và các thông số kỹ thuật cần thiết
-
-- Có chức năng so sánh các sản phẩm thuộc cùng một mặt hàng với nhau, việc so sánh phải diễn ra đơn giản, trực quan và tiết kiệm thời gian
 
 - Có một "giỏ hàng" online để mua hàng, việc thêm sản phẩm vào giỏ hàng diễn ra chỉ cần một cú click
 
