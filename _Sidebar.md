@@ -40,6 +40,8 @@
 
 - ### [**Tìm kiếm**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/T%C3%8CM-KI%E1%BA%BEM)
 
+- ### [**Đơn hàng**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/%C4%90%C6%A0N-H%C3%80NG)
+
 # 6. [USER STORIES & REQUIREMENTS](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/USER-STORIES-&-REQUIREMENTS)
 
 - ### [**User stories**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/USER-STORIES-&-REQUIREMENTS#user-stories)
