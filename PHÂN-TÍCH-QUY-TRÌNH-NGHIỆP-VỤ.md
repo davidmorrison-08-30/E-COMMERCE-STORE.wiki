@@ -154,22 +154,17 @@
 * Thông tin sản phẩm bao gồm: tên sản phẩm, mã sản phẩm, giá bán, số lượng, mô tả, hình ảnh và danh mục.
 * Admin nhập thông tin sản phẩm vào hệ thống và gắn thẻ sản phẩm để dễ dàng quản lý trong kho.
 
-2. Quản lí kho hàng:
+2. Cập nhật số lượng sản phẩm:
 
-* Admin sẽ kiểm tra số lượng sản phẩm trong kho hàng và cập nhật số liệu vào hệ thống.
-* Kho hàng sẽ tự động cập nhật bởi hệ thống sau mỗi đơn hàng được giao thành công hoặc được trả về, admin cần phải kiểm tra lại số liệu thực tế so với số liệu hiển thị trên hệ thống. 
+* Admin sẽ kiểm tra số lượng sản phẩm trong kho hàng và cập nhật số liệu vào hệ thống
+* Số lượng sản phẩm sẽ được tự động cập nhật khi một đơn hàng được giao thành công
+* Khi khách hàng thông báo hủy đơn hàng, admin hủy đơn hàng và cập nhật lại số lượng sản phẩm trên hệ thống
 
-3. Cập nhật giá bán sản phẩm:
+3. Cập nhật thông tin sản phẩm:
 
-* Các sản phẩm có giá bán thay đổi theo thời gian và nhân viên quản lí sản phẩm phải luôn cập nhật giá bán mới nhất.
-* Khi có chính sách giảm giá hay chạy chương trình khuyến mãi, nhân viên quản lí sản phẩm sẽ cập nhật giá bán theo chính sách đó.
+* Cập nhật các thông số kỹ thuật, giá cả hoặc hình minh họa
 
-4. Kiểm định và bảo hành sản phẩm:
-
-* Trong quá trình kiểm định sản phẩm, khi sản phẩm cũ hoặc hỏng hóc, admin sẽ xác định số lượng sản phẩm và loại bỏ chúng khỏi danh sách sản phẩm trong hệ thống.
-* Nếu sản phẩm còn bảo hành, admin sẽ liên hệ với nhà sản xuất hoặc nhà cung cấp để thực hiện các thủ tục bảo hành để đổi hoặc sửa chữa sản phẩm.
-
-5. Quản lí doanh số sản phẩm:
+4. Quản lí doanh số sản phẩm:
 
 * Hệ thống sẽ cập nhật số lượng sản phẩm bán ra và tính toán doanh số sản phẩm theo ngày.
 * Admin sẽ theo dõi số lượng sản phẩm bán ra và kiểm tra doanh số theo từng sản phẩm hoặc danh mục sản phẩm trên hệ thống theo ngày.
