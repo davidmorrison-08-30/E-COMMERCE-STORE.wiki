@@ -4,15 +4,15 @@
 
 <p align="center">
 
-<img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/65a8354e-0e08-4eca-b49f-c6b62a35c891">
+<img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/1d102d1b-3d02-4a68-b1c9-652a14b6bf12">
 
 </p>
 
-### 2. Use case cho chức năng nhận đơn hàng & giao hàng
+### 2. Use case cho chức năng quản lý sản phẩm
 
 <p align="center">
 
-<img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/4e0d1c19-0b77-4b72-89b6-a110c7514418">
+<img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/88f53cf2-da00-46db-b4a7-544a7116bf6e">
 
 </p>
 
