@@ -111,7 +111,8 @@
 <summary>8. Chức năng quản lý đơn hàng (admin)</summary>
 
 1. Xác nhận đơn hàng:
-* Khi khách hàng hoàn tất việc đặt hàng, thông tin đơn hàng sẽ được gửi đến trang quản lý đơn hàng trong hệ thống. 
+* Khi khách hàng hoàn tất việc đặt hàng, thông tin đơn hàng sẽ được lưu trữ trong database của hệ thống. 
+* Đơn hàng sẽ được đánh số để dễ dàng theo dõi và quản lý.
 * Admin sẽ xem qua thông tin đơn hàng và xác nhận tính hợp lệ của đơn hàng, bao gồm kiểm tra:
   * Số lượng sản phẩm
   * Giá cả
@@ -122,126 +123,57 @@
 
 2. Xử lý đơn hàng:
 * Nếu đơn hàng hợp lệ, admin sẽ phải xử lý đơn hàng. Quá trình này bao gồm: 
-  * Kiểm tra số lượng sản phẩm trong kho
-  * Phân phối đơn hàng cho các nhân viên vận chuyển
+  * Kiểm tra số lượng, chất lượng sản phẩm trong kho
+  * Phân phối đơn hàng cho đội ngũ vận chuyển
   * Đưa ra quyết định về việc tiếp nhận, từ chối hoặc điều chỉnh đơn hàng
-* Nếu trong quá trình xử lý đơn hàng có vấn đề gì xảy ra, admin cần phải giải quyết kịp thời để đảm bảo việc giao hàng cho khách hàng được hoàn thành đúng thời gian và đầy đủ.
 
 3. Thanh toán và giao hàng:
 * Sau khi đơn hàng được xác nhận và xử lý, admin sẽ chạy quá trình thanh toán và giao hàng. 
-* Trong quá trình này, admin sẽ kiểm tra tính chính xác của hóa đơn thanh toán, đảm bảo rằng khách hàng đã thanh toán đầy đủ số tiền và thông báo cho đội ngũ vận chuyển để giao hàng cho khách hàng. 
-* Admin cần phải theo dõi quá trình giao hàng để đảm bảo rằng đơn hàng được giao tới khách hàng đúng thời điểm và đầy đủ nhất có thể.
+* Hệ thống thanh toán của cửa hàng sẽ tự động tính toán số tiền phải thu từ khách hàng dựa trên thông tin đơn hàng và giao hàng.
+* Admin sẽ kiểm tra tính chính xác của hóa đơn thanh toán và thông báo cho đội ngũ vận chuyển để giao hàng cho khách hàng. 
+* Sau đó, đội ngũ giao hàng sẽ thu tiền từ khách hàng và cập nhật lại trạng thái thanh toán trong hệ thống quản lý đơn hàng.
+* Admin sẽ nhận được thông báo đã giao hàng và thanh toán từ đội ngũ vận chuyển, xác nhận rằng khách hàng đã thanh toán đầy đủ số tiền theo hóa đơn.
 
-4. Theo dõi đơn hàng:
-* Admin cần theo dõi đơn hàng và cập nhật trạng thái của đơn hàng, bao gồm việc cập nhật khi đơn hàng được xác nhận, xử lý, thanh toán và giao hàng thành công. 
-* Khi gặp vấn đề trong quá trình xử lý đơn hàng, admin cần phải giải quyết những vấn đề này kịp thời để đảm bảo rằng đơn hàng được giao tới khách hàng đúng thời điểm và đầy đủ nhất có thể.
+4. Theo dõi và cập nhật đơn hàng:
+* Admin cần theo dõi đơn hàng và cập nhật trạng thái của đơn hàng, bao gồm việc cập nhật khi đơn hàng được xác nhận, xử lý, giao hàng thành công và thanh toán đầy đủ. 
+* Khi gặp vấn đề trong quá trình xử lý đơn hàng, admin cần phải giải quyết một cách kịp thời, chính xác và hiệu quả để đảm bảo rằng đơn hàng được giao tới khách hàng đúng thời điểm và đầy đủ nhất có thể.
 
-5. Quản lý kho:
-* Để đảm bảo rằng các sản phẩm được cung cấp cho khách hàng đúng thời điểm, admin cần phải quản lý kho hàng của cửa hàng. 
-* Trong quá trình này, admin cần kiểm tra số lượng sản phẩm hiện có trong kho, đưa ra quyết định về việc nhập kho hoặc xuất kho sản phẩm và đảm bảo rằng sản phẩm được lưu trữ và quản lý một cách an toàn và hợp lý.
+5. Xử lý khiếu nại hoặc trả hàng:
+* Nếu khách hàng có khiếu nại hoặc yêu cầu trả hàng, admin cần phải xử lý các trường hợp này một cách chính xác, nhanh chóng và hiệu quả để đảm bảo sự hài lòng của khách hàng
 
-6. Xử lý khiếu nại hoặc trả hàng:
-* Nếu khách hàng có khiếu nại hoặc yêu cầu trả hàng, admin cần phải xử lý các trường hợp này một cách nhanh chóng và hiệu quả để đảm bảo sự hài lòng của khách hàng
-
-7. Thống kê: 
-* Để đánh giá hiệu quả hoạt động của cửa hàng và đưa ra các quyết định kinh doanh hợp lý, admin cần thực hiện các báo cáo và thống kê về:
-  *  Doanh thu 
-  *  Sản phẩm bán chạy 
-  *  Số lượng đơn hàng
-  *  Chi phí 
-  *  Lợi nhuận 
-* Dựa trên thông tin này, admin có thể đưa ra các quyết định điều chỉnh hoạt động của cửa hàng để tăng hiệu quả và tối ưu hóa lợi nhuận.
-
-</details>
-
-<details>
-<summary>9. Chức năng nhận đơn hàng và giao hàng (admin)</summary>
-1. Tiếp nhận đơn hàng:
-
-*   • Khách hàng đặt hàng thông qua website, điện thoại hoặc tới cửa hàng để đặt hàng.
-*   • Nhân viên cửa hàng tiếp nhận thông tin đơn hàng của khách hàng, bao gồm sản phẩm, số lượng, giá cả và địa chỉ giao hàng.
-*   • Nhân viên kiểm tra thông tin đơn hàng để đảm bảo tính chính xác và đầy đủ của thông tin.
-*   • Nếu thông tin đơn hàng chưa đầy đủ hoặc không rõ ràng, nhân viên sẽ liên lạc với khách hàng để xác nhận thêm thông tin.
-
-2. Xử lý đơn hàng:
-
-*   • Nhân viên cửa hàng kiểm tra thông tin đơn hàng và xác nhận số lượng sản phẩm, giá cả và thông tin khách hàng.
-*   • Sau khi xác nhận thông tin đơn hàng, nhân viên tạo ra đơn hàng trong hệ thống quản lý đơn hàng của cửa hàng.
-*   • Đơn hàng sẽ được đánh số để dễ dàng theo dõi và quản lý.
-*   • Hệ thống quản lý đơn hàng sẽ tự động cập nhật số lượng sản phẩm còn lại trong kho của cửa hàng.
-
-3. Lựa chọn sản phẩm:
-
-*   • Nhân viên kho hàng sẽ xác nhận danh sách sản phẩm trong đơn hàng và kiểm tra số lượng sản phẩm còn lại trong kho.
-*   • Sau đó, họ sẽ lấy các sản phẩm cần thiết từ kho và chuẩn bị cho việc giao hàng.
-
-4. Giao hàng:
-
-*   • Nhân viên giao hàng sẽ xác nhận thông tin giao hàng, bao gồm tên khách hàng, địa chỉ, số điện thoại liên lạc và thời gian giao hàng.
-*   • Họ sẽ lấy sản phẩm từ kho hàng và kiểm tra lại số lượng và tính trạng sản phẩm trước khi đi giao hàng.
-*   • Nhân viên đi đến địa chỉ giao hàng của khách hàng theo thời gian đã hẹn và giao hàng.
-*   • Nếu khách hàng không có mặt tại địa chỉ giao hàng, nhân viên sẽ liên lạc để xác nhận thông tin hoặc sắp xếp lại thời gian giao hàng.
-
-5. Cập nhật đơn hàng:
-
-*   • Sau khi giao hàng thành công, nhân viên cửa hàng sẽ cập nhật lại đơn hàng trong hệ thống quản lý đơn hàng của cửa hàng với thông tin vận chuyển và trạng thái đơn hàng.
-*   • Trạng thái đơn hàng được cập nhật để cho biết đơn hàng đã được giao thành công hoặc có vấn đề trong quá trình giao hàng.
-
-6. Thanh toán:
-
-*   • Hệ thống thanh toán của cửa hàng sẽ tự động tính toán số tiền phải thu từ khách hàng dựa trên thông tin đơn hàng và giao hàng.
-*   • Sau đó, nhân viên cửa hàng sẽ thu tiền từ khách hàng và cập nhật lại trạng thái thanh toán trong hệ thống quản lý đơn hàng.
-
-7. Hoàn tất đơn hàng:
-
-*   • Đơn hàng sẽ được đánh dấu là hoàn tất trong hệ thống quản lý đơn hàng của cửa hàng sau khi quá trình giao hàng và thanh toán hoàn thành.
-*   • Nếu khách hàng yêu cầu đổi trả sản phẩm, nhân viên sẽ hỗ trợ khách hàng và hướng dẫn thực hiện quy trình đổi trả sản phẩm cho khách hàng.
-
-8. Quản lý kho:
-
-*   • Nhân viên cửa hàng sẽ kiểm tra số lượng sản phẩm còn lại trong kho hàng sau khi đã lấy ra các sản phẩm để chuẩn bị giao hàng.
-*   • Nếu kho hàng không đủ số lượng sản phẩm để phục vụ khách hàng, nhân viên sẽ thông báo cho người quản lý để lập kế hoạch nhập hàng mới.
-*   • Các sản phẩm mới sẽ được nhập vào kho hàng và cập nhật trong hệ thống quản lý đơn hàng để tiếp tục phục vụ khách hàng một cách tốt nhất.
-
-9. Quản lý đơn hàng:
-*   • Hệ thống quản lý đơn hàng sẽ giúp nhân viên cập nhật và theo dõi trạng thái của đơn hàng một cách nhanh chóng và hiệu quả.
-*   • Điều này giúp cho nhân viên có thể xử lý các vấn đề liên quan đến đơn hàng và giải quyết các khó khăn một cách nhanh chóng và chính xác.
 ![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/105165586/9aab3623-1ba6-4a84-813b-80c052a9e447)
-
+ 
 </details>
 
 <details>
-<summary>10. Chức năng quản lý sản phẩm (admin)</summary>
+<summary>9. Chức năng quản lý sản phẩm (admin)</summary>
 1. Nhập sản phẩm vào hệ thống:
 
-* Nhân viên quản lý sản phẩm tiếp nhận thông tin sản phẩm từ nhà cung cấp hoặc kiểm tra các đơn đặt hàng của khách hàng để xác định sản phẩm cần nhập.
+* Admin tiếp nhận thông tin sản phẩm từ nhà cung cấp và kiểm tra lại thông tin một cách chính xác.+
 * Thông tin sản phẩm bao gồm: tên sản phẩm, mã sản phẩm, giá bán, số lượng, mô tả, hình ảnh và danh mục.
-* Nhân viên nhập thông tin sản phẩm vào hệ thống và gắn thẻ sản phẩm để dễ dàng quản lý trong kho.
+* Admin nhập thông tin sản phẩm vào hệ thống và gắn thẻ sản phẩm để dễ dàng quản lý trong kho.
 
 2. Quản lí kho hàng:
 
-* Nhân viên quản lý kho hàng sẽ kiểm tra số lượng sản phẩm trong kho hàng và cập nhật số liệu vào hệ thống.
-* Nếu số lượng sản phẩm còn ít, nhân viên quản lý kho hàng sẽ đặt hàng với nhà cung cấp để đảm bảo đủ hàng cho khách hàng.
+* Admin sẽ kiểm tra số lượng sản phẩm trong kho hàng và cập nhật số liệu vào hệ thống.
+* Kho hàng sẽ tự động cập nhật bởi hệ thống sau mỗi đơn hàng được giao thành công hoặc được trả về, admin cần phải kiểm tra lại số liệu thực tế so với số liệu hiển thị trên hệ thống. 
 
 3. Cập nhật giá bán sản phẩm:
 
 * Các sản phẩm có giá bán thay đổi theo thời gian và nhân viên quản lí sản phẩm phải luôn cập nhật giá bán mới nhất.
-* Khi có chính sách giảm giá, nhân viên quản lí sản phẩm sẽ cập nhật giá bán theo chính sách đó.
+* Khi có chính sách giảm giá hay chạy chương trình khuyến mãi, nhân viên quản lí sản phẩm sẽ cập nhật giá bán theo chính sách đó.
 
-4. Xử lí hàng hóa không còn sử dụng được:
+4. Kiểm định và bảo hành sản phẩm:
 
-* Khi sản phẩm cũ hoặc hỏng hóc, nhân viên quản lý sản phẩm sẽ xác định số lượng sản phẩm và loại bỏ chúng khỏi danh sách sản phẩm trong hệ thống.
-* Nếu sản phẩm còn bảo hành, nhân viên sẽ thực hiện các thủ tục bảo hành để đổi hoặc sửa chữa sản phẩm.
+* Trong quá trình kiểm định sản phẩm, khi sản phẩm cũ hoặc hỏng hóc, admin sẽ xác định số lượng sản phẩm và loại bỏ chúng khỏi danh sách sản phẩm trong hệ thống.
+* Nếu sản phẩm còn bảo hành, admin sẽ liên hệ với nhà sản xuất hoặc nhà cung cấp để thực hiện các thủ tục bảo hành để đổi hoặc sửa chữa sản phẩm.
 
 5. Quản lí doanh số sản phẩm:
 
-* Nhân viên quản lý sản phẩm sẽ theo dõi số lượng sản phẩm bán ra và tính toán doanh số theo từng sản phẩm hoặc danh mục sản phẩm.
-* Dựa vào số liệu doanh số, nhân viên quản lý sản phẩm sẽ thực hiện phân tích, đánh giá và điều chỉnh chiến lược bán hàng để tăng doanh số sản phẩm.
+* Hệ thống sẽ cập nhật số lượng sản phẩm bán ra và tính toán doanh số sản phẩm theo ngày.
+* Admin sẽ theo dõi số lượng sản phẩm bán ra và kiểm tra doanh số theo từng sản phẩm hoặc danh mục sản phẩm trên hệ thống theo ngày.
+* Dựa vào số liệu doanh số, admin sẽ thực hiện phân tích, đánh giá và điều chỉnh chiến lược bán hàng để tăng doanh số sản phẩm.
 
-6. Tổng kết và báo cáo:
-
-* Cuối mỗi kỳ tính toán (thường là một tháng), nhân viên quản lý sản phẩm sẽ tổng kết số liệu sản phẩm nhập, số liệu sản phẩm bán ra, số lượng sản phẩm tồn kho và doanh số.
-* Nhân viên quản lý sản phẩm sẽ lập báo cáo và gửi cho quản lý cửa hàng để họ có thể đánh giá hiệu quả của chiến lược kinh doanh và đưa ra các điều chỉnh cần thiết.
 
 ![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/105165586/b0110493-4fae-413e-8536-b1fea8644e65)
 
