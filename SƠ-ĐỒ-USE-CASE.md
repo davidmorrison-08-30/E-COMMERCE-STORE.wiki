@@ -56,3 +56,15 @@
 <p align="center">
 
 <img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/blob/%C4%90.Anh-21520569/FIND.drawio.png">
+
+### 6. Use case cho chức năng quản lí giỏ hàng
+
+<p align="center">
+
+<img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/blob/%C4%90.Anh-21520569/BAG.drawio.png">
+
+### 7. Use case cho chức năng đánh giá
+
+<p align="center">
+
+<img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/blob/%C4%90.Anh-21520569/RATE.drawio.png">
