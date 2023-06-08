@@ -25,21 +25,34 @@
 </p>
 
 ## ✨USE CASE CHO USER
-### 1. Use case cho chức năng đăng kí
+
+### 1. Tổng quát
+
+<p align="center">
+
+<img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/blob/%C4%90.Anh-21520569/OVERVIEW.drawio.png">
+
+### 2. Use case cho chức năng đăng kí
 
 <p align="center">
 
 <img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/blob/%C4%90.Anh-21520569/SIGNUP%20Diagram.drawio%20(1).png">
 
 
-### 2. Use case cho chức năng đăng nhập
+### 3. Use case cho chức năng đăng nhập
 
 <p align="center">
 
 <img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/blob/%C4%90.Anh-21520569/SIGNIN.drawio%20(1).png">
 
-### 3. Use case cho chức năng đăng nhập
+### 4. Use case cho chức năng đăng nhập
 
 <p align="center">
 
 <img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/blob/%C4%90.Anh-21520569/INFO%20Diagram.drawio.png">
+
+### 5. Use case cho chức năng tìm kiếm sản phẩm
+
+<p align="center">
+
+<img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/blob/%C4%90.Anh-21520569/FIND.drawio.png">
