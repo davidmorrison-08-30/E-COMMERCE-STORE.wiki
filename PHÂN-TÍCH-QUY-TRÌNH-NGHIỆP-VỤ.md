@@ -95,7 +95,7 @@
 
 - Hiển thị trên đánh gia sản phẩm bao gồm:
 
-  + Tên người đánh giá được hiển thị là tên đã dùng khi đăng kí thành viên
+  + Tên người đánh giá được hiển thị là username
   + Số sao đánh giá (là số nguyên n, 0<=n<=5)
   + Lý do đưa ra đánh giá (tối thiểu 50 ký tự)
  
