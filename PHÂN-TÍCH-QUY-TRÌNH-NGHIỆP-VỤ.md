@@ -147,6 +147,7 @@
 
 <details>
 <summary>9. Chức năng quản lý sản phẩm (admin)</summary>
+
 1. Nhập sản phẩm vào hệ thống:
 
 * Admin tiếp nhận thông tin sản phẩm từ nhà cung cấp và kiểm tra lại thông tin một cách chính xác.+
@@ -175,7 +176,6 @@
 * Dựa vào số liệu doanh số, admin sẽ thực hiện phân tích, đánh giá và điều chỉnh chiến lược bán hàng để tăng doanh số sản phẩm.
 
 
-![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/105165586/b0110493-4fae-413e-8536-b1fea8644e65)
-
+![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/105165586/68cb0c64-8217-414d-b844-4e2215d35ca0)
 
 </details>
