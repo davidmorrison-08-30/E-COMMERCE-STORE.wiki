@@ -157,12 +157,16 @@
 2. Cập nhật số lượng sản phẩm:
 
 * Admin sẽ kiểm tra số lượng sản phẩm trong kho hàng và cập nhật số liệu vào hệ thống
-* Số lượng sản phẩm sẽ được tự động cập nhật khi một đơn hàng được giao thành công
-* Khi khách hàng thông báo hủy đơn hàng, admin hủy đơn hàng và cập nhật lại số lượng sản phẩm trên hệ thống
+* Số lượng sản phẩm trong database sẽ được tự động cập nhật khi một đơn hàng được giao thành công
+* Khi khách hàng thông báo hủy đơn hàng, admin hủy đơn hàng và cập nhật lại số lượng sản phẩm trong database
 
 3. Cập nhật thông tin sản phẩm:
 
 * Cập nhật các thông số kỹ thuật, giá cả hoặc hình minh họa
+
+4. Xóa sản phẩm:
+
+* Xóa một sản phẩm ra khỏi database của website
 
 4. Quản lí doanh số sản phẩm:
 
