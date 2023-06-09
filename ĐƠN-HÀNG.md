@@ -29,3 +29,11 @@
   + Trạng thái của đơn hàng: Pending (đơn hàng mới vừa được tạo) hoặc Delivered (hàng đã được giao thành công)
 
 - Dạng in ra cho khách hàng: đầy đủ các thông tin như dạng object trừ username, password và trạng thái của đơn hàng
+
+### Thế nào là một đơn hàng "hợp lệ"?
+
+- Số lượng của mỗi sản phẩm được khách hàng đặt phải nhỏ hơn hoặc bằng tổng số lượng của sản phẩm đó ở trong kho
+
+- Số điện thoại của khách hàng phải thỏa mãn các điều kiện trong mục [Số điện thoại](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/T%C3%80I-KHO%E1%BA%A2N-USER#s%E1%BB%91-%C4%91i%E1%BB%87n-tho%E1%BA%A1i) của trang [TÀI KHOẢN USER](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/T%C3%80I-KHO%E1%BA%A2N-USER)
+
+- Địa chỉ giao hàng: phải nằm trong TP.HCM và tra được trên [Google Maps](https://www.google.com/maps)
