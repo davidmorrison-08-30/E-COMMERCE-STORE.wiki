@@ -16,11 +16,19 @@
 
 </p>
 
-### 3. Use case cho chức năng quản lý sản phẩm
+### 3. Use case cho chức năng quản lý đơn hàng
 
 <p align="center">
 
-<img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/16c3ed8d-9f2c-40af-885d-774cef227d4c">
+<img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/6cc80718-b2f3-431e-871b-ad1615aada58">
+
+</p>
+
+### 4. Use case cho chức năng thống kê và báo cáo
+
+<p align="center">
+
+<img src="https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/45c568f4-f631-4e77-ad29-fe62465238b3">
 
 </p>
 
