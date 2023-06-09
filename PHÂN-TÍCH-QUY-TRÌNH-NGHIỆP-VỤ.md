@@ -176,4 +176,4 @@
   * Lợi nhuận theo ngày
 * Giúp admin có cái nhìn toàn diện về hoạt động cũng như chiến lược kinh doanh của cửa hàng trong một khoảng thời gian nhất định (tại cửa hàng E-COMMERCE STORE thì thống kê số liệu của một ngày).
 * Từ đó admin có thể đưa ra các quyết định để cải thiện và tăng cường hiệu quả kinh doanh.
-* Tìm hiểu thêm về chức năng [THỐNG KÊ & BÁO CÁO](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/T%E1%BB%95ng-k%E1%BA%BFt-&-B%C3%A1o-c%C3%A1o) tại đây.
+* Tìm hiểu thêm về chức năng [THỐNG KÊ & BÁO CÁO](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/TH%E1%BB%90NG-K%C3%8A-&-B%C3%81O-C%C3%81O) tại đây.
