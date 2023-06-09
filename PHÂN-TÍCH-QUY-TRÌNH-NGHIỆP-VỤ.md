@@ -110,38 +110,26 @@
 <details>
 <summary>8. Chức năng quản lý đơn hàng (admin)</summary>
 
-1. Xác nhận đơn hàng:
+1. Kiểm tra đơn hàng
 * Khi khách hàng hoàn tất việc đặt hàng, thông tin đơn hàng sẽ được lưu trữ trong database của hệ thống. 
 * Đơn hàng sẽ được đánh số để dễ dàng theo dõi và quản lý.
-* Admin sẽ xem qua thông tin đơn hàng và xác nhận tính hợp lệ của đơn hàng, bao gồm kiểm tra:
-  * Số lượng sản phẩm
-  * Giá cả
-  * Mã sản phẩm
-  * Thông tin khách hàng
-  * Địa chỉ giao hàng 
-để đảm bảo rằng đơn hàng được xử lý đúng cách.
+* Kiểm tra tính hợp lệ của đơn hàng theo các tiêu chí được đưa ra trong trang [ĐƠN HÀNG](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/%C4%90%C6%A0N-H%C3%80NG).
+* Quyết định giao hàng hoặc từ chối và xóa đơn hàng khỏi database.
 
-2. Xử lý đơn hàng:
-* Nếu đơn hàng hợp lệ, admin sẽ phải xử lý đơn hàng. Quá trình này bao gồm: 
-  * Kiểm tra số lượng, chất lượng sản phẩm trong kho
-  * Phân phối đơn hàng cho đội ngũ vận chuyển
-  * Đưa ra quyết định về việc tiếp nhận, từ chối hoặc điều chỉnh đơn hàng
-
-3. Thanh toán và giao hàng:
+2. Thanh toán và giao hàng:
 * Sau khi đơn hàng được xác nhận và xử lý, admin sẽ chạy quá trình thanh toán và giao hàng. 
 * Hệ thống thanh toán của cửa hàng sẽ tự động tính toán số tiền phải thu từ khách hàng dựa trên thông tin đơn hàng và giao hàng.
-* Admin sẽ kiểm tra tính chính xác của hóa đơn thanh toán và thông báo cho đội ngũ vận chuyển để giao hàng cho khách hàng. 
-* Sau đó, đội ngũ giao hàng sẽ thu tiền từ khách hàng và cập nhật lại trạng thái thanh toán trong hệ thống quản lý đơn hàng.
-* Admin sẽ nhận được thông báo đã giao hàng và thanh toán từ đội ngũ vận chuyển, xác nhận rằng khách hàng đã thanh toán đầy đủ số tiền theo hóa đơn.
+* Admin sẽ kiểm tra tính chính xác của hóa đơn thanh toán và thông báo cho nhân viên để giao hàng cho khách hàng. 
+* Sau đó, nhân viên sẽ thu tiền từ khách hàng và cập nhật lại trạng thái thanh toán trong hệ thống quản lý đơn hàng.
+* Admin sẽ nhận được thông báo đã giao hàng và thanh toán từ hệ thống, xác nhận rằng khách hàng đã thanh toán đầy đủ số tiền theo hóa đơn.
 
-4. Theo dõi và cập nhật đơn hàng:
-* Admin cần theo dõi đơn hàng và cập nhật trạng thái của đơn hàng, bao gồm việc cập nhật khi đơn hàng được xác nhận, xử lý, giao hàng thành công và thanh toán đầy đủ. 
-* Khi gặp vấn đề trong quá trình xử lý đơn hàng, admin cần phải giải quyết một cách kịp thời, chính xác và hiệu quả để đảm bảo rằng đơn hàng được giao tới khách hàng đúng thời điểm và đầy đủ nhất có thể.
+3. Cập nhật trạng thái đơn hàng:
+* Admin sửa trạng thái đơn hàng từ "Pending" sang "Delivered" sau khi giao hàng thành công.
 
-5. Xử lý khiếu nại hoặc trả hàng:
+4. Xử lý khiếu nại hoặc trả hàng:
 * Nếu khách hàng có khiếu nại hoặc yêu cầu trả hàng, admin cần phải xử lý các trường hợp này một cách chính xác, nhanh chóng và hiệu quả để đảm bảo sự hài lòng của khách hàng
 
-![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/105165586/9aab3623-1ba6-4a84-813b-80c052a9e447)
+![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/105165586/607e2817-9c52-4a27-afd0-2ab3c366983f)
  
 </details>
 
@@ -178,3 +166,14 @@
 ![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/105165586/68cb0c64-8217-414d-b844-4e2215d35ca0)
 
 </details>
+
+<details>
+<summary>10. Chức năng thống kê & báo cáo (admin)</summary>
+
+* Chức năng thống kê & báo cáo của hệ thống là một chức năng tính toán và biểu thị những thông tin về:
+  * Doanh thu theo ngày 
+  * Số sản phẩm bán theo ngày
+  * Lợi nhuận theo ngày
+* Giúp admin có cái nhìn toàn diện về hoạt động cũng như chiến lược kinh doanh của cửa hàng trong một khoảng thời gian nhất định (tại cửa hàng E-COMMERCE STORE thì thống kê số liệu của một ngày).
+* Từ đó admin có thể đưa ra các quyết định để cải thiện và tăng cường hiệu quả kinh doanh.
+* Tìm hiểu thêm về chức năng [THỐNG KÊ & BÁO CÁO](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/T%E1%BB%95ng-k%E1%BA%BFt-&-B%C3%A1o-c%C3%A1o) tại đây.
