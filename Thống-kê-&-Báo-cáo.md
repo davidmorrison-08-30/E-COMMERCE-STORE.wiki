@@ -1,6 +1,6 @@
-## ✨Tổng kết & báo cáo:
+## ✨Thống kê & báo cáo:
 
-### Tổng kết:
+### Thống kê:
 * Để đánh giá hiệu quả hoạt động của cửa hàng và đưa ra các quyết định kinh doanh hợp lý, admin cần thực hiện các thống kê và tính toán số liệu (mỗi ngày) về:
   *  Doanh thu 
   *  Sản phẩm bán chạy 
