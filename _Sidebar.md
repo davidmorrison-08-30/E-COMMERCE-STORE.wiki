@@ -42,7 +42,7 @@
 
 - ### [**Đơn hàng**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/%C4%90%C6%A0N-H%C3%80NG)
 
-- ### [**Tổng kết & Báo cáo**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/T%E1%BB%95ng-k%E1%BA%BFt-&-B%C3%A1o-c%C3%A1o)
+- ### [**Thống kê & Báo cáo**](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/TH%E1%BB%90NG-K%C3%8A-&-B%C3%81O-C%C3%81O)
 
 # 6. [USER STORIES & REQUIREMENTS](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/USER-STORIES-&-REQUIREMENTS)
 
