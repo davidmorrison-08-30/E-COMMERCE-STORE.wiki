@@ -10,7 +10,7 @@
 
 ![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/8955cc42-3035-432b-998c-7fdcd9d0d9b5)
 
-## ✨SLACK
+## ✨SLACK (đã hết hạn sử dụng bản Free)
 
 - Workspace chính thức của nhóm, dùng để set deadline và bàn bạc cách sửa bug
 
@@ -20,8 +20,25 @@
 
 ![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/8c626579-7723-4796-b4f7-2491c3c53407)
 
-## ✨GITHUB
+## ✨GITHUB PROJECTS
 
-- Là nơi để tạo một repository lưu trữ tất cả tài liệu và source code của dự án e-commerce website
+- Là nơi để tạo các sprint
 
-![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/5f1304b2-235d-417a-b3c8-44c9f734b60f)
+- Trong mỗi sprint sẽ có các task được phân công cho các thành viên
+
+![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/8ce121ed-6018-4748-aaae-149b5dea2bab)
+
+![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/42eef14e-8e92-48df-91be-e866dc141909)
+
+## ✨GITHUB ISSUES
+
+- Là nơi để tạo các milestone ứng với mỗi sprint
+
+- Là nơi để theo dõi các bug xảy ra trong khi code
+
+![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/581ce154-1d0d-4332-aa35-f63ddcbff410)
+
+![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/ba1b33f7-2acb-4d57-b78b-439e2b7ec7de)
+
+![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/9d293c4f-d28d-4b5f-a242-956fa4352c30)
+
