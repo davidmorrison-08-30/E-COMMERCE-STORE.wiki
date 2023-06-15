@@ -8,6 +8,10 @@
 
 - Để bảo đảm quy trình tạo tài khoản người dùng an toàn và hiệu quả, một số yêu cầu và nguyên tắc nhất định được áp dụng cho từng thành phần của form tạo tài khoản
 
+### Họ và Tên
+
+- Họ và tên của user
+
 ### Username
 
 - Username đóng vai trò là mã định danh duy nhất cho mỗi người dùng trên trang web của chúng tôi
