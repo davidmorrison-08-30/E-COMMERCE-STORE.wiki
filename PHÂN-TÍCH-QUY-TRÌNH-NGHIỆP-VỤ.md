@@ -142,25 +142,13 @@
 * Thông tin sản phẩm bao gồm: tên sản phẩm, mã sản phẩm, giá bán, số lượng, mô tả, hình ảnh và danh mục.
 * Admin nhập thông tin sản phẩm vào hệ thống và gắn thẻ sản phẩm để dễ dàng quản lý trong kho.
 
-2. Cập nhật số lượng sản phẩm:
-
-* Admin sẽ kiểm tra số lượng sản phẩm trong kho hàng và cập nhật số liệu vào hệ thống
-* Số lượng sản phẩm trong database sẽ được tự động cập nhật khi một đơn hàng được giao thành công
-* Khi khách hàng thông báo hủy đơn hàng, admin hủy đơn hàng và cập nhật lại số lượng sản phẩm trong database
-
-3. Cập nhật thông tin sản phẩm:
+2. Cập nhật thông tin sản phẩm:
 
 * Cập nhật các thông số kỹ thuật, giá cả hoặc hình minh họa
 
-4. Xóa sản phẩm:
+3. Xóa sản phẩm:
 
 * Xóa một sản phẩm ra khỏi database của website
-
-4. Quản lí doanh số sản phẩm:
-
-* Hệ thống sẽ cập nhật số lượng sản phẩm bán ra và tính toán doanh số sản phẩm theo ngày.
-* Admin sẽ theo dõi số lượng sản phẩm bán ra và kiểm tra doanh số theo từng sản phẩm hoặc danh mục sản phẩm trên hệ thống theo ngày.
-* Dựa vào số liệu doanh số, admin sẽ thực hiện phân tích, đánh giá và điều chỉnh chiến lược bán hàng để tăng doanh số sản phẩm.
 
 
 ![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/105165586/68cb0c64-8217-414d-b844-4e2215d35ca0)
