@@ -91,19 +91,16 @@
 <details>
 <summary>7. Chức năng đánh giá (user)</summary>
 
-- Quy tắc đánh giá bằng số sao được quy định ở trang [HỆ THỐNG ĐÁNH GIÁ BẰNG SỐ SAO](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/H%E1%BB%86-TH%E1%BB%90NG-%C4%90%C3%81NH-GI%C3%81-B%E1%BA%B0NG-S%E1%BB%90-SAO)
+- Quy tắc đánh giá được quy định ở trang [HỆ THỐNG ĐÁNH GIÁ BẰNG SỐ SAO](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/wiki/H%E1%BB%86-TH%E1%BB%90NG-%C4%90%C3%81NH-GI%C3%81-B%E1%BA%B0NG-S%E1%BB%90-SAO)
 
 - Hiển thị trên đánh gia sản phẩm bao gồm:
 
   + Tên người đánh giá được hiển thị là username
-  + Số sao đánh giá (là số nguyên n, 0<=n<=5)
-  + Lý do đưa ra đánh giá (tối thiểu 50 ký tự)
+  + Cảm nhận của khách hàng về sản phẩm (tối thiểu 50 ký tự)
  
 - Yêu cầu hệ thống:
 
-  + Sau khi tính trung bình số sao sẽ làm tròn đến hàng phần chục(VD: 4,4/5 sao)
-
-![RATING](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/blob/%C4%90.Anh-21520569/RATING.drawio%20.png)
+  + Hiển thị đầy đủ lời đánh giá của khách hàng
 
 </details>
 
