@@ -10,15 +10,11 @@
 
 #### Gửi feedback
 
-- Khách hàng có thể gửi đánh giá cho các sản phẩm họ đã mua. Họ có thể đưa ra xếp hạng, thường theo thang điểm từ 1 đến 5 sao, cho biết mức độ hài lòng chung của họ đối với sản phẩm. Ngoài ra, khách hàng có thể viết đánh giá chi tiết, chia sẻ suy nghĩ, trải nghiệm và bất kỳ phản hồi cụ thể nào mà họ có thể có
+- Khách hàng có thể gửi đánh giá cho các sản phẩm họ đã mua. Khách hàng có thể viết đánh giá chi tiết, chia sẻ suy nghĩ, trải nghiệm và bất kỳ phản hồi cụ thể nào mà họ có thể có
 
 #### Tổng hợp các feedback
 
 - Hệ thống phản hồi thu thập và tổng hợp xếp hạng từ nhiều khách hàng, tính toán xếp hạng trung bình cho từng sản phẩm. Điều này cho phép những người mua tiềm năng nhanh chóng đánh giá mức độ hài lòng tổng thể của sản phẩm 
-
-#### Sắp xếp và lọc feedback
-
-- Hệ thống cung cấp các tùy chọn sắp xếp và lọc để giúp khách hàng navigate qua các feedback. Người dùng có thể sắp xếp hoặc lọc các feedback dựa trên tiêu chí số sao trung bình của sản phẩm
 
 ### Lợi ích
 
@@ -34,7 +30,7 @@
 
 #### Niềm tin và sự tín nhiệm
 
-- Đánh giá càng tích cực và số sao càng cao thì niềm tin và uy tín cho cả sản phẩm và trang web càng lớn ==> thu hút càng nhiều khách hàng
+- Đánh giá càng tích cực thì niềm tin và uy tín cho cả sản phẩm và trang web càng lớn ==> thu hút càng nhiều khách hàng
 
 #### Sự hài lòng của khách hàng
 
