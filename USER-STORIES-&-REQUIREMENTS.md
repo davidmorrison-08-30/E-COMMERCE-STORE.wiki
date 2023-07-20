@@ -17,9 +17,9 @@ bao gồm: Họ và Tên, số điện thoại, username, password
 
 - Việc thanh toán phải diễn ra thật dễ dàng, nhanh gọn lẹ, thông tin thanh toán do tôi nhập vào được cửa hàng tiếp nhận một cách chính xác và đầy đủ
 
-- Có chức năng đánh giá sản phẩm sau khi đặt order, không có sự kiểm duyệt nào đối với đánh giá. Nhân viên của công ty phải trả lời mọi đánh giá
+- Có chức năng đánh giá sản phẩm sau khi đặt order, không có sự kiểm duyệt nào đối với đánh giá.
 
-của tôi
+- Phải hiển thị rõ các kênh liên lạc với cửa hàng gồm: số điện thoại và email.
 
 ## ✨REQUIREMENTS
 
