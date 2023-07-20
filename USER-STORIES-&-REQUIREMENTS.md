@@ -33,15 +33,30 @@ bao gồm: Họ và Tên, số điện thoại, username, password
 
 ![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/36b0e0f9-f1c8-4e4c-b6b2-c6a36075761c)
 
-- Thao tác khi thực hiện chức năng xem thông tin cá nhân:
+- Thao tác khi thực hiện chức năng xem thông tin tài khoản:
 
-  - User nhấn chọn vào mục 'Xem thông tin cá nhân' -> Màn hình hiện ra thông tin khách hàng đã đăng ký trước đó -> Khách hàng kiểm tra thông tin -> Có thực hiện thay đổi không (Nếu không thì nhấn nút 'Hủy' -> màn hình trở về trang chủ) (Nếu có thì nhấn nút chỉnh sửa ở góc dưới cùng bên trái kế cạnh nút 'chỉnh sửa') -> chỉnh sửa lại thông tin cá nhân -> hệ thống kiểm tra lại thông tin -> Kiểm tra thông tin có hợp lệ không?(Nếu hợp lệ thì sẽ cập nhật vào database) (Nếu không hợp lệ thì hệ thống sẽ hiện lên thông báo -> (nếu chỉnh sửa thì nhập lại thông tin -> hệ thống sẽ cập nhật lại) (Nếu không muốn nhập lại thông tin mà muốn giữ nguyên như thông tin ban đầu thì bỏ qua -> kết thúc quá trình)) -> thực hiện thao tác chỉnh sửa xong thì nhấn nút 'Lưu'
+  - User nhấn chọn biểu tượng ở góc phải bên trên
+
+![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/b8f47c0c-f601-4e4b-8558-442f4194d36e)
+
+  - User có thể xem những thông tin: Họ và tên, Username, độ dài Password và số đơn hàng đã đặt nhưng không thể chỉnh sửa
+
+![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/da5b0a1d-8134-408f-9f87-1cf9a4a4259a)
+
 
 - Ngay tại trang chủ website: có hiện sẵn tất cả các sản phẩm  -> click vào để chuyển sang trang khác nói về chi tiết sản phẩm
 
 ![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/e83f5c78-74ef-4a39-bb41-408b5af937cb)
 
-- Khách hàng cũng có thể nhập truy vấn vào thanh tìm kiếm (nhóm chưa vẽ được thanh này) để tìm kiếm sản phẩm mình mong muốn -> hiện ra tất cả sản phẩm (tên sản phẩm, hãng, giá cả, hình minh họa, thông số kỹ thuật) có liên quan đến câu truy vấn
+- Khách hàng cũng có thể nhập truy vấn vào thanh tìm kiếm để tìm kiếm sản phẩm mình mong muốn -> hiện ra tất cả sản phẩm có liên quan đến câu truy vấn
+
+![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/5fb190ed-af3d-4ae7-8f69-379a0f22ffb0)
+![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/b99f903b-5251-4ec6-9727-76e2da9a6097)
+
+- Khách hàng click vào hình ảnh của sản phẩm để được redirect đến trang chi tiết sản phẩm
+
+![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/d26f08f3-f326-464e-93df-a89b25e948b2)
+
 
 - Thao tác thêm sản phẩm vào giỏ hàng: click "Thêm vào giỏ hàng". Nếu muốn mua thêm nhiều số lượng thì click dấu +. Nếu muốn giảm số lượng mua thì click dấu -
 
@@ -59,6 +74,8 @@ bao gồm: Họ và Tên, số điện thoại, username, password
 
 - Vào trang "Đơn hàng" để xem các Đơn hàng chưa được giao (Pending) và các đơn hàng đã được giao
 
-![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/593ce1d7-f482-4aea-94b0-64afecb13289)
+![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/e1df1d6b-9e9c-4e18-8d8f-e76cbe9998ec)
+![image](https://github.com/davidmorrison-08-30/E-COMMERCE-STORE/assets/69495668/bd0fb991-7114-462f-9792-38b6ce5a7c65)
+
 
 - Phía dưới cùng của trang thông tin chi tiết của mỗi sản phẩm có phần để user viết comment và đánh giá sao cho SP. Tại đây khách hàng sẽ viết đánh giá cho sản phẩm
