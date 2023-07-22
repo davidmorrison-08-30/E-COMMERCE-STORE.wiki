@@ -136,7 +136,7 @@
 1. Nhập sản phẩm vào hệ thống:
 
 * Admin tiếp nhận thông tin sản phẩm từ nhà cung cấp và kiểm tra lại thông tin một cách chính xác.+
-* Thông tin sản phẩm bao gồm: tên sản phẩm, mã sản phẩm, giá bán, số lượng, mô tả, hình ảnh và danh mục.
+* Thông tin sản phẩm bao gồm: tên sản phẩm, mã sản phẩm, giá bán, mô tả, hình ảnh và danh mục.
 * Admin nhập thông tin sản phẩm vào hệ thống và gắn thẻ sản phẩm để dễ dàng quản lý trong kho.
 
 2. Cập nhật thông tin sản phẩm:
